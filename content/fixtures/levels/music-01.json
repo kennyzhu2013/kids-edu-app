@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "music-01",
+  "packId": "music-starter",
+  "title": "高和低",
+  "order": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "高",
+    "低"
+  ],
+  "audioIntro": "/audio/music-01/intro.mp3",
+  "introScript": "有的声音高高的，像小鸟。有的声音低低的，像小鱼在下面。",
+  "introScriptZh": "有的声音高高的，像小鸟。有的声音低低的，像小鱼在下面。",
+  "listenTitle": "高和低",
+  "listenVisual": "/art/cover-music-01.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听这个声音，点高高的",
+      "promptSpeak": "听一听，哪个高高的",
+      "choices": [
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "fish",
+          "label": "小鱼",
+          "visual": "/art/fish.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "bird",
+      "soundAudio": "/audio/music/tone-high.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-01/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听这个声音，点低低的",
+      "promptSpeak": "听一听，哪个低低的",
+      "choices": [
+        {
+          "id": "fish",
+          "label": "小鱼",
+          "visual": "/art/fish.svg"
+        },
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "fish",
+      "soundAudio": "/audio/music/tone-low.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-01/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "声音往上走，点往上",
+      "promptSpeak": "听一听，往上还是往下",
+      "choices": [
+        {
+          "id": "up",
+          "label": "往上",
+          "visual": "/art/arrow-up.svg"
+        },
+        {
+          "id": "down",
+          "label": "往下",
+          "visual": "/art/arrow-down.svg"
+        },
+        {
+          "id": "fish",
+          "label": "小鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "up",
+      "soundAudio": "/audio/music/tone-rise.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-01/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "再听高高的声音",
+      "promptSpeak": "听一听，高高的在哪里",
+      "choices": [
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "fish",
+          "label": "小鱼",
+          "visual": "/art/fish.svg"
+        },
+        {
+          "id": "car",
+          "label": "汽车",
+          "visual": "/art/car.svg"
+        }
+      ],
+      "answer": "bird",
+      "soundAudio": "/audio/music/tone-high.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-01/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：高高的",
+      "promptSpeak": "高高的",
+      "speakText": "高高的",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-01/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "哪个声音更高？点小鸟",
+      "promptSpeak": "听一听，点更高的",
+      "choices": [
+        {
+          "id": "bird",
+          "label": "更高",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "fish",
+          "label": "更低",
+          "visual": "/art/fish.svg"
+        },
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        }
+      ],
+      "answer": "bird",
+      "soundAudio": "/audio/music/tone-high.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-01/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "声音往下走，点往下",
+      "promptSpeak": "听一听，往下走",
+      "choices": [
+        {
+          "id": "down",
+          "label": "往下",
+          "visual": "/art/arrow-down.svg"
+        },
+        {
+          "id": "up",
+          "label": "往上",
+          "visual": "/art/arrow-up.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "down",
+      "soundAudio": "/audio/music/tone-fall.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-01/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "高低听出来啦！",
+  "rewardCopyZh": "高低听出来啦！",
+  "rewardSticker": "/art/sticker-music-01.svg",
+  "aDiff": "听高音点鸟，听低音点鱼",
+  "bDiff": "再听往上走和往下走",
+  "cDiff": "听高音和往下的音，点箭头",
+  "assetsNote": "音乐短句是脚本里原创合成的，不是现成曲子。旁白另外合成。",
+  "knowledgePointIds": [
+    "AR03-001"
+  ],
+  "nextLevelId": "music-02"
+}

@@ -18,6 +18,11 @@ const PACK_NAME: Record<string, string> = {
   "life-starter": "生活",
   "math-life": "生活数学",
   "math-starter": "数学",
+  "pinyin-starter": "拼音",
+  "story-zh": "绘本",
+  "story-en": "英语绘本",
+  "art-create": "艺术",
+  "music-starter": "音乐",
 };
 
 export function StickerScreen() {

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "music-06",
+  "packId": "music-starter",
+  "title": "给动物配声音",
+  "order": 6,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "铃",
+    "鼓",
+    "鸟",
+    "狗"
+  ],
+  "audioIntro": "/audio/music-06/intro.mp3",
+  "introScript": "小鸟配上叮叮的铃，小狗配上咚咚的鼓。听声音，找动物。",
+  "introScriptZh": "小鸟配上叮叮的铃，小狗配上咚咚的鼓。听声音，找动物。",
+  "listenTitle": "给动物配声音",
+  "listenVisual": "/art/cover-music-06.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "叮叮的声音给谁？",
+      "promptSpeak": "听一听",
+      "choices": [
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "fish",
+          "label": "小鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "bird",
+      "soundAudio": "/audio/music/inst-bell.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-06/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "咚咚的声音给谁？",
+      "promptSpeak": "听一听",
+      "choices": [
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "dog",
+      "soundAudio": "/audio/music/inst-drum.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-06/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "再听叮叮",
+      "promptSpeak": "听一听，叮叮给谁",
+      "choices": [
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "car",
+          "label": "汽车",
+          "visual": "/art/car.svg"
+        }
+      ],
+      "answer": "bird",
+      "soundAudio": "/audio/music/inst-bell.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-06/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "再听咚咚",
+      "promptSpeak": "听一听，咚咚给谁",
+      "choices": [
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "cat",
+          "label": "小猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "bell",
+          "label": "铃",
+          "visual": "/art/bell.svg"
+        }
+      ],
+      "answer": "dog",
+      "soundAudio": "/audio/music/inst-drum.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-06/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：鼓",
+      "promptSpeak": "鼓",
+      "speakText": "鼓",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-06/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "高高叮叮的，点小鸟",
+      "promptSpeak": "听一听，谁更高",
+      "choices": [
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "fish",
+          "label": "小鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "bird",
+      "soundAudio": "/audio/music/inst-bell.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-06/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "低低咚咚的，点小狗",
+      "promptSpeak": "听一听，谁更低",
+      "choices": [
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "bird",
+          "label": "小鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "dog",
+      "soundAudio": "/audio/music/inst-drum.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-06/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：铃",
+      "promptSpeak": "铃",
+      "speakText": "铃",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-06/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "音乐小配乐！",
+  "rewardCopyZh": "音乐小配乐！",
+  "rewardSticker": "/art/sticker-music-06.svg",
+  "aDiff": "听铃点鸟，听鼓点狗",
+  "bDiff": "再听一次铃和鼓",
+  "cDiff": "听铃点鸟，并跟读铃",
+  "assetsNote": "音乐短句是脚本里原创合成的，不是现成曲子。旁白另外合成。",
+  "knowledgePointIds": [
+    "AR03-004",
+    "AR03-001"
+  ]
+}

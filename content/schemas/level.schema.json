@@ -31,6 +31,7 @@
     "audioIntro": { "type": "string", "description": "听讲引导音频 assetId 或 URL" },
     "introScript": { "type": "string" },
     "introScriptZh": { "type": "string" },
+    "introSounds": { "type": "array", "items": { "type": "string" } },
     "steps": {
       "type": "array",
       "items": { "$ref": "#/$defs/step" }
@@ -57,11 +58,14 @@
       "properties": {
         "id": { "type": "string" },
         "type": {
-          "enum": ["listen", "tap", "drag", "speak", "count-tap", "sort", "scenario-choice"]
+          "enum": ["listen", "tap", "drag", "speak", "count-tap", "sort", "scenario-choice", "page"]
         },
         "promptAudio": { "type": "string" },
         "promptText": { "type": "string" },
         "promptSpeak": { "type": "string" },
+        "visual": { "type": "string" },
+        "soundAudio": { "type": "string", "description": "动物叫声或音乐短句，和旁白分开播" },
+        "soundOrder": { "enum": ["before", "after"] },
         "choices": { "type": "array" },
         "baskets": { "type": "array" },
         "answer": {

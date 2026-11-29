@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "art-06",
+  "packId": "art-create",
+  "title": "给画选颜色",
+  "order": 6,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "太阳",
+    "叶子",
+    "黄色",
+    "绿色"
+  ],
+  "audioIntro": "/audio/art-06/intro.mp3",
+  "introScript": "给画选颜色。太阳用黄色，叶子用绿色。点你要涂的那一块。",
+  "introScriptZh": "给画选颜色。太阳用黄色，叶子用绿色。点你要涂的那一块。",
+  "listenTitle": "给画选颜色",
+  "listenVisual": "/art/cover-art-06.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点黄色",
+      "promptSpeak": "黄色",
+      "choices": [
+        {
+          "id": "yellow",
+          "label": "黄色",
+          "visual": "/art/swatch-yellow.svg"
+        },
+        {
+          "id": "green",
+          "label": "绿色",
+          "visual": "/art/swatch-green.svg"
+        },
+        {
+          "id": "blue",
+          "label": "蓝色",
+          "visual": "/art/swatch-blue.svg"
+        }
+      ],
+      "answer": "yellow",
+      "promptAudio": "/audio/art-06/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点绿色",
+      "promptSpeak": "绿色",
+      "choices": [
+        {
+          "id": "green",
+          "label": "绿色",
+          "visual": "/art/swatch-green.svg"
+        },
+        {
+          "id": "red",
+          "label": "红色",
+          "visual": "/art/swatch-red.svg"
+        },
+        {
+          "id": "yellow",
+          "label": "黄色",
+          "visual": "/art/swatch-yellow.svg"
+        }
+      ],
+      "answer": "green",
+      "promptAudio": "/audio/art-06/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "黄色涂在哪里？",
+      "promptSpeak": "太阳",
+      "choices": [
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "water",
+          "label": "海水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "sun",
+      "promptAudio": "/audio/art-06/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "绿色更像什么？",
+      "promptSpeak": "叶子",
+      "choices": [
+        {
+          "id": "green",
+          "label": "叶子",
+          "visual": "/art/swatch-green.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "stop",
+          "label": "停止",
+          "visual": "/art/stop.svg"
+        }
+      ],
+      "answer": "green",
+      "promptAudio": "/audio/art-06/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：绿色",
+      "promptSpeak": "绿色",
+      "speakText": "绿色",
+      "answer": "spoken",
+      "promptAudio": "/audio/art-06/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "给太阳选颜色",
+      "promptSpeak": "黄色",
+      "choices": [
+        {
+          "id": "yellow",
+          "label": "黄色",
+          "visual": "/art/swatch-yellow.svg"
+        },
+        {
+          "id": "blue",
+          "label": "蓝色",
+          "visual": "/art/swatch-blue.svg"
+        },
+        {
+          "id": "green",
+          "label": "绿色",
+          "visual": "/art/swatch-green.svg"
+        }
+      ],
+      "answer": "yellow",
+      "promptAudio": "/audio/art-06/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "给叶子选颜色",
+      "promptSpeak": "绿色",
+      "choices": [
+        {
+          "id": "green",
+          "label": "绿色",
+          "visual": "/art/swatch-green.svg"
+        },
+        {
+          "id": "red",
+          "label": "红色",
+          "visual": "/art/swatch-red.svg"
+        },
+        {
+          "id": "yellow",
+          "label": "黄色",
+          "visual": "/art/swatch-yellow.svg"
+        }
+      ],
+      "answer": "green",
+      "promptAudio": "/audio/art-06/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "小画家贴纸！",
+  "rewardCopyZh": "小画家贴纸！",
+  "rewardSticker": "/art/sticker-art-06.svg",
+  "aDiff": "点黄色和绿色",
+  "bDiff": "听该涂哪里，点太阳或叶子",
+  "cDiff": "听两种东西，选出该用的颜色",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "AR01-001",
+    "AR05-001"
+  ]
+}

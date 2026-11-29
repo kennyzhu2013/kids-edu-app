@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "art-05",
+  "packId": "art-create",
+  "title": "画里的心情",
+  "order": 5,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "开心",
+    "难过"
+  ],
+  "audioIntro": "/audio/art-05/intro.mp3",
+  "introScript": "一幅画可以看起来很开心，也可以看起来有点难过。看脸，再说说。",
+  "introScriptZh": "一幅画可以看起来很开心，也可以看起来有点难过。看脸，再说说。",
+  "listenTitle": "画里的心情",
+  "listenVisual": "/art/cover-art-05.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点开心的脸",
+      "promptSpeak": "开心",
+      "choices": [
+        {
+          "id": "happy",
+          "label": "开心",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "sad",
+          "label": "难过",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "angry",
+          "label": "生气",
+          "visual": "/art/angry.svg"
+        }
+      ],
+      "answer": "happy",
+      "promptAudio": "/audio/art-05/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点难过的脸",
+      "promptSpeak": "难过",
+      "choices": [
+        {
+          "id": "sad",
+          "label": "难过",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "happy",
+          "label": "开心",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        }
+      ],
+      "answer": "sad",
+      "promptAudio": "/audio/art-05/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听开心，点笑脸",
+      "promptSpeak": "开心",
+      "choices": [
+        {
+          "id": "happy",
+          "label": "开心",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "sad",
+          "label": "难过",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "angry",
+          "label": "生气",
+          "visual": "/art/angry.svg"
+        }
+      ],
+      "answer": "happy",
+      "promptAudio": "/audio/art-05/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听难过，点哭脸",
+      "promptSpeak": "难过",
+      "choices": [
+        {
+          "id": "sad",
+          "label": "难过",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "happy",
+          "label": "开心",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "sad",
+      "promptAudio": "/audio/art-05/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：开心",
+      "promptSpeak": "开心",
+      "speakText": "开心",
+      "answer": "spoken",
+      "promptAudio": "/audio/art-05/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "太阳画出来，心情怎么样？",
+      "promptSpeak": "开心",
+      "choices": [
+        {
+          "id": "happy",
+          "label": "开心",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "sad",
+          "label": "难过",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "angry",
+          "label": "生气",
+          "visual": "/art/angry.svg"
+        }
+      ],
+      "answer": "happy",
+      "promptAudio": "/audio/art-05/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "一直下雨的画，更像哪种？",
+      "promptSpeak": "难过",
+      "choices": [
+        {
+          "id": "sad",
+          "label": "难过",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "happy",
+          "label": "开心",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "sad",
+      "promptAudio": "/audio/art-05/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "看懂画里的心情！",
+  "rewardCopyZh": "看懂画里的心情！",
+  "rewardSticker": "/art/sticker-art-05.svg",
+  "aDiff": "点出开心和难过",
+  "bDiff": "听心情，点对脸",
+  "cDiff": "看太阳和雨，点心情",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "AR05-001"
+  ],
+  "nextLevelId": "art-06"
+}

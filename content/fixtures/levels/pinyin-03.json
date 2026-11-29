@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "pinyin-03",
+  "packId": "pinyin-starter",
+  "title": "韵母 a o e",
+  "order": 3,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "a",
+    "o",
+    "e"
+  ],
+  "audioIntro": "/audio/pinyin-03/intro.mp3",
+  "introScript": "嘴巴可以发出 a、o、e。听一听，看嘴巴的样子。",
+  "introScriptZh": "嘴巴可以发出 a、o、e。听一听，看嘴巴的样子。",
+  "listenTitle": "a o e",
+  "listenVisual": "/art/cover-pinyin-03.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听 a，点张大的嘴",
+      "promptSpeak": "啊",
+      "choices": [
+        {
+          "id": "a",
+          "label": "张大",
+          "visual": "/art/vowel-a.svg"
+        },
+        {
+          "id": "o",
+          "label": "圆圆",
+          "visual": "/art/vowel-o.svg"
+        },
+        {
+          "id": "e",
+          "label": "扁扁",
+          "visual": "/art/vowel-e.svg"
+        }
+      ],
+      "answer": "a",
+      "promptAudio": "/audio/pinyin-03/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听 o，点圆圆的嘴",
+      "promptSpeak": "喔",
+      "choices": [
+        {
+          "id": "o",
+          "label": "圆圆",
+          "visual": "/art/vowel-o.svg"
+        },
+        {
+          "id": "a",
+          "label": "张大",
+          "visual": "/art/vowel-a.svg"
+        },
+        {
+          "id": "e",
+          "label": "扁扁",
+          "visual": "/art/vowel-e.svg"
+        }
+      ],
+      "answer": "o",
+      "promptAudio": "/audio/pinyin-03/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "再听 a，点张大的嘴",
+      "promptSpeak": "啊",
+      "choices": [
+        {
+          "id": "a",
+          "label": "a",
+          "visual": "/art/vowel-a.svg"
+        },
+        {
+          "id": "e",
+          "label": "e",
+          "visual": "/art/vowel-e.svg"
+        },
+        {
+          "id": "o",
+          "label": "o",
+          "visual": "/art/vowel-o.svg"
+        }
+      ],
+      "answer": "a",
+      "promptAudio": "/audio/pinyin-03/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听 o，点圆嘴",
+      "promptSpeak": "喔",
+      "choices": [
+        {
+          "id": "o",
+          "label": "o",
+          "visual": "/art/vowel-o.svg"
+        },
+        {
+          "id": "e",
+          "label": "e",
+          "visual": "/art/vowel-e.svg"
+        },
+        {
+          "id": "a",
+          "label": "a",
+          "visual": "/art/vowel-a.svg"
+        }
+      ],
+      "answer": "o",
+      "promptAudio": "/audio/pinyin-03/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：a",
+      "promptSpeak": "啊",
+      "speakText": "啊",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-03/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 a，点字母 a",
+      "promptSpeak": "啊",
+      "choices": [
+        {
+          "id": "a",
+          "label": "a",
+          "visual": "/art/letter-a.svg"
+        },
+        {
+          "id": "o",
+          "label": "o",
+          "visual": "/art/letter-o.svg"
+        },
+        {
+          "id": "e",
+          "label": "e",
+          "visual": "/art/letter-e.svg"
+        }
+      ],
+      "answer": "a",
+      "promptAudio": "/audio/pinyin-03/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 e，点字母 e",
+      "promptSpeak": "鹅",
+      "choices": [
+        {
+          "id": "e",
+          "label": "e",
+          "visual": "/art/letter-e.svg"
+        },
+        {
+          "id": "a",
+          "label": "a",
+          "visual": "/art/letter-a.svg"
+        },
+        {
+          "id": "o",
+          "label": "o",
+          "visual": "/art/letter-o.svg"
+        }
+      ],
+      "answer": "e",
+      "promptAudio": "/audio/pinyin-03/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：e",
+      "promptSpeak": "鹅",
+      "speakText": "鹅",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-03/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "韵母听出来啦！",
+  "rewardCopyZh": "韵母听出来啦！",
+  "rewardSticker": "/art/sticker-pinyin-03.svg",
+  "aDiff": "听声音，点嘴巴的样子",
+  "bDiff": "在三种嘴型里点出 a 或 o",
+  "cDiff": "在字母里点出 a 和 e",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "ZH02-002"
+  ],
+  "nextLevelId": "pinyin-04"
+}

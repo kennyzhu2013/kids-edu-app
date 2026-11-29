@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "music-05",
+  "packId": "music-starter",
+  "title": "一样的节奏",
+  "order": 5,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "两下",
+    "三下"
+  ],
+  "audioIntro": "/audio/music-05/intro.mp3",
+  "introScript": "有的节奏是两下，有的是三下。听一听，点出一样多的点。",
+  "introScriptZh": "有的节奏是两下，有的是三下。听一听，点出一样多的点。",
+  "listenTitle": "一样的节奏",
+  "listenVisual": "/art/cover-music-05.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听一听有几下，点一样多的点",
+      "promptSpeak": "听一听，几下",
+      "choices": [
+        {
+          "id": "three",
+          "label": "三下",
+          "visual": "/art/dots-3.svg"
+        },
+        {
+          "id": "two",
+          "label": "两下",
+          "visual": "/art/dots-2.svg"
+        },
+        {
+          "id": "star",
+          "label": "很多",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "three",
+      "soundAudio": "/audio/music/pat-3.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-05/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "再听几下",
+      "promptSpeak": "听一听，几下",
+      "choices": [
+        {
+          "id": "two",
+          "label": "两下",
+          "visual": "/art/dots-2.svg"
+        },
+        {
+          "id": "three",
+          "label": "三下",
+          "visual": "/art/dots-3.svg"
+        },
+        {
+          "id": "moon",
+          "label": "慢慢",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "two",
+      "soundAudio": "/audio/music/pat-2.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-05/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "这是三下还是两下？",
+      "promptSpeak": "听一听",
+      "choices": [
+        {
+          "id": "three",
+          "label": "三下",
+          "visual": "/art/dots-3.svg"
+        },
+        {
+          "id": "two",
+          "label": "两下",
+          "visual": "/art/dots-2.svg"
+        },
+        {
+          "id": "plane",
+          "label": "很快",
+          "visual": "/art/plane.svg"
+        }
+      ],
+      "answer": "three",
+      "soundAudio": "/audio/music/pat-3.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-05/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "这个节奏快不快？点快的",
+      "promptSpeak": "听一听，快吗",
+      "choices": [
+        {
+          "id": "plane",
+          "label": "快",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "moon",
+          "label": "慢",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "two",
+          "label": "两下",
+          "visual": "/art/dots-2.svg"
+        }
+      ],
+      "answer": "plane",
+      "soundAudio": "/audio/music/rhythm-fast.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-05/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：三下",
+      "promptSpeak": "三下",
+      "speakText": "三下",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-05/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听两下",
+      "promptSpeak": "听一听，两下",
+      "choices": [
+        {
+          "id": "two",
+          "label": "两下",
+          "visual": "/art/dots-2.svg"
+        },
+        {
+          "id": "three",
+          "label": "三下",
+          "visual": "/art/dots-3.svg"
+        },
+        {
+          "id": "loud",
+          "label": "很响",
+          "visual": "/art/loud.svg"
+        }
+      ],
+      "answer": "two",
+      "soundAudio": "/audio/music/pat-2.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-05/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听三下",
+      "promptSpeak": "听一听，三下",
+      "choices": [
+        {
+          "id": "three",
+          "label": "三下",
+          "visual": "/art/dots-3.svg"
+        },
+        {
+          "id": "two",
+          "label": "两下",
+          "visual": "/art/dots-2.svg"
+        },
+        {
+          "id": "soft",
+          "label": "轻轻",
+          "visual": "/art/soft.svg"
+        }
+      ],
+      "answer": "three",
+      "soundAudio": "/audio/music/pat-3.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-05/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "节奏对齐啦！",
+  "rewardCopyZh": "节奏对齐啦！",
+  "rewardSticker": "/art/sticker-music-05.svg",
+  "aDiff": "听三下点三个点，听两下点两个点",
+  "bDiff": "再听三下，并听一个快的",
+  "cDiff": "听两下和三下",
+  "assetsNote": "音乐短句是脚本里原创合成的，不是现成曲子。旁白另外合成。",
+  "knowledgePointIds": [
+    "AR03-002"
+  ],
+  "nextLevelId": "music-06"
+}

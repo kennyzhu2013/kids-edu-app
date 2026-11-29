@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "pinyin-04",
+  "packId": "pinyin-starter",
+  "title": "一声和四声",
+  "order": 4,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "妈",
+    "不",
+    "一声",
+    "四声"
+  ],
+  "audioIntro": "/audio/pinyin-04/intro.mp3",
+  "introScript": "有的声音平平的，有的声音往下掉。听妈，再听不。",
+  "introScriptZh": "有的声音平平的，有的声音往下掉。听妈，再听不。",
+  "listenTitle": "声调",
+  "listenVisual": "/art/cover-pinyin-04.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「妈」，点妈妈",
+      "promptSpeak": "妈",
+      "choices": [
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "stop",
+          "label": "停止",
+          "visual": "/art/stop.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        }
+      ],
+      "answer": "mom",
+      "promptAudio": "/audio/pinyin-04/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「不」，点停止",
+      "promptSpeak": "不",
+      "choices": [
+        {
+          "id": "stop",
+          "label": "停止",
+          "visual": "/art/stop.svg"
+        },
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "stop",
+      "promptAudio": "/audio/pinyin-04/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听平平的一声，点横线",
+      "promptSpeak": "妈",
+      "choices": [
+        {
+          "id": "flat",
+          "label": "一声",
+          "visual": "/art/tone-flat.svg"
+        },
+        {
+          "id": "fall",
+          "label": "四声",
+          "visual": "/art/tone-fall.svg"
+        },
+        {
+          "id": "rise",
+          "label": "二声",
+          "visual": "/art/tone-rise.svg"
+        }
+      ],
+      "answer": "flat",
+      "promptAudio": "/audio/pinyin-04/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听往下的四声，点下滑线",
+      "promptSpeak": "不",
+      "choices": [
+        {
+          "id": "fall",
+          "label": "四声",
+          "visual": "/art/tone-fall.svg"
+        },
+        {
+          "id": "flat",
+          "label": "一声",
+          "visual": "/art/tone-flat.svg"
+        },
+        {
+          "id": "dip",
+          "label": "三声",
+          "visual": "/art/tone-dip.svg"
+        }
+      ],
+      "answer": "fall",
+      "promptAudio": "/audio/pinyin-04/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：妈",
+      "promptSpeak": "妈",
+      "speakText": "妈",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-04/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听「妈」，点一声",
+      "promptSpeak": "妈",
+      "choices": [
+        {
+          "id": "flat",
+          "label": "一声",
+          "visual": "/art/tone-flat.svg"
+        },
+        {
+          "id": "fall",
+          "label": "四声",
+          "visual": "/art/tone-fall.svg"
+        },
+        {
+          "id": "rise",
+          "label": "二声",
+          "visual": "/art/tone-rise.svg"
+        }
+      ],
+      "answer": "flat",
+      "promptAudio": "/audio/pinyin-04/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听「不」，点四声",
+      "promptSpeak": "不",
+      "choices": [
+        {
+          "id": "fall",
+          "label": "四声",
+          "visual": "/art/tone-fall.svg"
+        },
+        {
+          "id": "dip",
+          "label": "三声",
+          "visual": "/art/tone-dip.svg"
+        },
+        {
+          "id": "flat",
+          "label": "一声",
+          "visual": "/art/tone-flat.svg"
+        }
+      ],
+      "answer": "fall",
+      "promptAudio": "/audio/pinyin-04/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：不",
+      "promptSpeak": "不",
+      "speakText": "不",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-04/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "声调小耳朵！",
+  "rewardCopyZh": "声调小耳朵！",
+  "rewardSticker": "/art/sticker-pinyin-04.svg",
+  "aDiff": "听词语点图，不讲声调名字",
+  "bDiff": "听出平平的一声和往下的四声",
+  "cDiff": "把一声和四声点到线上",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "ZH02-003"
+  ],
+  "nextLevelId": "pinyin-05"
+}

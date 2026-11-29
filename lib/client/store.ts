@@ -16,6 +16,7 @@ type Store = {
   child: LocalChild | null;
   token: string;
   sound: boolean;
+  music: boolean;
   pendingAge: AgeBand | null;
   parentToken: string | null;
   parentUntil: number;
@@ -27,6 +28,7 @@ const EMPTY: Store = {
   child: null,
   token: "stub-parent-token",
   sound: true,
+  music: true,
   pendingAge: null,
   parentToken: null,
   parentUntil: 0,
@@ -99,6 +101,10 @@ export function useSoundPreference() {
   return useStored().sound;
 }
 
+export function useMusicPreference() {
+  return useStored().music;
+}
+
 export function useVip() {
   return useStored().vip;
 }
@@ -151,6 +157,14 @@ export function soundEnabled() {
 
 export function setSound(sound: boolean) {
   patch({ sound });
+}
+
+export function musicEnabled() {
+  return read().music;
+}
+
+export function setMusic(music: boolean) {
+  patch({ music });
 }
 
 export function saveParentSession(token: string, ttlSec: number) {

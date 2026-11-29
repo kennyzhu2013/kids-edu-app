@@ -7,7 +7,8 @@ import { assertSprint1Content } from "../lib/content/sprint1-checks";
 async function main() {
   const catalog = loadCatalog();
   const levels = loadPlayableLevels();
-  const level = levels[0];
+  const level = levels.find((item) => item.id === "eng-starter-01");
+  if (!level) throw new Error("缺少英语第 1 关");
   const game = loadColorMatch();
 
   const fixtures = new Map(levels.map((item) => [item.id, item]));
@@ -75,6 +76,18 @@ async function main() {
     if (!fs.existsSync(path.join(publicRoot, ref.slice(1)))) throw new Error(`游戏缺少文件 ${ref}`);
   }
 
+  const layout = fs.readFileSync(path.join(import.meta.dirname, "..", "app/layout.tsx"), "utf8");
+  if (layout.includes("next/font/google") || layout.includes("fonts.googleapis.com") || layout.includes("fonts.gstatic.com")) {
+    throw new Error("页面仍在运行时加载 Google Fonts");
+  }
+  const fontFiles = fs.readdirSync(path.join(publicRoot, "fonts")).filter((name) => name.endsWith(".woff2"));
+  if (!fontFiles.some((name) => name.includes("nunito")) || !fontFiles.some((name) => name.includes("noto-sans-sc"))) {
+    throw new Error("Nunito 和 Noto Sans SC 要放在 public/fonts");
+  }
+  if (!fs.existsSync(path.join(publicRoot, "audio/music/bgm-soft.mp3"))) throw new Error("缺少背景音乐");
+  for (const animal of ["cat", "dog", "bird", "fish"]) {
+    if (!fs.existsSync(path.join(publicRoot, "audio/animals", `${animal}.mp3`))) throw new Error(`缺少${animal}叫声`);
+  }
   assertSprint1Content();
   console.log("夹具校验通过");
   console.log(`学科 ${catalog.subjects.length} · 课包 ${catalog.packs.length} · 关卡大纲 ${catalog.levels.length} · 游戏 ${catalog.games.length}`);

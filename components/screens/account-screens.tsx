@@ -29,6 +29,8 @@ import {
   setSound,
   useChild,
   useParentUnlocked,
+  setMusic,
+  useMusicPreference,
   useSoundPreference,
 } from "@/lib/client/store";
 import { alignChildSession } from "@/lib/client/session";
@@ -269,6 +271,7 @@ export function LoginScreen() {
 export function SettingsScreen() {
   const router = useRouter();
   const sound = useSoundPreference();
+  const music = useMusicPreference();
   const [accepted, setAccepted] = useState(false);
   const [recordedAt, setRecordedAt] = useState<string | null>(null);
   const [consentNote, setConsentNote] = useState("");
@@ -299,6 +302,14 @@ export function SettingsScreen() {
       >
         朗读
         <span className="text-primary">{sound ? "开" : "关"}</span>
+      </button>
+      <button
+        type="button"
+        className="mt-3 flex w-full items-center justify-between rounded-[22px] bg-white px-4 py-4 font-black shadow-sm"
+        onClick={() => setMusic(!music)}
+      >
+        背景音乐
+        <span className="text-primary">{music ? "开" : "关"}</span>
       </button>
       <div className="mt-3 grid gap-3">
         <Row href="/login" title="手机号登录" hint="短信为桩" />

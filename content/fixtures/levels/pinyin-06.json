@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "pinyin-06",
+  "packId": "pinyin-starter",
+  "title": "拼音复习",
+  "order": 6,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "m",
+    "f",
+    "a",
+    "b"
+  ],
+  "audioIntro": "/audio/pinyin-06/intro.mp3",
+  "introScript": "把听过的声音再找一找。猫、飞机、a 和 b。",
+  "introScriptZh": "把听过的声音再找一找。猫、飞机、a 和 b。",
+  "listenTitle": "再听一听",
+  "listenVisual": "/art/cover-pinyin-06.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「猫」，点猫",
+      "promptSpeak": "猫",
+      "choices": [
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "plane",
+          "label": "飞机",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        }
+      ],
+      "answer": "cat",
+      "promptAudio": "/audio/pinyin-06/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「飞机」，点飞机",
+      "promptSpeak": "飞机",
+      "choices": [
+        {
+          "id": "plane",
+          "label": "飞机",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "bird",
+          "label": "鸟",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        }
+      ],
+      "answer": "plane",
+      "promptAudio": "/audio/pinyin-06/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听 m，点猫",
+      "promptSpeak": "摸",
+      "choices": [
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "plane",
+          "label": "飞机",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "cat",
+      "promptAudio": "/audio/pinyin-06/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听 f，点飞机",
+      "promptSpeak": "佛",
+      "choices": [
+        {
+          "id": "plane",
+          "label": "飞机",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "fish",
+          "label": "鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "plane",
+      "promptAudio": "/audio/pinyin-06/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：猫",
+      "promptSpeak": "猫",
+      "speakText": "猫",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-06/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 a，点字母 a",
+      "promptSpeak": "啊",
+      "choices": [
+        {
+          "id": "a",
+          "label": "a",
+          "visual": "/art/letter-a.svg"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "visual": "/art/letter-b.svg"
+        },
+        {
+          "id": "e",
+          "label": "e",
+          "visual": "/art/letter-e.svg"
+        }
+      ],
+      "answer": "a",
+      "promptAudio": "/audio/pinyin-06/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 b，点字母 b",
+      "promptSpeak": "玻",
+      "choices": [
+        {
+          "id": "b",
+          "label": "b",
+          "visual": "/art/letter-b.svg"
+        },
+        {
+          "id": "m",
+          "label": "m",
+          "visual": "/art/letter-m.svg"
+        },
+        {
+          "id": "a",
+          "label": "a",
+          "visual": "/art/letter-a.svg"
+        }
+      ],
+      "answer": "b",
+      "promptAudio": "/audio/pinyin-06/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：a",
+      "promptSpeak": "啊",
+      "speakText": "啊",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-06/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "拼音入门完成！",
+  "rewardCopyZh": "拼音入门完成！",
+  "rewardSticker": "/art/sticker-pinyin-06.svg",
+  "aDiff": "再听词语点图",
+  "bDiff": "再听声母点图",
+  "cDiff": "再听 a 和 b，点字母",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "ZH02-001",
+    "ZH02-002"
+  ]
+}

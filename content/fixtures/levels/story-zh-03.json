@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "story-zh-03",
+  "packId": "story-zh",
+  "title": "月亮晚安",
+  "order": 3,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "月亮",
+    "晚安",
+    "星星"
+  ],
+  "audioIntro": "/audio/story-zh-03/intro.mp3",
+  "introScript": "天黑了，月亮出来。小芽对月亮说晚安。星星也眨眨眼。",
+  "introScriptZh": "天黑了，月亮出来。小芽对月亮说晚安。星星也眨眨眼。",
+  "listenTitle": "月亮晚安",
+  "listenVisual": "/art/cover-story-zh-03.svg",
+  "steps": [
+    {
+      "id": "p1",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "天黑了，月亮出来了。",
+      "promptSpeak": "天黑了，月亮出来了。",
+      "visual": "/art/story-zh-03-1.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-zh-03/p1.mp3"
+    },
+    {
+      "id": "p2",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "小芽对月亮说晚安。",
+      "promptSpeak": "小芽对月亮说晚安。",
+      "visual": "/art/story-zh-03-2.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-zh-03/p2.mp3"
+    },
+    {
+      "id": "p3",
+      "type": "page",
+      "ages": [
+        "B",
+        "C"
+      ],
+      "promptText": "小星星也眨了眨眼。",
+      "promptSpeak": "小星星也眨了眨眼。",
+      "visual": "/art/story-zh-03-3.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-zh-03/p3.mp3"
+    },
+    {
+      "id": "qa",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出月亮",
+      "promptSpeak": "月亮",
+      "choices": [
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "moon",
+      "promptAudio": "/audio/story-zh-03/qa.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "谁在说晚安？",
+      "promptSpeak": "小芽",
+      "choices": [
+        {
+          "id": "mia",
+          "label": "小芽",
+          "visual": "/art/mia.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        }
+      ],
+      "answer": "mia",
+      "promptAudio": "/audio/story-zh-03/qa2.mp3"
+    },
+    {
+      "id": "qb",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "小芽说的是什么？",
+      "promptSpeak": "晚安",
+      "choices": [
+        {
+          "id": "moon",
+          "label": "晚安",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "sun",
+          "label": "你好",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "moon",
+      "promptAudio": "/audio/story-zh-03/qb.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "这是晚上还是白天？点月亮",
+      "promptSpeak": "晚上",
+      "choices": [
+        {
+          "id": "moon",
+          "label": "晚上",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "sun",
+          "label": "白天",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "ball",
+          "label": "球",
+          "visual": "/art/ball-yellow.svg"
+        }
+      ],
+      "answer": "moon",
+      "promptAudio": "/audio/story-zh-03/qb2.mp3"
+    },
+    {
+      "id": "qc",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "后来谁也来了？",
+      "promptSpeak": "星星",
+      "choices": [
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "car",
+          "label": "汽车",
+          "visual": "/art/car.svg"
+        }
+      ],
+      "answer": "star",
+      "promptAudio": "/audio/story-zh-03/qc.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "小芽对谁说晚安？",
+      "promptSpeak": "月亮",
+      "choices": [
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "dog",
+          "label": "小狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "moon",
+      "promptAudio": "/audio/story-zh-03/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：晚安",
+      "promptSpeak": "晚安",
+      "speakText": "晚安",
+      "answer": "spoken",
+      "promptAudio": "/audio/story-zh-03/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "晚安，月亮！",
+  "rewardCopyZh": "晚安，月亮！",
+  "rewardSticker": "/art/sticker-story-zh-03.svg",
+  "aDiff": "听前两页，点出月亮和小芽",
+  "bDiff": "听出小芽说的是晚安",
+  "cDiff": "点出后来还出现了星星",
+  "assetsNote": "绘本每页都是原创矢量图，孩子点下一页往下听。",
+  "knowledgePointIds": [
+    "ZH08-002"
+  ],
+  "nextLevelId": "story-zh-04"
+}
