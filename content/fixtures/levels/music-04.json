@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "music-04",
+  "packId": "music-starter",
+  "title": "鼓和铃",
+  "order": 4,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "鼓",
+    "铃"
+  ],
+  "audioIntro": "/audio/music-04/intro.mp3",
+  "introScript": "鼓的声音咚咚的。铃的声音叮叮的。听一听是哪一个。",
+  "introScriptZh": "鼓的声音咚咚的。铃的声音叮叮的。听一听是哪一个。",
+  "listenTitle": "鼓和铃",
+  "listenVisual": "/art/cover-music-04.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "这是鼓还是铃？",
+      "promptSpeak": "听一听",
+      "choices": [
+        {
+          "id": "drum",
+          "label": "鼓",
+          "visual": "/art/drum.svg"
+        },
+        {
+          "id": "bell",
+          "label": "铃",
+          "visual": "/art/bell.svg"
+        },
+        {
+          "id": "bird",
+          "label": "鸟",
+          "visual": "/art/bird.svg"
+        }
+      ],
+      "answer": "drum",
+      "soundAudio": "/audio/music/inst-drum.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-04/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "再听一个",
+      "promptSpeak": "听一听",
+      "choices": [
+        {
+          "id": "bell",
+          "label": "铃",
+          "visual": "/art/bell.svg"
+        },
+        {
+          "id": "drum",
+          "label": "鼓",
+          "visual": "/art/drum.svg"
+        },
+        {
+          "id": "fish",
+          "label": "鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "bell",
+      "soundAudio": "/audio/music/inst-bell.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-04/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "叮叮的是什么？",
+      "promptSpeak": "听一听，叮叮",
+      "choices": [
+        {
+          "id": "bell",
+          "label": "铃",
+          "visual": "/art/bell.svg"
+        },
+        {
+          "id": "drum",
+          "label": "鼓",
+          "visual": "/art/drum.svg"
+        },
+        {
+          "id": "car",
+          "label": "汽车",
+          "visual": "/art/car.svg"
+        }
+      ],
+      "answer": "bell",
+      "soundAudio": "/audio/music/inst-bell.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-04/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "咚咚的是什么？",
+      "promptSpeak": "听一听，咚咚",
+      "choices": [
+        {
+          "id": "drum",
+          "label": "鼓",
+          "visual": "/art/drum.svg"
+        },
+        {
+          "id": "bell",
+          "label": "铃",
+          "visual": "/art/bell.svg"
+        },
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        }
+      ],
+      "answer": "drum",
+      "soundAudio": "/audio/music/inst-drum.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-04/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：铃",
+      "promptSpeak": "铃",
+      "speakText": "铃",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-04/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听鼓",
+      "promptSpeak": "听一听，是鼓吗",
+      "choices": [
+        {
+          "id": "drum",
+          "label": "鼓",
+          "visual": "/art/drum.svg"
+        },
+        {
+          "id": "bell",
+          "label": "铃",
+          "visual": "/art/bell.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "drum",
+      "soundAudio": "/audio/music/inst-drum.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-04/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听铃",
+      "promptSpeak": "听一听，是铃吗",
+      "choices": [
+        {
+          "id": "bell",
+          "label": "铃",
+          "visual": "/art/bell.svg"
+        },
+        {
+          "id": "drum",
+          "label": "鼓",
+          "visual": "/art/drum.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "bell",
+      "soundAudio": "/audio/music/inst-bell.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-04/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：鼓",
+      "promptSpeak": "鼓",
+      "speakText": "鼓",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-04/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "鼓和铃都认得！",
+  "rewardCopyZh": "鼓和铃都认得！",
+  "rewardSticker": "/art/sticker-music-04.svg",
+  "aDiff": "听鼓点鼓，听铃点铃",
+  "bDiff": "换着再听一次",
+  "cDiff": "听鼓和铃，再说鼓",
+  "assetsNote": "音乐短句是脚本里原创合成的，不是现成曲子。旁白另外合成。",
+  "knowledgePointIds": [
+    "AR03-004"
+  ],
+  "nextLevelId": "music-05"
+}

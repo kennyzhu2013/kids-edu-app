@@ -19,6 +19,11 @@
       "id": "life",
       "name": "认知",
       "tab": "认知"
+    },
+    {
+      "id": "art",
+      "name": "艺术",
+      "tab": "艺术"
     }
   ],
   "packs": [
@@ -71,6 +76,56 @@
       "ageRange": "3–6岁",
       "access": "trial",
       "accent": "#2fba8a"
+    },
+    {
+      "id": "pinyin-starter",
+      "subjectId": "lang",
+      "title": "拼音启蒙 · 听一听",
+      "summary": "声母、韵母、声调和简单音节。三岁只听词点图。",
+      "levelCount": 6,
+      "ageRange": "3–6岁",
+      "access": "trial",
+      "accent": "#f06292"
+    },
+    {
+      "id": "story-zh",
+      "subjectId": "lang",
+      "title": "绘本阅读 · 小故事",
+      "summary": "一页一页听故事，再点出里面的人和东西。",
+      "levelCount": 4,
+      "ageRange": "3–6岁",
+      "access": "trial",
+      "accent": "#ff8f6b"
+    },
+    {
+      "id": "story-en",
+      "subjectId": "eng",
+      "title": "English Stories · 英语绘本",
+      "summary": "看图听英语短句，再把听到的点出来。",
+      "levelCount": 3,
+      "ageRange": "3–6岁",
+      "access": "trial",
+      "accent": "#5b8def"
+    },
+    {
+      "id": "art-create",
+      "subjectId": "art",
+      "title": "艺术与创造 · 看一看",
+      "summary": "颜色、线条、形状，还有画里的心情。",
+      "levelCount": 6,
+      "ageRange": "3–6岁",
+      "access": "trial",
+      "accent": "#ff5fa2"
+    },
+    {
+      "id": "music-starter",
+      "subjectId": "art",
+      "title": "音乐启蒙 · 听一听",
+      "summary": "高低、快慢、强弱，还有鼓和铃。",
+      "levelCount": 6,
+      "ageRange": "3–6岁",
+      "access": "trial",
+      "accent": "#7c6cf0"
     }
   ],
   "levels": [
@@ -1053,6 +1108,484 @@
       "types": [
         "tap",
         "sort",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "pinyin-01",
+      "packId": "pinyin-starter",
+      "order": 1,
+      "title": "声母 b p",
+      "goal": "只听词语点图画，不认字母",
+      "vocab": [
+        "b",
+        "p",
+        "爸爸",
+        "苹果"
+      ],
+      "rewardCopy": "声母小明星！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "pinyin-02",
+      "packId": "pinyin-starter",
+      "order": 2,
+      "title": "声母 m f",
+      "goal": "听猫和飞机，点图画",
+      "vocab": [
+        "m",
+        "f",
+        "猫",
+        "飞机"
+      ],
+      "rewardCopy": "又认识两个声母！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "pinyin-03",
+      "packId": "pinyin-starter",
+      "order": 3,
+      "title": "韵母 a o e",
+      "goal": "听声音，点嘴巴的样子",
+      "vocab": [
+        "a",
+        "o",
+        "e"
+      ],
+      "rewardCopy": "韵母听出来啦！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "pinyin-04",
+      "packId": "pinyin-starter",
+      "order": 4,
+      "title": "一声和四声",
+      "goal": "听词语点图，不讲声调名字",
+      "vocab": [
+        "妈",
+        "不",
+        "一声",
+        "四声"
+      ],
+      "rewardCopy": "声调小耳朵！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "pinyin-05",
+      "packId": "pinyin-starter",
+      "order": 5,
+      "title": "音节 ba ma",
+      "goal": "听爸爸、妈妈点图",
+      "vocab": [
+        "ba",
+        "ma",
+        "爸爸",
+        "妈妈"
+      ],
+      "rewardCopy": "音节连起来啦！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "pinyin-06",
+      "packId": "pinyin-starter",
+      "order": 6,
+      "title": "拼音复习",
+      "goal": "再听词语点图",
+      "vocab": [
+        "m",
+        "f",
+        "a",
+        "b"
+      ],
+      "rewardCopy": "拼音入门完成！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "story-zh-01",
+      "packId": "story-zh",
+      "order": 1,
+      "title": "小芽的红帽子",
+      "goal": "听前两页，点出红帽子",
+      "vocab": [
+        "帽子",
+        "风",
+        "小芽"
+      ],
+      "rewardCopy": "红帽子找回来啦！",
+      "types": [
+        "page",
+        "tap"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "story-zh-02",
+      "packId": "story-zh",
+      "order": 2,
+      "title": "小猫等小鱼",
+      "goal": "听前两页，点出猫和鱼",
+      "vocab": [
+        "猫",
+        "鱼",
+        "等一等"
+      ],
+      "rewardCopy": "小猫等到小鱼啦！",
+      "types": [
+        "page",
+        "tap"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "story-zh-03",
+      "packId": "story-zh",
+      "order": 3,
+      "title": "月亮晚安",
+      "goal": "听前两页，点出月亮和小芽",
+      "vocab": [
+        "月亮",
+        "晚安",
+        "星星"
+      ],
+      "rewardCopy": "晚安，月亮！",
+      "types": [
+        "page",
+        "tap",
+        "speak"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "story-zh-04",
+      "packId": "story-zh",
+      "order": 4,
+      "title": "分一个苹果",
+      "goal": "听前两页，点出苹果和宝宝",
+      "vocab": [
+        "苹果",
+        "妈妈",
+        "宝宝"
+      ],
+      "rewardCopy": "会分享的贴纸！",
+      "types": [
+        "page",
+        "tap"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "story-en-01",
+      "packId": "story-en",
+      "order": 1,
+      "title": "The Red Ball",
+      "goal": "听前两页，点出 red ball",
+      "vocab": [
+        "ball",
+        "red",
+        "dog"
+      ],
+      "rewardCopy": "Red ball star!",
+      "types": [
+        "page",
+        "tap"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "story-en-02",
+      "packId": "story-en",
+      "order": 2,
+      "title": "Cat and Fish",
+      "goal": "听前两页，点出 cat 和 fish",
+      "vocab": [
+        "cat",
+        "fish",
+        "hello"
+      ],
+      "rewardCopy": "Hello, fish!",
+      "types": [
+        "page",
+        "tap"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "story-en-03",
+      "packId": "story-en",
+      "order": 3,
+      "title": "Good Night",
+      "goal": "听前两页，点出 moon 和 Mia",
+      "vocab": [
+        "moon",
+        "star",
+        "good night"
+      ],
+      "rewardCopy": "Good night star!",
+      "types": [
+        "page",
+        "tap"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "art-01",
+      "packId": "art-create",
+      "order": 1,
+      "title": "找出颜色",
+      "goal": "听红色、黄色，点色块",
+      "vocab": [
+        "红色",
+        "黄色",
+        "蓝色"
+      ],
+      "rewardCopy": "颜色小画家！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "art-02",
+      "packId": "art-create",
+      "order": 2,
+      "title": "暖色和冷色",
+      "goal": "点出太阳和海水",
+      "vocab": [
+        "暖",
+        "冷",
+        "太阳",
+        "海水"
+      ],
+      "rewardCopy": "冷暖分得清！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "art-03",
+      "packId": "art-create",
+      "order": 3,
+      "title": "点、线、圆",
+      "goal": "点出点和圆圈",
+      "vocab": [
+        "点",
+        "线",
+        "圆圈"
+      ],
+      "rewardCopy": "会看笔迹啦！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "art-04",
+      "packId": "art-create",
+      "order": 4,
+      "title": "形状拼一拼",
+      "goal": "听名字点圆和方",
+      "vocab": [
+        "圆",
+        "方",
+        "三角"
+      ],
+      "rewardCopy": "形状小建筑师！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "art-05",
+      "packId": "art-create",
+      "order": 5,
+      "title": "画里的心情",
+      "goal": "点出开心和难过",
+      "vocab": [
+        "开心",
+        "难过"
+      ],
+      "rewardCopy": "看懂画里的心情！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "art-06",
+      "packId": "art-create",
+      "order": 6,
+      "title": "给画选颜色",
+      "goal": "点黄色和绿色",
+      "vocab": [
+        "太阳",
+        "叶子",
+        "黄色",
+        "绿色"
+      ],
+      "rewardCopy": "小画家贴纸！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "music-01",
+      "packId": "music-starter",
+      "order": 1,
+      "title": "高和低",
+      "goal": "听高音点鸟，听低音点鱼",
+      "vocab": [
+        "高",
+        "低"
+      ],
+      "rewardCopy": "高低听出来啦！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "music-02",
+      "packId": "music-starter",
+      "order": 2,
+      "title": "快和慢",
+      "goal": "听快节奏点飞机，听慢节奏点月亮",
+      "vocab": [
+        "快",
+        "慢"
+      ],
+      "rewardCopy": "快慢分得清！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "music-03",
+      "packId": "music-starter",
+      "order": 3,
+      "title": "响和轻",
+      "goal": "听响的点大星星，听轻的点小声音",
+      "vocab": [
+        "响",
+        "轻"
+      ],
+      "rewardCopy": "强弱听得见！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "music-04",
+      "packId": "music-starter",
+      "order": 4,
+      "title": "鼓和铃",
+      "goal": "听鼓点鼓，听铃点铃",
+      "vocab": [
+        "鼓",
+        "铃"
+      ],
+      "rewardCopy": "鼓和铃都认得！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "music-05",
+      "packId": "music-starter",
+      "order": 5,
+      "title": "一样的节奏",
+      "goal": "听三下点三个点，听两下点两个点",
+      "vocab": [
+        "两下",
+        "三下"
+      ],
+      "rewardCopy": "节奏对齐啦！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "music-06",
+      "packId": "music-starter",
+      "order": 6,
+      "title": "给动物配声音",
+      "goal": "听铃点鸟，听鼓点狗",
+      "vocab": [
+        "铃",
+        "鼓",
+        "鸟",
+        "狗"
+      ],
+      "rewardCopy": "音乐小配乐！",
+      "types": [
+        "tap",
         "speak"
       ],
       "minutes": 2,

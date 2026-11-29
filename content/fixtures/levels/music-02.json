@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "music-02",
+  "packId": "music-starter",
+  "title": "快和慢",
+  "order": 2,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "快",
+    "慢"
+  ],
+  "audioIntro": "/audio/music-02/intro.mp3",
+  "introScript": "有的节奏很快，有的节奏很慢。听一听再点。",
+  "introScriptZh": "有的节奏很快，有的节奏很慢。听一听再点。",
+  "listenTitle": "快和慢",
+  "listenVisual": "/art/cover-music-02.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "这个快还是慢？点快的",
+      "promptSpeak": "听一听，快的",
+      "choices": [
+        {
+          "id": "plane",
+          "label": "快",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "moon",
+          "label": "慢",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "stop",
+          "label": "停",
+          "visual": "/art/stop.svg"
+        }
+      ],
+      "answer": "plane",
+      "soundAudio": "/audio/music/rhythm-fast.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-02/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "这个快还是慢？点慢的",
+      "promptSpeak": "听一听，慢的",
+      "choices": [
+        {
+          "id": "moon",
+          "label": "慢",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "plane",
+          "label": "快",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "bird",
+          "label": "鸟",
+          "visual": "/art/bird.svg"
+        }
+      ],
+      "answer": "moon",
+      "soundAudio": "/audio/music/rhythm-slow.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-02/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "再听一个快的",
+      "promptSpeak": "听一听，是快的吗",
+      "choices": [
+        {
+          "id": "plane",
+          "label": "快",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "moon",
+          "label": "慢",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        }
+      ],
+      "answer": "plane",
+      "soundAudio": "/audio/music/rhythm-fast.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-02/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "三个音连得快，点三下",
+      "promptSpeak": "听一听，几下",
+      "choices": [
+        {
+          "id": "three",
+          "label": "三下",
+          "visual": "/art/dots-3.svg"
+        },
+        {
+          "id": "two",
+          "label": "两下",
+          "visual": "/art/dots-2.svg"
+        },
+        {
+          "id": "moon",
+          "label": "慢慢",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "three",
+      "soundAudio": "/audio/music/pat-3.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-02/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：慢慢的",
+      "promptSpeak": "慢慢的",
+      "speakText": "慢慢的",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-02/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听慢的节奏",
+      "promptSpeak": "听一听，慢的",
+      "choices": [
+        {
+          "id": "moon",
+          "label": "慢",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "plane",
+          "label": "快",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "answer": "moon",
+      "soundAudio": "/audio/music/rhythm-slow.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-02/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听快的节奏",
+      "promptSpeak": "听一听，快的",
+      "choices": [
+        {
+          "id": "plane",
+          "label": "快",
+          "visual": "/art/plane.svg"
+        },
+        {
+          "id": "moon",
+          "label": "慢",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "fish",
+          "label": "鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "plane",
+      "soundAudio": "/audio/music/rhythm-fast.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-02/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "快慢分得清！",
+  "rewardCopyZh": "快慢分得清！",
+  "rewardSticker": "/art/sticker-music-02.svg",
+  "aDiff": "听快节奏点飞机，听慢节奏点月亮",
+  "bDiff": "再听快的，并跟读慢慢的",
+  "cDiff": "听慢的点月亮，听快的点飞机",
+  "assetsNote": "音乐短句是脚本里原创合成的，不是现成曲子。旁白另外合成。",
+  "knowledgePointIds": [
+    "AR03-002"
+  ],
+  "nextLevelId": "music-03"
+}

@@ -50,7 +50,9 @@
         "A",
         "B",
         "C"
-      ]
+      ],
+      "soundAudio": "/audio/animals/cat.mp3",
+      "soundOrder": "before"
     },
     {
       "id": "q2",
@@ -80,7 +82,9 @@
         "A",
         "B",
         "C"
-      ]
+      ],
+      "soundAudio": "/audio/animals/dog.mp3",
+      "soundOrder": "before"
     },
     {
       "id": "q3",
@@ -110,7 +114,9 @@
         "A",
         "B",
         "C"
-      ]
+      ],
+      "soundAudio": "/audio/animals/bird.mp3",
+      "soundOrder": "before"
     },
     {
       "id": "q4",
@@ -121,7 +127,7 @@
       ],
       "promptAudio": "/audio/eng-starter-03/q4.mp3",
       "promptText": "听叫声「meow」，点对应的英文",
-      "promptSpeak": "meow meow",
+      "promptSpeak": "Which animal?",
       "choices": [
         {
           "id": "woof",
@@ -139,7 +145,9 @@
           "visual": "/art/bird.svg"
         }
       ],
-      "answer": "meow"
+      "answer": "meow",
+      "soundAudio": "/audio/animals/cat.mp3",
+      "soundOrder": "before"
     },
     {
       "id": "q5",
@@ -151,7 +159,9 @@
       "promptText": "跟读：It's a fish",
       "promptSpeak": "It's a fish",
       "speakText": "It's a fish",
-      "answer": "spoken"
+      "answer": "spoken",
+      "soundAudio": "/audio/animals/fish.mp3",
+      "soundOrder": "before"
     },
     {
       "id": "q-speak-b",
@@ -163,7 +173,9 @@
       "promptSpeak": "fish",
       "speakText": "fish",
       "answer": "spoken",
-      "promptAudio": "/audio/eng-starter-03/q-speak-b.mp3"
+      "promptAudio": "/audio/eng-starter-03/q-speak-b.mp3",
+      "soundAudio": "/audio/animals/fish.mp3",
+      "soundOrder": "before"
     }
   ],
   "rewardStars": 3,
@@ -172,9 +184,15 @@
   "aDiff": "听名字点图",
   "bDiff": "听叫声 meow，选出 cat",
   "cDiff": "跟读 It's a fish。说完可以点「我说完了」。",
-  "assetsNote": "猫、狗、鸟、鱼是矢量插画。叫声旁白是站内英文音频。",
+  "assetsNote": "猫、狗、鸟、鱼是矢量插画。每题先播原创动物叫声，再读单词。",
   "knowledgePointIds": [
     "EN03-001"
   ],
-  "rewardSticker": "/art/sticker-eng-starter-03.svg"
+  "rewardSticker": "/art/sticker-eng-starter-03.svg",
+  "introSounds": [
+    "/audio/animals/cat.mp3",
+    "/audio/animals/dog.mp3",
+    "/audio/animals/bird.mp3",
+    "/audio/animals/fish.mp3"
+  ]
 }

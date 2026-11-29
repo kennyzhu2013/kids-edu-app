@@ -7,53 +7,47 @@ const root = path.resolve(import.meta.dirname, "..");
 const levelsDir = path.join(root, "content/fixtures/levels");
 const voiceDir = process.env.PIPER_VOICE_DIR || path.join(os.tmpdir(), "piper-voices");
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "qimeng-audio-"));
-const piper = process.env.PIPER_BIN || "piper";
 
 const VOICES = {
   zh: {
-    file: "zh_CN-huayan-medium.onnx",
-    url: "https://huggingface.co/rhasspy/piper-voices/resolve/main/zh/zh_CN/huayan/medium/zh_CN-huayan-medium.onnx",
+    file: "zh_CN-chaowen-medium.onnx",
+    url: "https://huggingface.co/rhasspy/piper-voices/resolve/main/zh/zh_CN/chaowen/medium/zh_CN-chaowen-medium.onnx",
   },
   en: {
-    file: "en_US-lessac-medium.onnx",
-    url: "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+    file: "en_US-ljspeech-medium.onnx",
+    url: "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx",
   },
 };
 
-function ensureVoice(kind) {
-  const voice = VOICES[kind];
-  const model = path.join(voiceDir, voice.file);
-  const config = `${model}.json`;
-  if (fs.existsSync(model) && fs.existsSync(config)) return model;
+function ensureVoices() {
   fs.mkdirSync(voiceDir, { recursive: true });
-  execFileSync("curl", ["-fsSL", "-o", model, voice.url], { stdio: "inherit" });
-  execFileSync("curl", ["-fsSL", "-o", config, `${voice.url}.json`], { stdio: "inherit" });
-  if (!fs.existsSync(model) || fs.statSync(model).size < 1_000_000) {
-    throw new Error(`Piper 语音模型没有下完整：${model}`);
+  for (const voice of Object.values(VOICES)) {
+    const model = path.join(voiceDir, voice.file);
+    const config = `${model}.json`;
+    if (fs.existsSync(model) && fs.existsSync(config) && fs.statSync(model).size > 1_000_000) continue;
+    execFileSync("curl", ["-fsSL", "-o", model, voice.url], { stdio: "inherit" });
+    execFileSync("curl", ["-fsSL", "-o", config, `${voice.url}.json`], { stdio: "inherit" });
+    if (!fs.existsSync(model) || fs.statSync(model).size < 1_000_000) {
+      throw new Error(`Piper 语音模型没有下完整：${model}`);
+    }
   }
-  return model;
 }
 
-const zhModel = ensureVoice("zh");
-const enModel = ensureVoice("en");
-
-function modelFor(text) {
-  return /[\u4e00-\u9fff]/.test(text) ? zhModel : enModel;
-}
+const speechJobs = [];
 
 function synthesize(text, dest) {
-  fs.mkdirSync(path.dirname(dest), { recursive: true });
-  const wav = path.join(tmp, `${Buffer.from(dest).toString("hex").slice(0, 24)}.wav`);
-  execFileSync(piper, ["--model", modelFor(text), "--output_file", wav, "--length-scale", "1.15"], {
-    input: text,
-    stdio: ["pipe", "ignore", "pipe"],
+  speechJobs.push({ text, dest });
+}
+
+function flushSpeech() {
+  if (speechJobs.length === 0) return;
+  ensureVoices();
+  const jobFile = path.join(tmp, "speech-jobs.json");
+  fs.writeFileSync(jobFile, JSON.stringify(speechJobs));
+  execFileSync("python3", [path.join(root, "scripts/piper-batch.py"), voiceDir, jobFile], {
+    stdio: "inherit",
+    env: { ...process.env, HF_HUB_OFFLINE: "1", TRANSFORMERS_OFFLINE: "1" },
   });
-  execFileSync(
-    "ffmpeg",
-    ["-y", "-loglevel", "error", "-i", wav, "-ar", "22050", "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "64k", dest],
-    { stdio: "ignore" },
-  );
-  fs.unlinkSync(wav);
 }
 
 function synthesizeGames() {
@@ -152,6 +146,173 @@ function synthesizeCues() {
   console.log("提示音 ok / again");
 }
 
+function toMp3(wav, dest) {
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  execFileSync(
+    "ffmpeg",
+    ["-y", "-loglevel", "error", "-i", wav, "-ar", "22050", "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "64k", dest],
+    { stdio: "ignore" },
+  );
+}
+
+function writeTone(samples, sampleRate, dest, target = 0.78) {
+  let peak = 0.001;
+  for (const sample of samples) peak = Math.max(peak, Math.abs(sample));
+  const edge = Math.floor(0.02 * sampleRate);
+  for (let index = 0; index < samples.length; index += 1) {
+    let gain = target / peak;
+    if (index < edge) gain *= index / edge;
+    if (index > samples.length - edge) gain *= (samples.length - index) / edge;
+    samples[index] *= gain;
+  }
+  const wav = path.join(tmp, `${path.basename(dest, ".mp3")}.wav`);
+  writeWav(wav, samples, sampleRate);
+  toMp3(wav, dest);
+  fs.unlinkSync(wav);
+}
+
+function addPad(samples, sampleRate, frequency, start, duration, amplitude) {
+  const from = Math.floor(start * sampleRate);
+  const to = Math.min(samples.length, Math.floor((start + duration) * sampleRate));
+  for (let index = from; index < to; index += 1) {
+    const time = (index - from) / sampleRate;
+    const env = Math.sin(Math.min(1, time / 0.12) * (Math.PI / 2)) * Math.min(1, (duration - time) / 0.18);
+    samples[index] += Math.sin(2 * Math.PI * frequency * time) * env * amplitude;
+  }
+}
+
+function synthesizeAnimals() {
+  const sampleRate = 22050;
+  const dir = path.join(root, "public/audio/animals");
+  fs.mkdirSync(dir, { recursive: true });
+  const clip = (seconds, paint) => {
+    const samples = new Array(Math.floor(seconds * sampleRate)).fill(0);
+    paint(samples, sampleRate);
+    return samples;
+  };
+  const meow = (samples, sampleRate, start) => {
+    const duration = 0.4;
+    const from = Math.floor(start * sampleRate);
+    const to = Math.min(samples.length, from + Math.floor(duration * sampleRate));
+    for (let index = from; index < to; index += 1) {
+      const time = (index - from) / sampleRate;
+      const env = Math.sin(Math.min(1, time / 0.035) * (Math.PI / 2)) * Math.exp(-time * 3.1);
+      const frequency = 760 - 320 * time + 70 * Math.sin(time * 14);
+      const tone =
+        Math.sin(2 * Math.PI * frequency * time) +
+        0.38 * Math.sin(2 * Math.PI * frequency * 2 * time) +
+        0.12 * Math.sin(2 * Math.PI * frequency * 3 * time);
+      samples[index] += tone * env;
+    }
+  };
+  const woof = (samples, sampleRate, start) => {
+    const duration = 0.15;
+    const from = Math.floor(start * sampleRate);
+    const to = Math.min(samples.length, from + Math.floor(duration * sampleRate));
+    for (let index = from; index < to; index += 1) {
+      const time = (index - from) / sampleRate;
+      const env = Math.sin(Math.min(1, time / 0.012) * (Math.PI / 2)) * Math.exp(-time * 16);
+      const tone = Math.sin(2 * Math.PI * 145 * time) + 0.8 * noise(index) * Math.exp(-time * 22);
+      samples[index] += tone * env;
+    }
+  };
+  const chirp = (samples, sampleRate, start, base) => {
+    const duration = 0.09;
+    const from = Math.floor(start * sampleRate);
+    const to = Math.min(samples.length, from + Math.floor(duration * sampleRate));
+    for (let index = from; index < to; index += 1) {
+      const time = (index - from) / sampleRate;
+      const env = Math.sin(Math.min(1, time / 0.01) * (Math.PI / 2)) * Math.exp(-time * 22);
+      const frequency = base + 1100 * (time / duration);
+      samples[index] += Math.sin(2 * Math.PI * frequency * time) * env;
+    }
+  };
+  const bubble = (samples, sampleRate, start) => {
+    const duration = 0.13;
+    const from = Math.floor(start * sampleRate);
+    const to = Math.min(samples.length, from + Math.floor(duration * sampleRate));
+    for (let index = from; index < to; index += 1) {
+      const time = (index - from) / sampleRate;
+      const env = Math.sin(Math.min(1, time / 0.008) * (Math.PI / 2)) * Math.exp(-time * 12);
+      const frequency = 640 * Math.exp(-time * 16);
+      samples[index] += Math.sin(2 * Math.PI * frequency * time) * env;
+    }
+  };
+  const library = {
+    cat: clip(1.05, (samples, sampleRate) => {
+      meow(samples, sampleRate, 0.04);
+      meow(samples, sampleRate, 0.52);
+    }),
+    dog: clip(0.85, (samples, sampleRate) => {
+      woof(samples, sampleRate, 0.05);
+      woof(samples, sampleRate, 0.32);
+      woof(samples, sampleRate, 0.58);
+    }),
+    bird: clip(0.95, (samples, sampleRate) => {
+      chirp(samples, sampleRate, 0.06, 2400);
+      chirp(samples, sampleRate, 0.22, 2800);
+      chirp(samples, sampleRate, 0.4, 2200);
+      chirp(samples, sampleRate, 0.62, 3100);
+    }),
+    fish: clip(0.9, (samples, sampleRate) => {
+      bubble(samples, sampleRate, 0.06);
+      bubble(samples, sampleRate, 0.28);
+      bubble(samples, sampleRate, 0.5);
+    }),
+  };
+  for (const [name, samples] of Object.entries(library)) {
+    writeTone(samples, sampleRate, path.join(dir, `${name}.mp3`));
+  }
+  console.log("动物叫声 cat / dog / bird / fish");
+}
+
+function synthesizeMusic() {
+  const sampleRate = 22050;
+  const dir = path.join(root, "public/audio/music");
+  fs.mkdirSync(dir, { recursive: true });
+  const tone = (seconds, notes) => {
+    const samples = new Array(Math.floor(seconds * sampleRate)).fill(0);
+    for (const [frequency, start, duration, amplitude] of notes) {
+      addMallet(samples, sampleRate, frequency, start, duration, amplitude);
+    }
+    return samples;
+  };
+  const pieces = {
+    "tone-high": tone(0.9, [[880, 0.08, 0.6, 0.45]]),
+    "tone-low": tone(0.9, [[196, 0.08, 0.65, 0.5]]),
+    "tone-rise": tone(1.3, [[330, 0.05, 0.4, 0.4], [440, 0.32, 0.4, 0.4], [554, 0.6, 0.45, 0.42]]),
+    "tone-fall": tone(1.3, [[554, 0.05, 0.4, 0.4], [440, 0.32, 0.4, 0.4], [330, 0.6, 0.45, 0.42]]),
+    "rhythm-fast": tone(1.25, [0, 1, 2, 3, 4, 5, 6, 7].map((index) => [523, 0.05 + index * 0.13, 0.16, 0.36])),
+    "rhythm-slow": tone(1.7, [0, 1, 2].map((index) => [392, 0.08 + index * 0.48, 0.4, 0.34])),
+    "dyn-loud": tone(0.8, [[392, 0.05, 0.55, 0.72]]),
+    "dyn-soft": tone(0.9, [[392, 0.08, 0.6, 0.16]]),
+    "inst-drum": tone(0.85, [[110, 0.05, 0.22, 0.7], [98, 0.32, 0.22, 0.62], [110, 0.56, 0.2, 0.55]]),
+    "inst-bell": tone(1.1, [[1046, 0.06, 0.55, 0.28], [1318, 0.28, 0.5, 0.22], [1568, 0.52, 0.45, 0.18]]),
+    "pat-3": tone(1.15, [[494, 0.08, 0.28, 0.4], [494, 0.38, 0.28, 0.4], [494, 0.68, 0.28, 0.4]]),
+    "pat-2": tone(1.15, [[494, 0.12, 0.34, 0.4], [494, 0.62, 0.34, 0.4]]),
+  };
+  for (const [name, samples] of Object.entries(pieces)) {
+    const target = name === "dyn-soft" ? 0.2 : name === "dyn-loud" ? 0.92 : 0.72;
+    writeTone(samples, sampleRate, path.join(dir, `${name}.mp3`), target);
+  }
+
+  const bpm = 72;
+  const beat = 60 / bpm;
+  const bars = 8;
+  const bed = new Array(Math.floor(bars * 4 * beat * sampleRate)).fill(0);
+  const scale = [261.63, 329.63, 392, 440, 523.25];
+  const pattern = [0, 2, 4, 2, 1, 2, 3, 2];
+  for (let bar = 0; bar < bars; bar += 1) {
+    pattern.forEach((degree, index) => {
+      addMallet(bed, sampleRate, scale[degree], (bar * 4 + index * 0.5) * beat, 0.36, bar % 2 === 0 ? 0.2 : 0.14);
+    });
+    addPad(bed, sampleRate, 196, bar * 4 * beat, beat * 3.2, 0.05);
+    addPad(bed, sampleRate, 246.94, bar * 4 * beat, beat * 3.2, 0.035);
+  }
+  writeTone(bed, sampleRate, path.join(dir, "bgm-soft.mp3"), 0.5);
+  console.log("原创音乐和背景循环");
+}
+
 const gamesOnly = process.argv.includes("--games");
 const levelsOnly = process.argv.includes("--levels");
 const missingOnly = process.argv.includes("--missing");
@@ -160,6 +321,9 @@ function needed(dest) {
   if (!missingOnly) return true;
   return !fs.existsSync(dest) || fs.statSync(dest).size < 400;
 }
+
+synthesizeAnimals();
+synthesizeMusic();
 
 if (!levelsOnly && !missingOnly) {
   synthesizeCues();
@@ -219,5 +383,6 @@ if (!gamesOnly) for (const name of fs.readdirSync(levelsDir)) {
   if (count > 0 && count % 20 === 0) console.log(`已合成 ${count}`);
 }
 
+flushSpeech();
 fs.rmSync(tmp, { recursive: true, force: true });
-if (!gamesOnly) console.log(`音频 ${count} 条 · 中文 huayan · 英文 lessac`);
+if (!gamesOnly) console.log(`排队语音 ${count} 条`);

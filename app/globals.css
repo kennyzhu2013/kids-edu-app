@@ -43,7 +43,9 @@
   --color-sun: var(--sun);
   --color-leaf: var(--leaf);
   --color-sky: var(--sky);
-  --font-sans: var(--font-noto), var(--font-nunito), "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-nunito: "Nunito", "Trebuchet MS", sans-serif;
+  --font-noto: "Noto Sans SC", "PingFang SC", sans-serif;
+  --font-sans: var(--font-noto), var(--font-nunito), sans-serif;
   --radius-xl: var(--radius);
 }
 

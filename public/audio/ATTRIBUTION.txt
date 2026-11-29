@@ -1,0 +1,17 @@
+Spoken lines are generated for this project with Piper TTS.
+
+Chinese voice: zh_CN-chaowen-medium
+Source: https://huggingface.co/rhasspy/piper-voices
+Dataset: https://github.com/OHF-Voice/voice-datasets
+License: CC0
+The recordings are shifted up 6 semitones with ffmpeg rubberband so the narrator sits higher than the original adult recording. Tone contours stay in the same shape.
+
+English voice: en_US-ljspeech-medium
+Source: https://huggingface.co/rhasspy/piper-voices
+Dataset: https://keithito.com/LJ-Speech-Dataset/
+License: public domain
+Shifted up 3 semitones the same way.
+
+Xiao Ya was not used: its training set is non-commercial. Lessac stays out of the new files because that Blizzard voice is research-only.
+
+Animal calls in public/audio/animals/ and the music in public/audio/music/ (including bgm-soft.mp3) are original sounds synthesized by scripts/generate-audio.mjs. No commercial recordings and no scraped audio.

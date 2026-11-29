@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "art-02",
+  "packId": "art-create",
+  "title": "暖色和冷色",
+  "order": 2,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "暖",
+    "冷",
+    "太阳",
+    "海水"
+  ],
+  "audioIntro": "/audio/art-02/intro.mp3",
+  "introScript": "太阳和红色暖暖的。月亮、海水冷冷的。看一看，点一点。",
+  "introScriptZh": "太阳和红色暖暖的。月亮、海水冷冷的。看一看，点一点。",
+  "listenTitle": "暖色和冷色",
+  "listenVisual": "/art/cover-art-02.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出暖暖的太阳",
+      "promptSpeak": "太阳",
+      "choices": [
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "water",
+          "label": "海水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "sun",
+      "promptAudio": "/audio/art-02/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出冷冷的海水",
+      "promptSpeak": "海水",
+      "choices": [
+        {
+          "id": "water",
+          "label": "海水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "water",
+      "promptAudio": "/audio/art-02/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听暖暖的，点太阳",
+      "promptSpeak": "暖暖的",
+      "choices": [
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "water",
+          "label": "海水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "sun",
+      "promptAudio": "/audio/art-02/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听冷冷的，点海水",
+      "promptSpeak": "冷冷的",
+      "choices": [
+        {
+          "id": "water",
+          "label": "海水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        }
+      ],
+      "answer": "water",
+      "promptAudio": "/audio/art-02/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：暖暖的",
+      "promptSpeak": "暖暖的",
+      "speakText": "暖暖的",
+      "answer": "spoken",
+      "promptAudio": "/audio/art-02/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "红色是暖还是冷？点暖的太阳",
+      "promptSpeak": "红色",
+      "choices": [
+        {
+          "id": "sun",
+          "label": "暖",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "water",
+          "label": "冷",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "moon",
+          "label": "冷",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "sun",
+      "promptAudio": "/audio/art-02/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "蓝色是冷还是暖？点冷的海水",
+      "promptSpeak": "蓝色",
+      "choices": [
+        {
+          "id": "water",
+          "label": "冷",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "sun",
+          "label": "暖",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "apple",
+          "label": "暖",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "water",
+      "promptAudio": "/audio/art-02/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "冷暖分得清！",
+  "rewardCopyZh": "冷暖分得清！",
+  "rewardSticker": "/art/sticker-art-02.svg",
+  "aDiff": "点出太阳和海水",
+  "bDiff": "听暖暖的、冷冷的再点",
+  "cDiff": "听红色点暖，听蓝色点冷",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "AR01-002"
+  ],
+  "nextLevelId": "art-03"
+}

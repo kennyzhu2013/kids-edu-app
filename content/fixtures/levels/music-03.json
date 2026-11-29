@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "music-03",
+  "packId": "music-starter",
+  "title": "响和轻",
+  "order": 3,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "响",
+    "轻"
+  ],
+  "audioIntro": "/audio/music-03/intro.mp3",
+  "introScript": "有的声音很响，有的声音轻轻的。轻轻的也不会吓到人。",
+  "introScriptZh": "有的声音很响，有的声音轻轻的。轻轻的也不会吓到人。",
+  "listenTitle": "响和轻",
+  "listenVisual": "/art/cover-music-03.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "这个声音响不响？点响的",
+      "promptSpeak": "听一听，响的",
+      "choices": [
+        {
+          "id": "loud",
+          "label": "响",
+          "visual": "/art/loud.svg"
+        },
+        {
+          "id": "soft",
+          "label": "轻",
+          "visual": "/art/soft.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "loud",
+      "soundAudio": "/audio/music/dyn-loud.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-03/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "这个声音轻不轻？点轻的",
+      "promptSpeak": "听一听，轻的",
+      "choices": [
+        {
+          "id": "soft",
+          "label": "轻",
+          "visual": "/art/soft.svg"
+        },
+        {
+          "id": "loud",
+          "label": "响",
+          "visual": "/art/loud.svg"
+        },
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        }
+      ],
+      "answer": "soft",
+      "soundAudio": "/audio/music/dyn-soft.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-03/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "再听响的声音",
+      "promptSpeak": "听一听，很响",
+      "choices": [
+        {
+          "id": "loud",
+          "label": "响",
+          "visual": "/art/loud.svg"
+        },
+        {
+          "id": "soft",
+          "label": "轻",
+          "visual": "/art/soft.svg"
+        },
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        }
+      ],
+      "answer": "loud",
+      "soundAudio": "/audio/music/dyn-loud.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-03/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "再听轻轻的声音",
+      "promptSpeak": "听一听，轻轻的",
+      "choices": [
+        {
+          "id": "soft",
+          "label": "轻",
+          "visual": "/art/soft.svg"
+        },
+        {
+          "id": "loud",
+          "label": "响",
+          "visual": "/art/loud.svg"
+        },
+        {
+          "id": "car",
+          "label": "汽车",
+          "visual": "/art/car.svg"
+        }
+      ],
+      "answer": "soft",
+      "soundAudio": "/audio/music/dyn-soft.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-03/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：轻轻的",
+      "promptSpeak": "轻轻的",
+      "speakText": "轻轻的",
+      "answer": "spoken",
+      "promptAudio": "/audio/music-03/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "睡觉时要哪一种？",
+      "promptSpeak": "轻轻的",
+      "choices": [
+        {
+          "id": "soft",
+          "label": "轻轻",
+          "visual": "/art/soft.svg"
+        },
+        {
+          "id": "loud",
+          "label": "很响",
+          "visual": "/art/loud.svg"
+        },
+        {
+          "id": "stop",
+          "label": "不要",
+          "visual": "/art/stop.svg"
+        }
+      ],
+      "answer": "soft",
+      "soundAudio": "/audio/music/dyn-soft.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-03/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听很响的一声",
+      "promptSpeak": "很响",
+      "choices": [
+        {
+          "id": "loud",
+          "label": "很响",
+          "visual": "/art/loud.svg"
+        },
+        {
+          "id": "soft",
+          "label": "轻轻",
+          "visual": "/art/soft.svg"
+        },
+        {
+          "id": "fish",
+          "label": "鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "loud",
+      "soundAudio": "/audio/music/dyn-loud.mp3",
+      "soundOrder": "after",
+      "promptAudio": "/audio/music-03/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "强弱听得见！",
+  "rewardCopyZh": "强弱听得见！",
+  "rewardSticker": "/art/sticker-music-03.svg",
+  "aDiff": "听响的点大星星，听轻的点小声音",
+  "bDiff": "再听响和轻",
+  "cDiff": "听轻的和响的，点对图标",
+  "assetsNote": "音乐短句是脚本里原创合成的，不是现成曲子。旁白另外合成。",
+  "knowledgePointIds": [
+    "AR03-003"
+  ],
+  "nextLevelId": "music-04"
+}

@@ -21,10 +21,18 @@ function isPlayableUrl(asset: string) {
 }
 
 let activeAudio: HTMLAudioElement | null = null;
+let playGeneration = 0;
+
+function duckMusic(on: boolean) {
+  if (typeof window === "undefined") return;
+  window.dispatchEvent(new CustomEvent("qimeng-duck", { detail: on }));
+}
 
 export function stopSpeech() {
+  playGeneration += 1;
   activeAudio?.pause();
   activeAudio = null;
+  duckMusic(false);
   if (typeof window === "undefined" || !window.speechSynthesis) return;
   try {
     window.speechSynthesis.cancel();
@@ -53,41 +61,87 @@ function speakAsync(text: string): Promise<SpeakResult> {
   });
 }
 
-function startPrompt(asset: string | undefined, fallback: string) {
+export type LessonClip = {
+  speechUrl?: string;
+  speechText?: string;
+  soundUrl?: string;
+  soundOrder?: "before" | "after";
+  before?: string[];
+};
+
+function clipUrls(clip: LessonClip) {
+  const speech = clip.speechUrl && isPlayableUrl(clip.speechUrl) ? clip.speechUrl : "";
+  const sound = clip.soundUrl && isPlayableUrl(clip.soundUrl) ? clip.soundUrl : "";
+  const lead = (clip.before ?? []).filter((item) => item && isPlayableUrl(item));
+  const pair = sound && speech ? (clip.soundOrder === "after" ? [speech, sound] : [sound, speech]) : [sound || speech];
+  return [...lead, ...pair.filter(Boolean)];
+}
+
+function startSequence(urls: string[], fallback: string) {
   stopSpeech();
   if (!soundEnabled()) {
     return { immediate: "muted" as const, done: Promise.resolve("muted" as const) };
   }
-  if (asset && isPlayableUrl(asset)) {
-    let resolveDone: (result: SpeakResult) => void = () => undefined;
-    const done = new Promise<SpeakResult>((resolve) => {
-      resolveDone = resolve;
-    });
+  const list = urls.filter((item) => item && isPlayableUrl(item));
+  if (list.length === 0) {
+    duckMusic(true);
+    const spoken = speakAsync(fallback).finally(() => duckMusic(false));
+    return { immediate: "played" as const, done: spoken };
+  }
+  const generation = playGeneration;
+  duckMusic(true);
+  let resolveDone: (result: SpeakResult) => void = () => undefined;
+  const done = new Promise<SpeakResult>((resolve) => {
+    resolveDone = resolve;
+  });
+  let settled = false;
+  const finish = (result: SpeakResult) => {
+    if (settled || generation !== playGeneration) return;
+    settled = true;
+    activeAudio = null;
+    duckMusic(false);
+    resolveDone(result);
+  };
+  const playAt = (index: number) => {
+    if (generation !== playGeneration) return;
+    if (index >= list.length) {
+      finish("played");
+      return;
+    }
     try {
-      const audio = new Audio(asset);
+      const audio = new Audio(list[index]);
       activeAudio = audio;
-      let settled = false;
-      const finish = (result: SpeakResult) => {
-        if (settled) return;
-        settled = true;
+      const next = () => {
         if (activeAudio === audio) activeAudio = null;
-        resolveDone(result);
+        playAt(index + 1);
       };
-      audio.onended = () => finish("played");
+      audio.onended = () => next();
       audio.onerror = () => {
-        void speakAsync(fallback).then(finish);
+        if (index === list.length - 1 && index === 0) void speakAsync(fallback).then(finish);
+        else next();
       };
       void audio.play().catch(() => {
-        void speakAsync(fallback).then(finish);
+        if (index === 0 && list.length === 1) void speakAsync(fallback).then(finish);
+        else next();
       });
-      return { immediate: "played" as const, done };
     } catch {
-      const spoken = speakAsync(fallback);
-      return { immediate: "unavailable" as const, done: spoken };
+      void speakAsync(fallback).then(finish);
     }
-  }
-  const spoken = speakAsync(fallback);
-  return { immediate: "played" as const, done: spoken };
+  };
+  playAt(0);
+  return { immediate: "played" as const, done };
+}
+
+function startPrompt(asset: string | undefined, fallback: string) {
+  return startSequence(asset && isPlayableUrl(asset) ? [asset] : [], fallback);
+}
+
+export function playLesson(clip: LessonClip) {
+  return startSequence(clipUrls(clip), clip.speechText ?? "").immediate;
+}
+
+export function playLessonAsync(clip: LessonClip) {
+  return startSequence(clipUrls(clip), clip.speechText ?? "").done;
 }
 
 /** 有 http(s) 或站内地址才播文件。`asset:` 只是占位，没有媒体时改走朗读。 */

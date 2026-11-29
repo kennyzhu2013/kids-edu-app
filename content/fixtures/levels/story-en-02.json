@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "story-en-02",
+  "packId": "story-en",
+  "title": "Cat and Fish",
+  "order": 2,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "cat",
+    "fish",
+    "hello"
+  ],
+  "audioIntro": "/audio/story-en-02/intro.mp3",
+  "introScript": "The cat sees a fish. The fish swims away. The cat says hello.",
+  "introScriptZh": "小猫看见小鱼。小鱼游走了。小猫说 hello。",
+  "listenTitle": "Cat and Fish",
+  "listenVisual": "/art/cover-story-en-02.svg",
+  "steps": [
+    {
+      "id": "p1",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "The cat sees a fish.",
+      "promptSpeak": "The cat sees a fish.",
+      "visual": "/art/story-en-02-1.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-en-02/p1.mp3"
+    },
+    {
+      "id": "p2",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "The fish swims away.",
+      "promptSpeak": "The fish swims away.",
+      "visual": "/art/story-en-02-2.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-en-02/p2.mp3"
+    },
+    {
+      "id": "p3",
+      "type": "page",
+      "ages": [
+        "B",
+        "C"
+      ],
+      "promptText": "The cat says hello.",
+      "promptSpeak": "The cat says hello.",
+      "visual": "/art/story-en-02-3.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-en-02/p3.mp3"
+    },
+    {
+      "id": "qa",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出 cat",
+      "promptSpeak": "cat",
+      "choices": [
+        {
+          "id": "cat",
+          "label": "cat",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "dog",
+          "label": "dog",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "bird",
+          "label": "bird",
+          "visual": "/art/bird.svg"
+        }
+      ],
+      "answer": "cat",
+      "promptAudio": "/audio/story-en-02/qa.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出 fish",
+      "promptSpeak": "fish",
+      "choices": [
+        {
+          "id": "fish",
+          "label": "fish",
+          "visual": "/art/fish.svg"
+        },
+        {
+          "id": "bird",
+          "label": "bird",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "cat",
+          "label": "cat",
+          "visual": "/art/cat.svg"
+        }
+      ],
+      "answer": "fish",
+      "promptAudio": "/audio/story-en-02/qa2.mp3"
+    },
+    {
+      "id": "qb",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "谁游走了？",
+      "promptSpeak": "fish",
+      "choices": [
+        {
+          "id": "fish",
+          "label": "fish",
+          "visual": "/art/fish.svg"
+        },
+        {
+          "id": "cat",
+          "label": "cat",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "plane",
+          "label": "plane",
+          "visual": "/art/plane.svg"
+        }
+      ],
+      "answer": "fish",
+      "promptAudio": "/audio/story-en-02/qb.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "谁看见了鱼？",
+      "promptSpeak": "cat",
+      "choices": [
+        {
+          "id": "cat",
+          "label": "cat",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "dog",
+          "label": "dog",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "mom",
+          "label": "mom",
+          "visual": "/art/mom.svg"
+        }
+      ],
+      "answer": "cat",
+      "promptAudio": "/audio/story-en-02/qb2.mp3"
+    },
+    {
+      "id": "qc",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 hello，点开心",
+      "promptSpeak": "hello",
+      "choices": [
+        {
+          "id": "happy",
+          "label": "hello",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "sad",
+          "label": "bye",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "angry",
+          "label": "no",
+          "visual": "/art/angry.svg"
+        }
+      ],
+      "answer": "happy",
+      "promptAudio": "/audio/story-en-02/qc.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 fish，点鱼",
+      "promptSpeak": "fish",
+      "choices": [
+        {
+          "id": "fish",
+          "label": "fish",
+          "visual": "/art/fish.svg"
+        },
+        {
+          "id": "dog",
+          "label": "dog",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "hat",
+          "label": "hat",
+          "visual": "/art/hat.svg"
+        }
+      ],
+      "answer": "fish",
+      "promptAudio": "/audio/story-en-02/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "Hello, fish!",
+  "rewardCopyZh": "你好，小鱼！",
+  "rewardSticker": "/art/sticker-story-en-02.svg",
+  "aDiff": "听前两页，点出 cat 和 fish",
+  "bDiff": "点出游走的 fish",
+  "cDiff": "听 hello，点开心的脸",
+  "assetsNote": "绘本每页都是原创矢量图，孩子点下一页往下听。",
+  "knowledgePointIds": [
+    "EN07-001"
+  ],
+  "nextLevelId": "story-en-03"
+}

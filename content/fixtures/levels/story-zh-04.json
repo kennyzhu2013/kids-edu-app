@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "id": "story-zh-04",
+  "packId": "story-zh",
+  "title": "分一个苹果",
+  "order": 4,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "苹果",
+    "妈妈",
+    "宝宝"
+  ],
+  "audioIntro": "/audio/story-zh-04/intro.mp3",
+  "introScript": "妈妈有两个苹果。她分一个给宝宝。两个人都有苹果。",
+  "introScriptZh": "妈妈有两个苹果。她分一个给宝宝。两个人都有苹果。",
+  "listenTitle": "分一个苹果",
+  "listenVisual": "/art/cover-story-zh-04.svg",
+  "steps": [
+    {
+      "id": "p1",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "妈妈拿着两个苹果。",
+      "promptSpeak": "妈妈拿着两个苹果。",
+      "visual": "/art/story-zh-04-1.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-zh-04/p1.mp3"
+    },
+    {
+      "id": "p2",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "妈妈分一个给宝宝。",
+      "promptSpeak": "妈妈分一个给宝宝。",
+      "visual": "/art/story-zh-04-2.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-zh-04/p2.mp3"
+    },
+    {
+      "id": "p3",
+      "type": "page",
+      "ages": [
+        "B",
+        "C"
+      ],
+      "promptText": "妈妈和宝宝都有苹果，一起笑。",
+      "promptSpeak": "妈妈和宝宝都有苹果，一起笑。",
+      "visual": "/art/story-zh-04-3.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-zh-04/p3.mp3"
+    },
+    {
+      "id": "qa",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出苹果",
+      "promptSpeak": "苹果",
+      "choices": [
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "ball",
+          "label": "球",
+          "visual": "/art/ball-red.svg"
+        },
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        }
+      ],
+      "answer": "apple",
+      "promptAudio": "/audio/story-zh-04/qa.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出宝宝",
+      "promptSpeak": "宝宝",
+      "choices": [
+        {
+          "id": "baby",
+          "label": "宝宝",
+          "visual": "/art/baby.svg"
+        },
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        }
+      ],
+      "answer": "baby",
+      "promptAudio": "/audio/story-zh-04/qa2.mp3"
+    },
+    {
+      "id": "qb",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "苹果分给了谁？",
+      "promptSpeak": "宝宝",
+      "choices": [
+        {
+          "id": "baby",
+          "label": "宝宝",
+          "visual": "/art/baby.svg"
+        },
+        {
+          "id": "dog",
+          "label": "狗",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "bird",
+          "label": "鸟",
+          "visual": "/art/bird.svg"
+        }
+      ],
+      "answer": "baby",
+      "promptAudio": "/audio/story-zh-04/qb.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "是谁在分苹果？",
+      "promptSpeak": "妈妈",
+      "choices": [
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "mia",
+          "label": "小芽",
+          "visual": "/art/mia.svg"
+        }
+      ],
+      "answer": "mom",
+      "promptAudio": "/audio/story-zh-04/qb2.mp3"
+    },
+    {
+      "id": "qc",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "分完以后怎样？",
+      "promptSpeak": "都有苹果",
+      "choices": [
+        {
+          "id": "happy",
+          "label": "都有",
+          "visual": "/art/happy.svg"
+        },
+        {
+          "id": "sad",
+          "label": "没有了",
+          "visual": "/art/sad.svg"
+        },
+        {
+          "id": "stop",
+          "label": "不能分",
+          "visual": "/art/stop.svg"
+        }
+      ],
+      "answer": "happy",
+      "promptAudio": "/audio/story-zh-04/qc.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "点出苹果",
+      "promptSpeak": "苹果",
+      "choices": [
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "bread",
+          "label": "面包",
+          "visual": "/art/bread.svg"
+        },
+        {
+          "id": "milk",
+          "label": "牛奶",
+          "visual": "/art/milk.svg"
+        }
+      ],
+      "answer": "apple",
+      "promptAudio": "/audio/story-zh-04/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "会分享的贴纸！",
+  "rewardCopyZh": "会分享的贴纸！",
+  "rewardSticker": "/art/sticker-story-zh-04.svg",
+  "aDiff": "听前两页，点出苹果和宝宝",
+  "bDiff": "点出苹果分给了谁",
+  "cDiff": "点出两个人都有苹果",
+  "assetsNote": "绘本每页都是原创矢量图，孩子点下一页往下听。",
+  "knowledgePointIds": [
+    "ZH08-003"
+  ]
+}

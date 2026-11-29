@@ -16,7 +16,7 @@ import { ApiError, api, failureKind, type FailureKind } from "@/lib/client/api";
 import { reportLevelComplete, reportLevelEnter, reportLevelPause, reportStep } from "@/lib/client/report-learning";
 import { readChild, useChild } from "@/lib/client/store";
 import { errorCauseForStep } from "@/lib/learning/events";
-import { playCue, playPrompt, playPromptAsync, stopSpeech, voiceCaption } from "@/lib/client/speech";
+import { playCue, playLesson, playLessonAsync, stopSpeech, voiceCaption, type LessonClip } from "@/lib/client/speech";
 import { stepsForAge } from "@/lib/content/level-steps";
 import type { StepAttempt } from "@/lib/content/score-math";
 import type { LevelDocument } from "@/lib/content/schemas";
@@ -113,7 +113,7 @@ export function LevelPlayer({ levelId }: { levelId: string }) {
 
   useEffect(() => {
     if (phase !== "quiz" || !step?.promptSpeak) return;
-    playPrompt(step.promptAudio, step.promptSpeak);
+    playLesson(clipFor(step));
   }, [phase, step]);
 
   if (problem) {
@@ -151,7 +151,12 @@ export function LevelPlayer({ levelId }: { levelId: string }) {
 
   async function playIntro() {
     setSpeaking(true);
-    const result = await playPromptAsync(level!.audioIntro, level!.introScript);
+    const result = await playLessonAsync({
+      before: level!.introSounds,
+      speechUrl: level!.audioIntro,
+      speechText: level!.introScript,
+      soundOrder: "before",
+    });
     setSpeaking(false);
     setVoiceNote(voiceCaption(result));
   }
@@ -275,7 +280,7 @@ export function LevelPlayer({ levelId }: { levelId: string }) {
     if (mistakes.current >= 2) {
       revealHint();
       if (step?.type === "speak") {
-        playPrompt(step.promptAudio, step.speakText || step.promptSpeak || "");
+        playLesson(clipFor(step));
         const stepId = step.id;
         window.setTimeout(() => {
           record({ id: stepId, speak: "said_wrong" });
@@ -380,6 +385,48 @@ export function LevelPlayer({ levelId }: { levelId: string }) {
         </div>
       ) : null}
 
+      {phase === "quiz" && step?.type === "page" ? (
+        <div className="flex flex-1 flex-col">
+          <button
+            type="button"
+            className="mx-auto mt-4 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 font-black shadow-sm"
+            onClick={() => {
+              const result = playLesson(clipFor(step));
+              setVoiceNote(voiceCaption(result));
+            }}
+          >
+            <Volume2 className="size-5 text-primary" />
+            再听一次
+          </button>
+          {voiceNote ? <p className="mt-2 text-center text-sm text-muted-foreground">{voiceNote}</p> : null}
+          {step.visual ? (
+            <Image src={step.visual} alt="" width={280} height={168} unoptimized className="mx-auto mt-4 h-auto w-full max-w-[280px]" />
+          ) : null}
+          <p className="mt-4 text-center text-xl font-black leading-8">{step.promptText}</p>
+          <div className="mt-auto pt-6">
+            <BigButton
+              disabled={busy}
+              onClick={() => {
+                reportStep({
+                  attemptId: eventId.current,
+                  levelId: level.id,
+                  stepId: step.id,
+                  knowledgePointIds: stepPoints(step),
+                  type: "question_answered",
+                  correct: true,
+                  errorCause: null,
+                  durationMs: stepDuration(),
+                });
+                record({ id: step.id, choice: "next" });
+                succeed();
+              }}
+            >
+              下一页
+            </BigButton>
+          </div>
+        </div>
+      ) : null}
+
       {phase === "quiz" && step?.type === "speak" ? (
         <SpeakBoard
           step={step}
@@ -474,7 +521,7 @@ export function LevelPlayer({ levelId }: { levelId: string }) {
             type="button"
             className="mx-auto mt-5 inline-flex max-w-full items-center gap-2 rounded-full bg-white px-4 py-2 font-black shadow-sm"
             onClick={() => {
-              const result = playPrompt(step.promptAudio, step.promptSpeak ?? "");
+              const result = playLesson(clipFor(step));
               setVoiceNote(voiceCaption(result));
             }}
           >
@@ -603,6 +650,15 @@ export function LevelPlayer({ levelId }: { levelId: string }) {
       </Dialog>
     </div>
   );
+}
+
+function clipFor(step: Step): LessonClip {
+  return {
+    speechUrl: step.promptAudio,
+    speechText: step.promptSpeak,
+    soundUrl: step.soundAudio,
+    soundOrder: step.soundOrder,
+  };
 }
 
 function ProgressDots({ total, active }: { total: number; active: number }) {

@@ -1,7 +1,8 @@
 import { loadCurriculum } from "@/lib/content/curriculum";
 import { loadCatalog, loadGameConfigs, loadPlayableLevels } from "@/lib/content/load";
 
-const PRODUCT_SUBJECTS = ["lang", "math", "eng", "life"];
+const PRODUCT_SUBJECTS = ["lang", "math", "eng", "life", "art"];
+const NEW_PACKS = ["pinyin-starter", "story-zh", "story-en", "art-create", "music-starter"];
 const PLANNING_SUBJECTS = ["ZH", "EN", "MA", "SC", "HL", "SE", "AR"];
 const GAME_TAGS: Record<string, string> = {
   "game-color-match": "colors",
@@ -28,7 +29,23 @@ export function assertSprint1Content() {
     throw new Error("规划学科不能和产品学科共用 id");
   }
   const pointIds = new Set(curriculum.points.map((item) => item.code));
-  if (levels.length !== 50) throw new Error("可玩关卡应是 50 关");
+  if (levels.length !== 75) throw new Error(`可玩关卡应是 75 关，实际 ${levels.length}`);
+  for (const packId of NEW_PACKS) {
+    if (!catalog.packs.some((pack) => pack.id === packId)) throw new Error(`缺少课包 ${packId}`);
+    if (!levels.some((level) => level.packId === packId)) throw new Error(`${packId} 还不能玩`);
+  }
+  if (!levels.some((level) => level.packId === "story-zh" && level.steps.some((step) => step.type === "page"))) {
+    throw new Error("中文绘本要能一页一页翻");
+  }
+  if (!levels.some((level) => level.packId === "story-en" && level.steps.some((step) => step.type === "page"))) {
+    throw new Error("英语绘本要能一页一页翻");
+  }
+  if (!levels.some((level) => level.packId === "music-starter" && level.steps.some((step) => step.soundAudio?.startsWith("/audio/music/")))) {
+    throw new Error("音乐关要带上音乐短句");
+  }
+  const animalLevel = levels.find((level) => level.id === "eng-starter-03");
+  if (!animalLevel?.introSounds?.includes("/audio/animals/cat.mp3")) throw new Error("英语动物关开场要有叫声");
+  if (!animalLevel.steps.some((step) => step.soundAudio === "/audio/animals/dog.mp3")) throw new Error("英语动物关要能听到狗叫");
   for (const level of levels) {
     if (level.knowledgePointIds.length === 0) throw new Error(`${level.id} 缺少知识点`);
     for (const pointId of level.knowledgePointIds) {
@@ -52,12 +69,19 @@ export function assertSprint1Content() {
       throw new Error(`${level.id} 应属于生活数学 MA09`);
     }
   }
-  for (const code of ["ZH02-001", "MA03-001"]) {
+  for (const code of ["MA03-001"]) {
     const used = levels.some(
       (level) =>
         level.knowledgePointIds.includes(code) || level.steps.some((step) => step.knowledgePointIds.includes(code)),
     );
     if (used) throw new Error(`${code} 只留在目录骨架里，不要打到现有关卡`);
+  }
+  for (const level of levels) {
+    const usesInitial = level.knowledgePointIds.includes("ZH02-001") || level.steps.some((step) => step.knowledgePointIds.includes("ZH02-001"));
+    if (usesInitial && level.packId !== "pinyin-starter") throw new Error(`${level.id} 不该把声母挂到别的课`);
+  }
+  if (!levels.some((level) => level.packId === "pinyin-starter" && level.knowledgePointIds.includes("ZH02-001"))) {
+    throw new Error("拼音包要用到声母知识点");
   }
   if (games.length !== 5) throw new Error("游戏应仍是 5 个");
   for (const game of games) {

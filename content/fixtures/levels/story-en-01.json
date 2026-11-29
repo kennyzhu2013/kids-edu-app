@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "story-en-01",
+  "packId": "story-en",
+  "title": "The Red Ball",
+  "order": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "ball",
+    "red",
+    "dog"
+  ],
+  "audioIntro": "/audio/story-en-01/intro.mp3",
+  "introScript": "Mia finds a red ball. The ball rolls away. The dog brings it back.",
+  "introScriptZh": "小芽找到一个红球。球滚走了，小狗把它叼回来。看图听英语。",
+  "listenTitle": "The Red Ball",
+  "listenVisual": "/art/cover-story-en-01.svg",
+  "steps": [
+    {
+      "id": "p1",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "Mia has a red ball.",
+      "promptSpeak": "Mia has a red ball.",
+      "visual": "/art/story-en-01-1.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-en-01/p1.mp3"
+    },
+    {
+      "id": "p2",
+      "type": "page",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "The ball rolls away.",
+      "promptSpeak": "The ball rolls away.",
+      "visual": "/art/story-en-01-2.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-en-01/p2.mp3"
+    },
+    {
+      "id": "p3",
+      "type": "page",
+      "ages": [
+        "B",
+        "C"
+      ],
+      "promptText": "The dog brings the ball back.",
+      "promptSpeak": "The dog brings the ball back.",
+      "visual": "/art/story-en-01-3.svg",
+      "answer": "next",
+      "promptAudio": "/audio/story-en-01/p3.mp3"
+    },
+    {
+      "id": "qa",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出 red ball",
+      "promptSpeak": "red ball",
+      "choices": [
+        {
+          "id": "ball",
+          "label": "red ball",
+          "visual": "/art/ball-red.svg"
+        },
+        {
+          "id": "cat",
+          "label": "cat",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "hat",
+          "label": "hat",
+          "visual": "/art/hat.svg"
+        }
+      ],
+      "answer": "ball",
+      "promptAudio": "/audio/story-en-01/qa.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点出 Mia",
+      "promptSpeak": "Mia",
+      "choices": [
+        {
+          "id": "mia",
+          "label": "Mia",
+          "visual": "/art/mia.svg"
+        },
+        {
+          "id": "dog",
+          "label": "dog",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "mom",
+          "label": "mom",
+          "visual": "/art/mom.svg"
+        }
+      ],
+      "answer": "mia",
+      "promptAudio": "/audio/story-en-01/qa2.mp3"
+    },
+    {
+      "id": "qb",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "谁把球叼回来？",
+      "promptSpeak": "dog",
+      "choices": [
+        {
+          "id": "dog",
+          "label": "dog",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "cat",
+          "label": "cat",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "fish",
+          "label": "fish",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "dog",
+      "promptAudio": "/audio/story-en-01/qb.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "球怎么样了？听 rolls",
+      "promptSpeak": "rolls",
+      "choices": [
+        {
+          "id": "ball",
+          "label": "rolls",
+          "visual": "/art/ball-red.svg"
+        },
+        {
+          "id": "stop",
+          "label": "stops",
+          "visual": "/art/stop.svg"
+        },
+        {
+          "id": "moon",
+          "label": "sleeps",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "answer": "ball",
+      "promptAudio": "/audio/story-en-01/qb2.mp3"
+    },
+    {
+      "id": "qc",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "球是什么颜色？",
+      "promptSpeak": "red",
+      "choices": [
+        {
+          "id": "red",
+          "label": "red",
+          "visual": "/art/swatch-red.svg"
+        },
+        {
+          "id": "blue",
+          "label": "blue",
+          "visual": "/art/swatch-blue.svg"
+        },
+        {
+          "id": "yellow",
+          "label": "yellow",
+          "visual": "/art/swatch-yellow.svg"
+        }
+      ],
+      "answer": "red",
+      "promptAudio": "/audio/story-en-01/qc.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 dog，点小狗",
+      "promptSpeak": "dog",
+      "choices": [
+        {
+          "id": "dog",
+          "label": "dog",
+          "visual": "/art/dog.svg"
+        },
+        {
+          "id": "bird",
+          "label": "bird",
+          "visual": "/art/bird.svg"
+        },
+        {
+          "id": "fish",
+          "label": "fish",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "dog",
+      "promptAudio": "/audio/story-en-01/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "Red ball star!",
+  "rewardCopyZh": "红球小明星！",
+  "rewardSticker": "/art/sticker-story-en-01.svg",
+  "aDiff": "听前两页，点出 red ball",
+  "bDiff": "听完点出把球叼回来的 dog",
+  "cDiff": "点出球的颜色 red",
+  "assetsNote": "绘本每页都是原创矢量图，孩子点下一页往下听。",
+  "knowledgePointIds": [
+    "EN07-001",
+    "EN07-002"
+  ],
+  "nextLevelId": "story-en-02"
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "pinyin-05",
+  "packId": "pinyin-starter",
+  "title": "音节 ba ma",
+  "order": 5,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "ba",
+    "ma",
+    "爸爸",
+    "妈妈"
+  ],
+  "audioIntro": "/audio/pinyin-05/intro.mp3",
+  "introScript": "把声音连起来。ba 是爸爸，ma 是妈妈。",
+  "introScriptZh": "把声音连起来。ba 是爸爸，ma 是妈妈。",
+  "listenTitle": "ba ma",
+  "listenVisual": "/art/cover-pinyin-05.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「爸爸」，点爸爸",
+      "promptSpeak": "爸爸",
+      "choices": [
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "baby",
+          "label": "宝宝",
+          "visual": "/art/baby.svg"
+        }
+      ],
+      "answer": "dad",
+      "promptAudio": "/audio/pinyin-05/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「妈妈」，点妈妈",
+      "promptSpeak": "妈妈",
+      "choices": [
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        }
+      ],
+      "answer": "mom",
+      "promptAudio": "/audio/pinyin-05/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听 ba，点爸爸",
+      "promptSpeak": "八",
+      "choices": [
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        }
+      ],
+      "answer": "dad",
+      "promptAudio": "/audio/pinyin-05/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听 ma，点妈妈",
+      "promptSpeak": "妈",
+      "choices": [
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "mom",
+      "promptAudio": "/audio/pinyin-05/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：ma",
+      "promptSpeak": "妈",
+      "speakText": "妈",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-05/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 ba，点卡片 ba",
+      "promptSpeak": "八",
+      "choices": [
+        {
+          "id": "ba",
+          "label": "ba",
+          "visual": "/art/card-ba.svg"
+        },
+        {
+          "id": "ma",
+          "label": "ma",
+          "visual": "/art/card-ma.svg"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "visual": "/art/letter-b.svg"
+        }
+      ],
+      "answer": "ba",
+      "promptAudio": "/audio/pinyin-05/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 ma，点卡片 ma",
+      "promptSpeak": "妈",
+      "choices": [
+        {
+          "id": "ma",
+          "label": "ma",
+          "visual": "/art/card-ma.svg"
+        },
+        {
+          "id": "ba",
+          "label": "ba",
+          "visual": "/art/card-ba.svg"
+        },
+        {
+          "id": "m",
+          "label": "m",
+          "visual": "/art/letter-m.svg"
+        }
+      ],
+      "answer": "ma",
+      "promptAudio": "/audio/pinyin-05/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：ba",
+      "promptSpeak": "八",
+      "speakText": "八",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-05/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "音节连起来啦！",
+  "rewardCopyZh": "音节连起来啦！",
+  "rewardSticker": "/art/sticker-pinyin-05.svg",
+  "aDiff": "听爸爸、妈妈点图",
+  "bDiff": "听 ba 和 ma，点对应的人",
+  "cDiff": "听音节，点 ba 或 ma 卡片",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "ZH02-004"
+  ],
+  "nextLevelId": "pinyin-06"
+}

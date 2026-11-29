@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "pinyin-01",
+  "packId": "pinyin-starter",
+  "title": "声母 b p",
+  "order": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "b",
+    "p",
+    "爸爸",
+    "苹果"
+  ],
+  "audioIntro": "/audio/pinyin-01/intro.mp3",
+  "introScript": "今天听两个声音。爸爸的 b，苹果的 p。先听，再点。",
+  "introScriptZh": "今天听两个声音。爸爸的 b，苹果的 p。先听，再点。",
+  "listenTitle": "b 和 p",
+  "listenVisual": "/art/cover-pinyin-01.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「爸爸」，点爸爸",
+      "promptSpeak": "爸爸",
+      "choices": [
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "dad",
+      "promptAudio": "/audio/pinyin-01/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "听「苹果」，点苹果",
+      "promptSpeak": "苹果",
+      "choices": [
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        }
+      ],
+      "answer": "apple",
+      "promptAudio": "/audio/pinyin-01/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听 b，点 b 开头的图",
+      "promptSpeak": "玻",
+      "choices": [
+        {
+          "id": "dad",
+          "label": "爸爸",
+          "visual": "/art/dad.svg"
+        },
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        }
+      ],
+      "answer": "dad",
+      "promptAudio": "/audio/pinyin-01/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听 p，点 p 开头的图",
+      "promptSpeak": "坡",
+      "choices": [
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "fish",
+          "label": "鱼",
+          "visual": "/art/fish.svg"
+        }
+      ],
+      "answer": "apple",
+      "promptAudio": "/audio/pinyin-01/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：爸爸",
+      "promptSpeak": "爸爸",
+      "speakText": "爸爸",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-01/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 b，点字母 b",
+      "promptSpeak": "玻",
+      "choices": [
+        {
+          "id": "b",
+          "label": "b",
+          "visual": "/art/letter-b.svg"
+        },
+        {
+          "id": "p",
+          "label": "p",
+          "visual": "/art/letter-p.svg"
+        },
+        {
+          "id": "m",
+          "label": "m",
+          "visual": "/art/letter-m.svg"
+        }
+      ],
+      "answer": "b",
+      "promptAudio": "/audio/pinyin-01/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "听 p，点字母 p",
+      "promptSpeak": "坡",
+      "choices": [
+        {
+          "id": "p",
+          "label": "p",
+          "visual": "/art/letter-p.svg"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "visual": "/art/letter-b.svg"
+        },
+        {
+          "id": "f",
+          "label": "f",
+          "visual": "/art/letter-f.svg"
+        }
+      ],
+      "answer": "p",
+      "promptAudio": "/audio/pinyin-01/qc2.mp3"
+    },
+    {
+      "id": "sc",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：b",
+      "promptSpeak": "玻",
+      "speakText": "玻",
+      "answer": "spoken",
+      "promptAudio": "/audio/pinyin-01/sc.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "声母小明星！",
+  "rewardCopyZh": "声母小明星！",
+  "rewardSticker": "/art/sticker-pinyin-01.svg",
+  "aDiff": "只听词语点图画，不认字母",
+  "bDiff": "听声母，点出这个音开头的图",
+  "cDiff": "听声母，在字母卡片里点出来",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "ZH02-001"
+  ],
+  "nextLevelId": "pinyin-02"
+}

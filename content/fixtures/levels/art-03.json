@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "art-03",
+  "packId": "art-create",
+  "title": "点、线、圆",
+  "order": 3,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "vocab": [
+    "点",
+    "线",
+    "圆圈"
+  ],
+  "audioIntro": "/audio/art-03/intro.mp3",
+  "introScript": "画画可以点一点，画一条线，也可以画一个圆圈。",
+  "introScriptZh": "画画可以点一点，画一条线，也可以画一个圆圈。",
+  "listenTitle": "点、线、圆",
+  "listenVisual": "/art/cover-art-03.svg",
+  "steps": [
+    {
+      "id": "qa1",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点一点",
+      "promptSpeak": "点",
+      "choices": [
+        {
+          "id": "dot",
+          "label": "点",
+          "visual": "/art/mark-dot.svg"
+        },
+        {
+          "id": "line",
+          "label": "线",
+          "visual": "/art/mark-line.svg"
+        },
+        {
+          "id": "ring",
+          "label": "圆圈",
+          "visual": "/art/mark-ring.svg"
+        }
+      ],
+      "answer": "dot",
+      "promptAudio": "/audio/art-03/qa1.mp3"
+    },
+    {
+      "id": "qa2",
+      "type": "tap",
+      "ages": [
+        "A"
+      ],
+      "promptText": "点圆圈",
+      "promptSpeak": "圆圈",
+      "choices": [
+        {
+          "id": "ring",
+          "label": "圆圈",
+          "visual": "/art/mark-ring.svg"
+        },
+        {
+          "id": "dot",
+          "label": "点",
+          "visual": "/art/mark-dot.svg"
+        },
+        {
+          "id": "line",
+          "label": "线",
+          "visual": "/art/mark-line.svg"
+        }
+      ],
+      "answer": "ring",
+      "promptAudio": "/audio/art-03/qa2.mp3"
+    },
+    {
+      "id": "qb1",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听线，点一条线",
+      "promptSpeak": "线",
+      "choices": [
+        {
+          "id": "line",
+          "label": "线",
+          "visual": "/art/mark-line.svg"
+        },
+        {
+          "id": "ring",
+          "label": "圆圈",
+          "visual": "/art/mark-ring.svg"
+        },
+        {
+          "id": "dot",
+          "label": "点",
+          "visual": "/art/mark-dot.svg"
+        }
+      ],
+      "answer": "line",
+      "promptAudio": "/audio/art-03/qb1.mp3"
+    },
+    {
+      "id": "qb2",
+      "type": "tap",
+      "ages": [
+        "B"
+      ],
+      "promptText": "听点，点小圆点",
+      "promptSpeak": "点",
+      "choices": [
+        {
+          "id": "dot",
+          "label": "点",
+          "visual": "/art/mark-dot.svg"
+        },
+        {
+          "id": "line",
+          "label": "线",
+          "visual": "/art/mark-line.svg"
+        },
+        {
+          "id": "ring",
+          "label": "圆圈",
+          "visual": "/art/mark-ring.svg"
+        }
+      ],
+      "answer": "dot",
+      "promptAudio": "/audio/art-03/qb2.mp3"
+    },
+    {
+      "id": "sb",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：圆圈",
+      "promptSpeak": "圆圈",
+      "speakText": "圆圈",
+      "answer": "spoken",
+      "promptAudio": "/audio/art-03/sb.mp3"
+    },
+    {
+      "id": "qc1",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "圆圆的一圈，点出来",
+      "promptSpeak": "圆圈",
+      "choices": [
+        {
+          "id": "ring",
+          "label": "圆圈",
+          "visual": "/art/mark-ring.svg"
+        },
+        {
+          "id": "line",
+          "label": "线",
+          "visual": "/art/mark-line.svg"
+        },
+        {
+          "id": "dot",
+          "label": "点",
+          "visual": "/art/mark-dot.svg"
+        }
+      ],
+      "answer": "ring",
+      "promptAudio": "/audio/art-03/qc1.mp3"
+    },
+    {
+      "id": "qc2",
+      "type": "tap",
+      "ages": [
+        "C"
+      ],
+      "promptText": "长长的一笔，点出来",
+      "promptSpeak": "线",
+      "choices": [
+        {
+          "id": "line",
+          "label": "线",
+          "visual": "/art/mark-line.svg"
+        },
+        {
+          "id": "dot",
+          "label": "点",
+          "visual": "/art/mark-dot.svg"
+        },
+        {
+          "id": "ring",
+          "label": "圆圈",
+          "visual": "/art/mark-ring.svg"
+        }
+      ],
+      "answer": "line",
+      "promptAudio": "/audio/art-03/qc2.mp3"
+    }
+  ],
+  "rewardStars": 3,
+  "rewardCopy": "会看笔迹啦！",
+  "rewardCopyZh": "会看笔迹啦！",
+  "rewardSticker": "/art/sticker-art-03.svg",
+  "aDiff": "点出点和圆圈",
+  "bDiff": "听名字点出线和点",
+  "cDiff": "听描述点出圆圈和线",
+  "assetsNote": "插画是站内原创矢量图。旁白由语音脚本合成。",
+  "knowledgePointIds": [
+    "AR02-001"
+  ],
+  "nextLevelId": "art-04"
+}

@@ -1,24 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans_SC, Nunito } from "next/font/google";
 import { Suspense } from "react";
 import { EventFlush } from "@/components/event-flush";
 import { LoadingScreen } from "@/components/loading-screen";
+import { MusicBed } from "@/components/music-bed";
 import { NativeShell } from "@/components/native-shell";
+import "./fonts.css";
 import "./globals.css";
-
-const nunito = Nunito({
-  subsets: ["latin"],
-  weight: "700",
-  variable: "--font-nunito",
-  display: "swap",
-});
-
-const noto = Noto_Sans_SC({
-  subsets: ["latin"],
-  weight: "700",
-  variable: "--font-noto",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "综合启蒙",
@@ -34,9 +21,10 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh-CN" className={`${nunito.variable} ${noto.variable} h-full antialiased`}>
+    <html lang="zh-CN" className="h-full antialiased">
       <body className="min-h-dvh">
         <div className="mx-auto min-h-dvh w-full max-w-[430px] bg-background pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)] md:shadow-[0_0_0_1px_#f0dcc8]">
+          <MusicBed />
           <NativeShell />
           <EventFlush />
           <Suspense fallback={<LoadingScreen />}>{children}</Suspense>
