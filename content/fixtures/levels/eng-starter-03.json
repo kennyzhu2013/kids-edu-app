@@ -45,7 +45,12 @@
           "visual": "/art/bird.svg"
         }
       ],
-      "answer": "cat"
+      "answer": "cat",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -70,7 +75,12 @@
           "visual": "/art/dog.svg"
         }
       ],
-      "answer": "dog"
+      "answer": "dog",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -95,7 +105,12 @@
           "visual": "/art/fish.svg"
         }
       ],
-      "answer": "bird"
+      "answer": "bird",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q4",
@@ -156,9 +171,10 @@
   "rewardCopyZh": "太棒了！动物朋友！",
   "aDiff": "听名字点图",
   "bDiff": "听叫声 meow，选出 cat",
-  "cDiff": "跟读 It's a fish。麦克风还没接，点按钮就算说完。",
+  "cDiff": "跟读 It's a fish。说完可以点「我说完了」。",
   "assetsNote": "猫、狗、鸟、鱼是矢量插画。叫声旁白是站内英文音频。",
   "knowledgePointIds": [
     "EN03-001"
-  ]
+  ],
+  "rewardSticker": "/art/sticker-eng-starter-03.svg"
 }

@@ -46,6 +46,11 @@
       "answer": "many",
       "knowledgePointIds": [
         "MA02-002"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -74,6 +79,11 @@
       "answer": "few",
       "knowledgePointIds": [
         "MA02-002"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -102,7 +112,42 @@
       "answer": "yes",
       "knowledgePointIds": [
         "MA02-002"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：更多",
+      "promptSpeak": "更多",
+      "speakText": "更多",
+      "answer": "spoken",
+      "knowledgePointIds": [
+        "MA02-002"
+      ],
+      "promptAudio": "/audio/math-starter-02/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：我来认一样多",
+      "promptSpeak": "我来认一样多",
+      "speakText": "我来认一样多",
+      "answer": "spoken",
+      "knowledgePointIds": [
+        "MA02-002"
+      ],
+      "promptAudio": "/audio/math-starter-02/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -113,5 +158,8 @@
   "aDiff": "比较多少",
   "knowledgePointIds": [
     "MA02-002"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：更多",
+  "cDiff": "5–6 岁多做：跟读：我来认一样多",
+  "rewardSticker": "/art/sticker-math-starter-02.svg"
 }

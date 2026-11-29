@@ -27,7 +27,6 @@ import {
   eye,
   eyes,
   eyesClosed,
-  feelings,
   fire,
   fish,
   follow,
@@ -53,6 +52,7 @@ import {
   pencil,
   phone,
   place,
+  plate,
   plane,
   rice,
   rinse,
@@ -76,7 +76,6 @@ import {
   umbrella,
   water,
   wet,
-  xiaoya,
   yes,
 } from "./art-library.mjs";
 
@@ -265,10 +264,16 @@ const COVERS = {
   "math-life-03": () => cover(null, "idle", row(["kidR", "kidB", "kidG"], 70, 90, 70, 0.85)),
   "math-life-04": () => cover("sprout", "idle", [["clock", 196, 80, 1.15]]),
   "math-life-05": () => cover("sprout", "wave", [["toybox", 168, 92, 0.7], ["ballR", 214, 70, 0.4], ["square", 246, 86, 0.42]]),
+  "math-life-06": () => cover("sprout", "idle", [["plate", 168, 100, 0.7], ["apple", 160, 78, 0.28], ["apple", 180, 80, 0.28], ["plate", 230, 100, 0.7], ["apple", 222, 78, 0.28], ["apple", 242, 80, 0.28]]),
+  "math-life-07": () => cover("sprout", "wave", [["ballR", 168, 80, 0.5], ["n2", 214, 78, 0.55], ["candy", 250, 100, 0.55]]),
+  "math-life-08": () => cover("sprout", "idle", row(["kidR", "kidB", "kidG"], 150, 90, 42, 0.7)),
+  "math-life-09": () => cover("sprout", "wave", [["book", 168, 86, 0.7], ["big", 214, 78, 0.4], ["small", 246, 96, 0.4]]),
+  "math-life-10": () => cover("sprout", "happy", [["plate", 160, 90, 0.5], ["n1", 206, 78, 0.45], ["toybox", 246, 96, 0.5]]),
 };
 
 const ICONS = {
   "listen-hello": () => cover("mia", "wave", [["hi", 210, 70, 0.9]]),
+  "meal": () => icon(`<g>${plate()}<g transform="translate(0 -2) scale(0.55)">${rice()}</g></g>`),
   "scene-hello": () =>
     frame(
       160,
@@ -293,23 +298,10 @@ ${place("door", 128, 58, 0.55, kit)}
 ${place("book", 118, 78, 0.55, kit)}
 <g transform="translate(70 58) scale(0.95)">${mia("sit")}</g>`,
     ),
-  "listen-colors": () => cover(null, "idle", row(["ballR", "ballY", "ballB", "ballG"], 40, 84, 66, 0.7)),
-  "listen-animals": () => cover(null, "idle", row(["cat", "dog", "bird", "fish"], 40, 86, 66, 0.62)),
-  "listen-numbers": () => cover(null, "idle", row(["n1", "n2", "n3", "n5"], 46, 84, 60, 0.7)),
-  "listen-body": () => cover(null, "idle", [["happy", 90, 84, 0.9], ["eye", 190, 70, 0.45], ["mouth", 230, 100, 0.45]]),
-  "listen-meal": () => cover(null, "idle", row(["rice", "apple", "milk", "bread"], 40, 86, 66, 0.62)),
-  "listen-fruit": () => cover(null, "idle", [["apple", 80, 80, 0.7], ["appleY", 140, 96, 0.65], ["apple", 200, 78, 0.6]]),
-  "listen-shop": () => cover("sprout", "wave", [["apple", 170, 80, 0.5], ["bread", 214, 86, 0.5], ["n2", 250, 80, 0.45]]),
-  "listen-queue": () => cover(null, "idle", row(["kidR", "kidB", "kidG"], 60, 90, 70, 0.8)),
-  "listen-more": () => cover(null, "idle", [["many", 90, 86, 0.85], ["few", 200, 90, 0.7]]),
-  "listen-shapes": () => cover(null, "idle", row(["circle", "square", "triangle"], 60, 86, 70, 0.7)),
-  "listen-size": () => cover(null, "idle", [["big", 80, 86, 0.9], ["small", 170, 100, 0.9], ["long", 230, 86, 0.55]]),
-  "listen-sort": () => cover(null, "idle", [["apple", 70, 70, 0.5], ["apple", 110, 96, 0.5], ["square", 180, 74, 0.5], ["square", 220, 100, 0.5]]),
   sun: () => icon(sun()),
   umbrella: () => icon(umbrella()),
   hand: () => icon(hand()),
   car: () => icon(car()),
-  feelings: () => icon(feelings(), 88, 88, 0.95),
   stop: () => icon(stop()),
   clock: () => icon(clock()),
   toybox: () => icon(toybox()),
@@ -391,13 +383,6 @@ ${place("book", 118, 78, 0.55, kit)}
       `<ellipse cx="80" cy="172" rx="36" ry="7" fill="#f0dcc4"/>
 <g transform="translate(70 108) scale(1.2)">${mia("wave")}</g>`,
     ),
-  xiaoya: () =>
-    frame(
-      160,
-      190,
-      `<ellipse cx="80" cy="172" rx="36" ry="7" fill="#f0dcc4"/>
-<g transform="translate(80 104) scale(1.15)">${xiaoya("wave")}</g>`,
-    ),
 };
 
 for (const [name, total] of [
@@ -418,7 +403,7 @@ for (const digit of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12]) {
 const PLACEHOLDER = "没有实拍素材。图用色块和字块代替，旁白用浏览器语音。";
 const EARLY_NOTE = "插画是原创矢量图，不再用色块占位。旁白是站内音频，缺文件时才用系统朗读。";
 const ENG_NOTES = {
-  "eng-starter-01": "Mia 立绘在 /art/mia.svg，英语第一关直接使用。打招呼、再见、坐好是同一角色的三张场景。旁白是站内英文音频。跟读麦克风尚未接入。",
+  "eng-starter-01": "Mia 立绘在 /art/mia.svg，英语第一关直接使用。打招呼、再见、坐好是同一角色的三张场景。旁白是站内英文音频。跟读会打开麦克风，听不到时可以点「我说完了」。",
   "eng-starter-02": "彩球和苹果是矢量插画。单词旁白是站内英文音频，缺文件时才用系统朗读。",
   "eng-starter-03": "猫、狗、鸟、鱼是矢量插画。叫声旁白是站内英文音频。",
   "eng-starter-04": "数量用重复的小图表示。开场旁白是站内英文音频，会数到 five。",

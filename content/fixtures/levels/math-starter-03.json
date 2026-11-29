@@ -46,6 +46,11 @@
       "answer": "ci",
       "knowledgePointIds": [
         "MA04-001"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -74,6 +79,11 @@
       "answer": "sq",
       "knowledgePointIds": [
         "MA04-001"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -102,6 +112,11 @@
       "answer": "tr",
       "knowledgePointIds": [
         "MA04-001"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -134,6 +149,21 @@
       "knowledgePointIds": [
         "MA04-001"
       ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：圆形",
+      "promptSpeak": "圆形",
+      "speakText": "圆形",
+      "answer": "spoken",
+      "knowledgePointIds": [
+        "MA04-001"
+      ],
+      "promptAudio": "/audio/math-starter-03/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -144,5 +174,8 @@
   "aDiff": "听名字找形状",
   "knowledgePointIds": [
     "MA04-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：圆形",
+  "cDiff": "5–6 岁多做：车轮是什么形状？",
+  "rewardSticker": "/art/sticker-math-starter-03.svg"
 }

@@ -43,7 +43,12 @@
           "visual": "/art/same.svg"
         }
       ],
-      "answer": "milk"
+      "answer": "milk",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -68,7 +73,12 @@
           "visual": "/art/num-6.svg"
         }
       ],
-      "answer": "five"
+      "answer": "five",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -97,6 +107,18 @@
       "ages": [
         "C"
       ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：元",
+      "promptSpeak": "元",
+      "speakText": "元",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-02/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -107,5 +129,8 @@
   "aDiff": "比较价钱",
   "knowledgePointIds": [
     "MA09-002"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：元",
+  "cDiff": "5–6 岁多做：手里有 5 元，够不够买两样？",
+  "rewardSticker": "/art/sticker-math-life-02.svg"
 }

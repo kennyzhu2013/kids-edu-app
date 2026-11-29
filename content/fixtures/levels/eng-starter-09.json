@@ -39,7 +39,12 @@
         }
       ],
       "answer": "hat",
-      "promptAudio": "/audio/eng-starter-09/q1.mp3"
+      "promptAudio": "/audio/eng-starter-09/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -59,7 +64,12 @@
         }
       ],
       "answer": "coat",
-      "promptAudio": "/audio/eng-starter-09/q2.mp3"
+      "promptAudio": "/audio/eng-starter-09/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -72,11 +82,139 @@
       "speakText": "hat",
       "answer": "spoken",
       "promptAudio": "/audio/eng-starter-09/q3.mp3"
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "hat",
+      "promptText": "出太阳，听 hat",
+      "answer": "hat",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        },
+        {
+          "id": "coat",
+          "label": "外套",
+          "visual": "/art/coat.svg"
+        },
+        {
+          "id": "umbrella",
+          "label": "伞",
+          "visual": "/art/umbrella.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-09/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "coat",
+      "promptText": "天冷了，听 coat",
+      "answer": "coat",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "umbrella",
+          "label": "伞",
+          "visual": "/art/umbrella.svg"
+        },
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        },
+        {
+          "id": "coat",
+          "label": "外套",
+          "visual": "/art/coat.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-09/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "hat",
+      "promptText": "点帽子",
+      "answer": "hat",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        },
+        {
+          "id": "coat",
+          "label": "外套",
+          "visual": "/art/coat.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-09/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：coat",
+      "promptSpeak": "coat",
+      "speakText": "coat",
+      "answer": "spoken",
+      "promptAudio": "/audio/eng-starter-09/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "It is cold",
+      "promptText": "天冷了，点该穿的",
+      "answer": "coat",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        },
+        {
+          "id": "coat",
+          "label": "外套",
+          "visual": "/art/coat.svg"
+        },
+        {
+          "id": "umbrella",
+          "label": "伞",
+          "visual": "/art/umbrella.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-09/q-c.mp3"
     }
   ],
   "rewardCopy": "Nice clothes!",
   "rewardCopyZh": "穿对啦！",
   "knowledgePointIds": [
     "EN03-009"
-  ]
+  ],
+  "aDiff": "3 岁：听「hat」，点帽子",
+  "bDiff": "4 岁多做：跟读：hat；跟读：coat",
+  "cDiff": "5–6 岁多做：天冷了，点该穿的",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-eng-starter-09.svg"
 }

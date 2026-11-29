@@ -43,7 +43,12 @@
           "visual": "/art/shape-triangle.svg"
         }
       ],
-      "answer": "round"
+      "answer": "round",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -68,7 +73,12 @@
           "visual": "/art/shape-circle.svg"
         }
       ],
-      "answer": "big"
+      "answer": "big",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -130,7 +140,24 @@
         }
       ],
       "answer": "placed",
-      "promptAudio": "/audio/math-life-05/q-drag.mp3"
+      "promptAudio": "/audio/math-life-05/q-drag.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：圆形盒",
+      "promptSpeak": "圆形盒",
+      "speakText": "圆形盒",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-05/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -140,5 +167,9 @@
   "aDiff": "按形状和大小整理",
   "knowledgePointIds": [
     "MA09-004"
-  ]
+  ],
+  "nextLevelId": "math-life-06",
+  "bDiff": "4 岁多做：跟读：圆形盒",
+  "cDiff": "5–6 岁多做：又是车又是红色的，放哪里？",
+  "rewardSticker": "/art/sticker-math-life-05.svg"
 }

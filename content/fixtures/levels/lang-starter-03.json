@@ -44,7 +44,12 @@
           "visual": "/art/swatch-blue.svg"
         }
       ],
-      "answer": "red"
+      "answer": "red",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,12 @@
           "visual": "/art/swatch-yellow.svg"
         }
       ],
-      "answer": "yellow"
+      "answer": "yellow",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -94,7 +104,36 @@
           "visual": "/art/swatch-blue.svg"
         }
       ],
-      "answer": "green"
+      "answer": "green",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：红",
+      "promptSpeak": "红",
+      "speakText": "红",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-03/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：绿",
+      "promptSpeak": "绿",
+      "speakText": "绿",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-03/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -105,5 +144,8 @@
   "aDiff": "听颜色点出来",
   "knowledgePointIds": [
     "ZH04-002"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：红",
+  "cDiff": "5–6 岁多做：跟读：绿",
+  "rewardSticker": "/art/sticker-lang-starter-03.svg"
 }

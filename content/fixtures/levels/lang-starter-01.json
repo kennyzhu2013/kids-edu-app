@@ -46,7 +46,12 @@
           "visual": "/art/mouth.svg"
         }
       ],
-      "answer": "eye"
+      "answer": "eye",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -71,7 +76,12 @@
           "visual": "/art/mouth.svg"
         }
       ],
-      "answer": "hand"
+      "answer": "hand",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -96,7 +106,36 @@
           "visual": "/art/baby.svg"
         }
       ],
-      "answer": "mom"
+      "answer": "mom",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：眼睛",
+      "promptSpeak": "眼睛",
+      "speakText": "眼睛",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-01/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：妈妈",
+      "promptSpeak": "妈妈",
+      "speakText": "妈妈",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-01/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -107,5 +146,8 @@
   "aDiff": "听懂身体和家人",
   "knowledgePointIds": [
     "ZH01-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：眼睛",
+  "cDiff": "5–6 岁多做：跟读：妈妈",
+  "rewardSticker": "/art/sticker-lang-starter-01.svg"
 }

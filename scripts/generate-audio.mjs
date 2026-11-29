@@ -154,10 +154,39 @@ function synthesizeCues() {
 
 const gamesOnly = process.argv.includes("--games");
 const levelsOnly = process.argv.includes("--levels");
+const missingOnly = process.argv.includes("--missing");
 
-if (!levelsOnly) {
+function needed(dest) {
+  if (!missingOnly) return true;
+  return !fs.existsSync(dest) || fs.statSync(dest).size < 400;
+}
+
+if (!levelsOnly && !missingOnly) {
   synthesizeCues();
   synthesizeGames();
+}
+
+if (missingOnly && !levelsOnly) {
+  const gamesDir = path.join(root, "content/fixtures/games");
+  let made = 0;
+  for (const name of fs.readdirSync(gamesDir)) {
+    if (!name.endsWith(".json")) continue;
+    const game = JSON.parse(fs.readFileSync(path.join(gamesDir, name), "utf8"));
+    const queue = (text, asset) => {
+      if (!text || !asset || !asset.startsWith("/")) return;
+      const dest = path.join(root, "public", asset.slice(1));
+      if (!needed(dest)) return;
+      synthesize(text, dest);
+      made += 1;
+      console.log(dest.replace(root, ""));
+    };
+    queue(game.introScript, game.audioIntro);
+    queue(game.promptSpeak, game.promptAudio);
+    for (const color of game.colors ?? []) queue(color.speak, color.audio);
+    for (const shape of game.shapes ?? []) queue(shape.speak, shape.audio);
+    for (const cue of Object.values(game.cues ?? {})) queue(cue.speak, cue.audio);
+  }
+  console.log(`补游戏语音 ${made} 条`);
 }
 
 let count = 0;
@@ -166,19 +195,28 @@ if (!gamesOnly) for (const name of fs.readdirSync(levelsDir)) {
   const file = path.join(levelsDir, name);
   const level = JSON.parse(fs.readFileSync(file, "utf8"));
   const introPath = path.join(root, "public", "audio", level.id, "intro.mp3");
-  synthesize(level.introScript, introPath);
   level.audioIntro = `/audio/${level.id}/intro.mp3`;
-  count += 1;
+  if (needed(introPath)) {
+    synthesize(level.introScript, introPath);
+    count += 1;
+  }
+  let changed = false;
   for (const step of level.steps ?? []) {
     const line = step.promptSpeak || step.promptText;
     if (!line) continue;
     const stepPath = path.join(root, "public", "audio", level.id, `${step.id}.mp3`);
-    synthesize(line, stepPath);
-    step.promptAudio = `/audio/${level.id}/${step.id}.mp3`;
-    count += 1;
+    const audio = `/audio/${level.id}/${step.id}.mp3`;
+    if (step.promptAudio !== audio) {
+      step.promptAudio = audio;
+      changed = true;
+    }
+    if (needed(stepPath)) {
+      synthesize(line, stepPath);
+      count += 1;
+    }
   }
-  fs.writeFileSync(file, `${JSON.stringify(level, null, 2)}\n`);
-  if (count % 20 === 0) console.log(`已合成 ${count}`);
+  if (!missingOnly || changed) fs.writeFileSync(file, `${JSON.stringify(level, null, 2)}\n`);
+  if (count > 0 && count % 20 === 0) console.log(`已合成 ${count}`);
 }
 
 fs.rmSync(tmp, { recursive: true, force: true });

@@ -46,7 +46,12 @@
           "visual": "/art/apples-5.svg"
         }
       ],
-      "answer": "three"
+      "answer": "three",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -71,7 +76,12 @@
           "visual": "/art/stars-4.svg"
         }
       ],
-      "answer": "stars-4"
+      "answer": "stars-4",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -96,7 +106,12 @@
           "visual": "/art/number-5.svg"
         }
       ],
-      "answer": "n3"
+      "answer": "n3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q4",
@@ -125,6 +140,18 @@
         }
       ],
       "answer": "two-cats"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：one",
+      "promptSpeak": "one",
+      "speakText": "one",
+      "answer": "spoken",
+      "promptAudio": "/audio/eng-starter-04/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -136,5 +163,6 @@
   "assetsNote": "数量用重复的小图表示。开场旁白是站内英文音频，会数到 five。",
   "knowledgePointIds": [
     "EN03-004"
-  ]
+  ],
+  "rewardSticker": "/art/sticker-eng-starter-04.svg"
 }

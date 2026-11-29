@@ -44,7 +44,12 @@
         }
       ],
       "answer": "red",
-      "promptAudio": "/audio/lang-starter-10/q1.mp3"
+      "promptAudio": "/audio/lang-starter-10/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -73,12 +78,145 @@
         "two",
         "three"
       ],
-      "promptAudio": "/audio/lang-starter-10/q2.mp3"
+      "promptAudio": "/audio/lang-starter-10/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "猫",
+      "promptText": "听「猫」，点小猫",
+      "answer": "cat",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "red",
+          "label": "红",
+          "visual": "/art/swatch-red.svg"
+        },
+        {
+          "id": "sun",
+          "label": "日",
+          "visual": "/art/sun.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-10/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "日",
+      "promptText": "白天天上的，点日",
+      "answer": "sun",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "red",
+          "label": "红",
+          "visual": "/art/swatch-red.svg"
+        },
+        {
+          "id": "sun",
+          "label": "日",
+          "visual": "/art/sun.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-10/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "红",
+      "promptText": "点红色",
+      "answer": "red",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "red",
+          "label": "红",
+          "visual": "/art/swatch-red.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-10/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：猫",
+      "promptSpeak": "猫",
+      "speakText": "猫",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-10/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "日",
+      "promptText": "红的、圆圆的、白天看见的是？",
+      "answer": "sun",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "cat",
+          "label": "猫",
+          "visual": "/art/cat.svg"
+        },
+        {
+          "id": "red",
+          "label": "红",
+          "visual": "/art/swatch-red.svg"
+        },
+        {
+          "id": "sun",
+          "label": "日",
+          "visual": "/art/sun.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-10/q-c.mp3"
     }
   ],
   "rewardCopy": "语文复习完成！",
   "rewardCopyZh": "语文复习完成！",
   "knowledgePointIds": [
     "ZH08-001"
-  ]
+  ],
+  "aDiff": "3 岁：听「红」，点红色",
+  "bDiff": "4 岁多做：跟读：猫",
+  "cDiff": "5–6 岁多做：红的、圆圆的、白天看见的是？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-lang-starter-10.svg"
 }

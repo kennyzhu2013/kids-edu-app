@@ -538,6 +538,19 @@ export function LevelPlayer({ levelId }: { levelId: string }) {
           <Buddy pose="happy" className="size-28" />
           <StarResult stars={stars} />
           <p className="mt-4 text-sm font-bold text-muted-foreground">星星×{stars}</p>
+          {level.rewardSticker ? (
+            <div className="mt-4 flex flex-col items-center">
+              <p className="text-sm font-black text-primary">获得贴纸</p>
+              <Image
+                src={level.rewardSticker}
+                alt={`${level.title}贴纸`}
+                width={128}
+                height={128}
+                unoptimized
+                className="mt-2 size-28"
+              />
+            </div>
+          ) : null}
           <h1 className="mt-2 text-4xl font-black">{level.rewardCopyZh}</h1>
           <p className="mt-2 text-lg font-bold text-primary">{level.rewardCopy}</p>
           {saveNote ? <p className="mt-3 text-sm font-bold text-primary">{saveNote}</p> : null}

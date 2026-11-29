@@ -44,7 +44,12 @@
           "visual": "/art/bike.svg"
         }
       ],
-      "answer": "car"
+      "answer": "car",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,12 @@
           "visual": "/art/bus.svg"
         }
       ],
-      "answer": "plane"
+      "answer": "plane",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -132,7 +142,24 @@
         }
       ],
       "answer": "placed",
-      "promptAudio": "/audio/life-starter-03/q-drag.mp3"
+      "promptAudio": "/audio/life-starter-03/q-drag.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：飞机",
+      "promptSpeak": "飞机",
+      "speakText": "飞机",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-03/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -143,5 +170,8 @@
   "aDiff": "认识交通工具",
   "knowledgePointIds": [
     "SC07-001"
-  ]
+  ],
+  "bDiff": "4 岁在认一认之外跟读一个词",
+  "cDiff": "5–6 岁多做：跟读：飞机",
+  "rewardSticker": "/art/sticker-life-starter-03.svg"
 }

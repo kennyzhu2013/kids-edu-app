@@ -44,7 +44,12 @@
           "visual": "/art/bird.svg"
         }
       ],
-      "answer": "cat"
+      "answer": "cat",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,12 @@
           "visual": "/art/dog.svg"
         }
       ],
-      "answer": "fish"
+      "answer": "fish",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -133,5 +143,8 @@
   "aDiff": "听名字找动物",
   "knowledgePointIds": [
     "ZH04-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：喵喵",
+  "cDiff": "5–6 岁多做：跟读：小猫喵喵叫",
+  "rewardSticker": "/art/sticker-lang-starter-02.svg"
 }

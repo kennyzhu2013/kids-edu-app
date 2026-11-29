@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "rewardStars": 3,
+  "packId": "math-life",
+  "listenVisual": "/art/cover-math-life-09.svg",
+  "audioIntro": "/audio/math-life-09/intro.mp3",
+  "rewardSticker": "/art/sticker-math-life-09.svg",
+  "assetsNote": "插画是原创矢量图，钟面和数量都能看出来。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "id": "math-life-09",
+  "title": "书包整理",
+  "order": 9,
+  "vocab": [
+    "大",
+    "小",
+    "分开放"
+  ],
+  "introScript": "书包里，大的小的要分开放。",
+  "introScriptZh": "书包里，大的小的要分开放。",
+  "listenTitle": "书包整理",
+  "nextLevelId": "math-life-10",
+  "rewardCopy": "书包整理好啦！",
+  "rewardCopyZh": "书包整理好啦！",
+  "aDiff": "3 岁点出大的放哪里",
+  "bDiff": "4 岁跟读「大的」",
+  "cDiff": "5–6 岁判断小积木该进小盒",
+  "knowledgePointIds": [
+    "MA09-004"
+  ],
+  "steps": [
+    {
+      "id": "q1",
+      "type": "tap",
+      "promptSpeak": "大盒子",
+      "promptText": "大的书放进哪里？",
+      "answer": "big",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "small",
+          "label": "小盒",
+          "visual": "/art/small.svg"
+        },
+        {
+          "id": "big",
+          "label": "大盒",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆盒",
+          "visual": "/art/shape-circle.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-09/q1.mp3"
+    },
+    {
+      "id": "q3",
+      "type": "tap",
+      "promptSpeak": "橡皮",
+      "promptText": "小的橡皮放进哪里？",
+      "answer": "small",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "big",
+          "label": "大盒",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆盒",
+          "visual": "/art/shape-circle.svg"
+        },
+        {
+          "id": "small",
+          "label": "小盒",
+          "visual": "/art/small.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-09/q3.mp3"
+    },
+    {
+      "id": "q2",
+      "type": "drag",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "大的放大盒，小的放小盒",
+      "promptSpeak": "分一分",
+      "answer": "placed",
+      "baskets": [
+        {
+          "id": "big",
+          "label": "大盒",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "small",
+          "label": "小盒",
+          "visual": "/art/small.svg"
+        }
+      ],
+      "choices": [
+        {
+          "id": "bigone",
+          "label": "大的",
+          "visual": "/art/big.svg",
+          "basket": "big"
+        },
+        {
+          "id": "smallone",
+          "label": "小的",
+          "visual": "/art/small.svg",
+          "basket": "small"
+        }
+      ],
+      "promptAudio": "/audio/math-life-09/q2.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "大",
+      "promptText": "点大的",
+      "answer": "big",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "big",
+          "label": "大的",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "small",
+          "label": "小的",
+          "visual": "/art/small.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-09/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：大的",
+      "promptSpeak": "大的",
+      "speakText": "大的",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-09/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "小盒子",
+      "promptText": "小积木该进哪个盒子？",
+      "answer": "small",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "big",
+          "label": "大盒",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆盒",
+          "visual": "/art/shape-circle.svg"
+        },
+        {
+          "id": "small",
+          "label": "小盒",
+          "visual": "/art/small.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-09/q-c.mp3"
+    }
+  ]
+}

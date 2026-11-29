@@ -48,6 +48,11 @@
       "knowledgePointIds": [
         "MA01-001",
         "MA02-001"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -86,7 +91,150 @@
       "knowledgePointIds": [
         "MA04-001",
         "MA06-001"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "圆形",
+      "promptText": "听「圆形」，点圆",
+      "answer": "circle",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "square",
+          "label": "方形",
+          "visual": "/art/shape-square.svg"
+        },
+        {
+          "id": "triangle",
+          "label": "三角",
+          "visual": "/art/shape-triangle.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆形",
+          "visual": "/art/shape-circle.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA04-001"
+      ],
+      "promptAudio": "/audio/math-starter-10/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "大",
+      "promptText": "听「大」，点大的",
+      "answer": "big",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "small",
+          "label": "小",
+          "visual": "/art/small.svg"
+        },
+        {
+          "id": "big",
+          "label": "大",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "short",
+          "label": "短",
+          "visual": "/art/short.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA06-001"
+      ],
+      "promptAudio": "/audio/math-starter-10/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "五",
+      "promptText": "点 5",
+      "answer": "5",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "5",
+          "label": "5",
+          "visual": "/art/num-5.svg"
+        },
+        {
+          "id": "8",
+          "label": "8",
+          "visual": "/art/num-8.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-001"
+      ],
+      "promptAudio": "/audio/math-starter-10/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：圆形",
+      "promptSpeak": "圆形",
+      "speakText": "圆形",
+      "answer": "spoken",
+      "knowledgePointIds": [
+        "MA04-001"
+      ],
+      "promptAudio": "/audio/math-starter-10/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "大的",
+      "promptText": "大球该放大盒，点大的",
+      "answer": "big",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "small",
+          "label": "小盒",
+          "visual": "/art/small.svg"
+        },
+        {
+          "id": "big",
+          "label": "大盒",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆盒",
+          "visual": "/art/shape-circle.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA06-001"
+      ],
+      "promptAudio": "/audio/math-starter-10/q-c.mp3"
     }
   ],
   "rewardCopy": "数学复习完成！",
@@ -96,5 +244,10 @@
     "MA02-001",
     "MA04-001",
     "MA06-001"
-  ]
+  ],
+  "aDiff": "3 岁：听「五」，点 5",
+  "bDiff": "4 岁多做：跟读：圆形",
+  "cDiff": "5–6 岁多做：大球该放大盒，点大的",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-math-starter-10.svg"
 }

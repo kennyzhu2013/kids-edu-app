@@ -45,7 +45,12 @@
         }
       ],
       "answer": "2",
-      "promptAudio": "/audio/lang-starter-06/q1.mp3"
+      "promptAudio": "/audio/lang-starter-06/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -70,7 +75,12 @@
         }
       ],
       "answer": "3",
-      "promptAudio": "/audio/lang-starter-06/q2.mp3"
+      "promptAudio": "/audio/lang-starter-06/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -83,11 +93,139 @@
       "speakText": "二",
       "answer": "spoken",
       "promptAudio": "/audio/lang-starter-06/q3.mp3"
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "一",
+      "promptText": "听「一」，点一",
+      "answer": "1",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "一",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "2",
+          "label": "二",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "3",
+          "label": "三",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-06/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "二",
+      "promptText": "一后面是二，点二",
+      "answer": "2",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "3",
+          "label": "三",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "1",
+          "label": "一",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "2",
+          "label": "二",
+          "visual": "/art/num-2.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-06/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "一",
+      "promptText": "点一",
+      "answer": "1",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "一",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "3",
+          "label": "三",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-06/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：三",
+      "promptSpeak": "三",
+      "speakText": "三",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-06/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "三",
+      "promptText": "一二三，点最后一个",
+      "answer": "3",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "一",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "2",
+          "label": "二",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "3",
+          "label": "三",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-06/q-c.mp3"
     }
   ],
   "rewardCopy": "数字字认识啦！",
   "rewardCopyZh": "数字字认识啦！",
   "knowledgePointIds": [
     "ZH03-002"
-  ]
+  ],
+  "aDiff": "3 岁：听「二」，点二",
+  "bDiff": "4 岁多做：跟读：二；跟读：三",
+  "cDiff": "5–6 岁多做：一二三，点最后一个",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-lang-starter-06.svg"
 }

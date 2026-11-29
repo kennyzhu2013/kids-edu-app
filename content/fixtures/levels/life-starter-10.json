@@ -38,7 +38,12 @@
         }
       ],
       "answer": "stop",
-      "promptAudio": "/audio/life-starter-10/q1.mp3"
+      "promptAudio": "/audio/life-starter-10/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -67,12 +72,145 @@
         "hold",
         "go"
       ],
-      "promptAudio": "/audio/life-starter-10/q2.mp3"
+      "promptAudio": "/audio/life-starter-10/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "牵手",
+      "promptText": "过马路要先？",
+      "answer": "hold",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "run",
+          "label": "跑过去",
+          "visual": "/art/run.svg"
+        },
+        {
+          "id": "hold",
+          "label": "牵手",
+          "visual": "/art/hold.svg"
+        },
+        {
+          "id": "candy",
+          "label": "吃糖",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-10/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "停",
+      "promptText": "红灯亮了，点该做的",
+      "answer": "stop",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "run",
+          "label": "跑",
+          "visual": "/art/run.svg"
+        },
+        {
+          "id": "jump",
+          "label": "跳",
+          "visual": "/art/jump.svg"
+        },
+        {
+          "id": "stop",
+          "label": "停",
+          "visual": "/art/stop.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-10/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "停",
+      "promptText": "点停",
+      "answer": "stop",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "run",
+          "label": "跑",
+          "visual": "/art/run.svg"
+        },
+        {
+          "id": "stop",
+          "label": "停",
+          "visual": "/art/stop.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-10/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：停",
+      "promptSpeak": "停",
+      "speakText": "停",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-10/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "停",
+      "promptText": "绿灯可以走，红灯呢？",
+      "answer": "stop",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "run",
+          "label": "跑",
+          "visual": "/art/run.svg"
+        },
+        {
+          "id": "jump",
+          "label": "跳",
+          "visual": "/art/jump.svg"
+        },
+        {
+          "id": "stop",
+          "label": "停",
+          "visual": "/art/stop.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-10/q-c.mp3"
     }
   ],
   "rewardCopy": "出门也安全！",
   "rewardCopyZh": "出门也安全！",
   "knowledgePointIds": [
     "HL03-001"
-  ]
+  ],
+  "aDiff": "3 岁：红灯了，应该？",
+  "bDiff": "4 岁多做：跟读：停",
+  "cDiff": "5–6 岁多做：绿灯可以走，红灯呢？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-life-starter-10.svg"
 }

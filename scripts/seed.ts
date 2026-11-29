@@ -1,4 +1,7 @@
+import fs from "node:fs";
+import path from "node:path";
 import { loadCatalog, loadColorMatch, loadGameConfigs, loadPlayableLevels } from "../lib/content/load";
+import { stepsForAge } from "../lib/content/level-steps";
 import { assertSprint1Content } from "../lib/content/sprint1-checks";
 
 async function main() {
@@ -46,6 +49,30 @@ async function main() {
     if (packCounts.get(pack.id) !== pack.levelCount) {
       throw new Error(`${pack.id} 的关卡数和目录不一致`);
     }
+  }
+  const publicRoot = path.join(import.meta.dirname, "..", "public");
+  for (const item of levels) {
+    if (!item.rewardSticker) throw new Error(`${item.id} 没有结算贴纸`);
+    if (!item.aDiff || !item.bDiff || !item.cDiff) throw new Error(`${item.id} 的年龄差异没写全`);
+    if (item.steps.some((step) => !step.ages || step.ages.length === 0)) {
+      throw new Error(`${item.id} 还有步骤没标年龄`);
+    }
+    const bands = (["A", "B", "C"] as const).map((age) => stepsForAge(item, age).map((step) => step.id).join(","));
+    if (new Set(bands).size < 3) throw new Error(`${item.id} 三个年龄段看到的题目还一样`);
+    const refs = JSON.stringify(item).match(/\/(?:art\/[a-z0-9-]+\.svg|audio\/[a-z0-9./-]+\.mp3)/g) ?? [];
+    for (const ref of refs) {
+      if (!fs.existsSync(path.join(publicRoot, ref.slice(1)))) throw new Error(`${item.id} 缺少文件 ${ref}`);
+    }
+  }
+  for (const outline of catalog.games) {
+    const config = gamesById.get(outline.gameId);
+    if (config && config.howTo !== outline.howTo) {
+      throw new Error(`${outline.gameId} 的玩法说明和目录不一致`);
+    }
+  }
+  const gameRefs = JSON.stringify(gameConfigs).match(/\/(?:art\/[a-z0-9-]+\.svg|audio\/[a-z0-9./-]+\.mp3)/g) ?? [];
+  for (const ref of gameRefs) {
+    if (!fs.existsSync(path.join(publicRoot, ref.slice(1)))) throw new Error(`游戏缺少文件 ${ref}`);
   }
 
   assertSprint1Content();

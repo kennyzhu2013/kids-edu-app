@@ -39,6 +39,11 @@ import mathLife02 from "@/content/fixtures/levels/math-life-02.json";
 import mathLife03 from "@/content/fixtures/levels/math-life-03.json";
 import mathLife04 from "@/content/fixtures/levels/math-life-04.json";
 import mathLife05 from "@/content/fixtures/levels/math-life-05.json";
+import mathLife06 from "@/content/fixtures/levels/math-life-06.json";
+import mathLife07 from "@/content/fixtures/levels/math-life-07.json";
+import mathLife08 from "@/content/fixtures/levels/math-life-08.json";
+import mathLife09 from "@/content/fixtures/levels/math-life-09.json";
+import mathLife10 from "@/content/fixtures/levels/math-life-10.json";
 import math01 from "@/content/fixtures/levels/math-starter-01.json";
 import math02 from "@/content/fixtures/levels/math-starter-02.json";
 import math03 from "@/content/fixtures/levels/math-starter-03.json";
@@ -94,6 +99,11 @@ const levelFiles = [
   mathLife03,
   mathLife04,
   mathLife05,
+  mathLife06,
+  mathLife07,
+  mathLife08,
+  mathLife09,
+  mathLife10,
   math01,
   math02,
   math03,

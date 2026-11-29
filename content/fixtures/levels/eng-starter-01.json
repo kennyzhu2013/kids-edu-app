@@ -44,7 +44,12 @@
           "scene": "sit"
         }
       ],
-      "answer": "choice-wave"
+      "answer": "choice-wave",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,36 @@
           "scene": "sit"
         }
       ],
-      "answer": "choice-leave"
+      "answer": "choice-leave",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：Hello",
+      "promptSpeak": "Hello",
+      "speakText": "Hello",
+      "answer": "spoken",
+      "promptAudio": "/audio/eng-starter-01/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：This is Hi",
+      "promptSpeak": "This is Hi",
+      "speakText": "This is Hi",
+      "answer": "spoken",
+      "promptAudio": "/audio/eng-starter-01/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -78,8 +112,9 @@
   "aDiff": "仅听词点图，无跟读",
   "bDiff": "增加跟读 Hello；可选二次练习 Bye-bye",
   "cDiff": "跟读 Hello, I'm Mia；结算前可再听一次完整问候",
-  "assetsNote": "Mia 立绘在 /art/mia.svg，英语第一关直接使用。打招呼、再见、坐好是同一角色的三张场景。旁白是站内英文音频。跟读麦克风尚未接入。",
+  "assetsNote": "Mia 立绘在 /art/mia.svg，英语第一关直接使用。打招呼、再见、坐好是同一角色的三张场景。旁白是站内英文音频。跟读会打开麦克风，听不到时可以点「我说完了」。",
   "knowledgePointIds": [
     "EN04-001"
-  ]
+  ],
+  "rewardSticker": "/art/sticker-eng-starter-01.svg"
 }

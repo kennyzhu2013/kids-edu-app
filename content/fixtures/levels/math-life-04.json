@@ -24,79 +24,131 @@
       "id": "q1",
       "type": "tap",
       "promptAudio": "/audio/math-life-04/q1.mp3",
-      "promptText": "短针指 3，是几点？",
+      "promptText": "看钟面，短针指着 3，是几点？",
       "promptSpeak": "3点",
       "choices": [
         {
           "id": "two",
           "label": "2 点",
-          "visual": "/art/num-2.svg"
+          "visual": "/art/clock-2.svg"
         },
         {
           "id": "three",
           "label": "3 点",
-          "visual": "/art/num-3.svg"
+          "visual": "/art/clock.svg"
         },
         {
           "id": "seven",
           "label": "7 点",
-          "visual": "/art/num-7.svg"
+          "visual": "/art/clock-7.svg"
         }
       ],
-      "answer": "three"
+      "answer": "three",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
       "type": "tap",
       "promptAudio": "/audio/math-life-04/q2.mp3",
-      "promptText": "听「7 点」，点 7 点",
+      "promptText": "听「7点」，点短针指着 7 的钟",
       "promptSpeak": "7点",
       "choices": [
         {
           "id": "three",
           "label": "3 点",
-          "visual": "/art/num-3.svg"
+          "visual": "/art/clock.svg"
         },
         {
           "id": "seven",
           "label": "7 点",
-          "visual": "/art/num-7.svg"
+          "visual": "/art/clock-7.svg"
         },
         {
           "id": "five",
           "label": "5 点",
-          "visual": "/art/num-5.svg"
+          "visual": "/art/clock-5.svg"
         }
       ],
-      "answer": "seven"
+      "answer": "seven",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
       "type": "tap",
       "promptAudio": "/audio/math-life-04/q3.mp3",
-      "promptText": "晚饭常常是几点？",
+      "promptText": "晚饭常常是几点？点那只钟",
       "promptSpeak": "吃饭",
       "choices": [
         {
           "id": "three",
           "label": "3 点",
-          "visual": "/art/num-3.svg"
+          "visual": "/art/clock.svg"
         },
         {
           "id": "six",
           "label": "6 点",
-          "visual": "/art/num-6.svg"
+          "visual": "/art/clock-6.svg"
         },
         {
           "id": "twelve",
           "label": "12 点",
-          "visual": "/art/num-12.svg"
+          "visual": "/art/clock-12.svg"
         }
       ],
       "answer": "six",
       "ages": [
         "C"
       ]
+    },
+    {
+      "id": "q4",
+      "type": "tap",
+      "promptSpeak": "12点",
+      "promptText": "看钟面，短针指着 12，是几点？",
+      "answer": "twelve",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "three",
+          "label": "3点",
+          "visual": "/art/clock.svg"
+        },
+        {
+          "id": "six",
+          "label": "6点",
+          "visual": "/art/clock-6.svg"
+        },
+        {
+          "id": "twelve",
+          "label": "12点",
+          "visual": "/art/clock-12.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-04/q4.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：几点",
+      "promptSpeak": "几点",
+      "speakText": "几点",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-04/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -107,5 +159,8 @@
   "aDiff": "认识整点",
   "knowledgePointIds": [
     "MA08-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：几点",
+  "cDiff": "5–6 岁多做：晚饭常常是几点？点那只钟",
+  "rewardSticker": "/art/sticker-math-life-04.svg"
 }

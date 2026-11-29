@@ -39,7 +39,12 @@
         }
       ],
       "answer": "sun",
-      "promptAudio": "/audio/lang-starter-08/q1.mp3"
+      "promptAudio": "/audio/lang-starter-08/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -83,12 +88,129 @@
         }
       ],
       "answer": "moon",
-      "promptAudio": "/audio/lang-starter-08/q4.mp3"
+      "promptAudio": "/audio/lang-starter-08/q4.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "月亮",
+      "promptText": "听「月亮」，点月亮",
+      "answer": "moon",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "star",
+          "label": "星星",
+          "visual": "/art/star.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-08/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "月亮",
+      "promptText": "晚上出来的是？",
+      "answer": "moon",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        },
+        {
+          "id": "fire",
+          "label": "火",
+          "visual": "/art/fire.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-08/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "太阳",
+      "promptText": "点太阳",
+      "answer": "sun",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "sun",
+          "label": "太阳",
+          "visual": "/art/sun.svg"
+        },
+        {
+          "id": "moon",
+          "label": "月亮",
+          "visual": "/art/moon.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-08/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：月亮",
+      "promptSpeak": "月亮",
+      "speakText": "月亮",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-08/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：太阳出来",
+      "promptSpeak": "太阳出来",
+      "speakText": "太阳出来",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-08/q-c.mp3"
     }
   ],
   "rewardCopy": "小诗读完啦！",
   "rewardCopyZh": "小诗读完啦！",
   "knowledgePointIds": [
     "ZH07-001"
-  ]
+  ],
+  "aDiff": "3 岁：听「太阳」，点太阳",
+  "bDiff": "4 岁多做：跟读：太阳；跟读：月亮",
+  "cDiff": "5–6 岁多做：跟读：月亮出来亮晶晶；跟读：太阳出来",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-lang-starter-08.svg"
 }

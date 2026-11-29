@@ -44,7 +44,12 @@
           "visual": "/art/mouth.svg"
         }
       ],
-      "answer": "nose"
+      "answer": "nose",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,12 @@
           "visual": "/art/eyes.svg"
         }
       ],
-      "answer": "eyes"
+      "answer": "eyes",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -94,7 +104,12 @@
           "visual": "/art/eyes.svg"
         }
       ],
-      "answer": "hands"
+      "answer": "hands",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q4",
@@ -126,10 +141,11 @@
   "rewardCopyZh": "太棒了！身体小明星！",
   "aDiff": "听指令点部位",
   "bDiff": "指令可以再听一遍，答错再点",
-  "cDiff": "跟读 This is my hand。麦克风还没接。",
+  "cDiff": "跟读 This is my hand。听不到麦克风时，点「我说完了」也算说完。",
   "assetsNote": "身体部位是矢量插画。指令旁白是站内英文音频。",
   "nextLevelId": "eng-starter-06",
   "knowledgePointIds": [
     "EN03-005"
-  ]
+  ],
+  "rewardSticker": "/art/sticker-eng-starter-05.svg"
 }
