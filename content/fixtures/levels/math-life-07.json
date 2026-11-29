@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "rewardStars": 3,
+  "packId": "math-life",
+  "listenVisual": "/art/cover-math-life-07.svg",
+  "audioIntro": "/audio/math-life-07/intro.mp3",
+  "rewardSticker": "/art/sticker-math-life-07.svg",
+  "assetsNote": "插画是原创矢量图，钟面和数量都能看出来。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "id": "math-life-07",
+  "title": "买玩具",
+  "order": 7,
+  "vocab": [
+    "够",
+    "元",
+    "剩下"
+  ],
+  "introScript": "玩具也有价钱。钱够，才能买走。",
+  "introScriptZh": "玩具也有价钱。钱够，才能买走。",
+  "listenTitle": "买玩具",
+  "nextLevelId": "math-life-08",
+  "rewardCopy": "会看价钱啦！",
+  "rewardCopyZh": "会看价钱啦！",
+  "aDiff": "3 岁点出够不够",
+  "bDiff": "4 岁跟读「够」，再比哪一个更小",
+  "cDiff": "5–6 岁算 5 元买 3 元的，还剩几元",
+  "knowledgePointIds": [
+    "MA09-002"
+  ],
+  "steps": [
+    {
+      "id": "q1",
+      "type": "tap",
+      "promptSpeak": "够不够",
+      "promptText": "皮球 2 元，你有 3 元，够不够？",
+      "answer": "enough",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "no",
+          "label": "不够",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "enough",
+          "label": "够",
+          "visual": "/art/enough.svg"
+        },
+        {
+          "id": "ask",
+          "label": "再问问",
+          "visual": "/art/ask.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-07/q1.mp3"
+    },
+    {
+      "id": "q2",
+      "type": "tap",
+      "promptSpeak": "更小",
+      "promptText": "哪个价钱更小？",
+      "answer": "two",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "five",
+          "label": "5元",
+          "visual": "/art/num-5.svg"
+        },
+        {
+          "id": "two",
+          "label": "2元",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "eight",
+          "label": "8元",
+          "visual": "/art/num-8.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-07/q2.mp3"
+    },
+    {
+      "id": "q3",
+      "type": "tap",
+      "promptSpeak": "不够",
+      "promptText": "玩具要 5 元，你只有 2 元，够不够？",
+      "answer": "no",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "enough",
+          "label": "够",
+          "visual": "/art/enough.svg"
+        },
+        {
+          "id": "no",
+          "label": "不够",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "ask",
+          "label": "再问问",
+          "visual": "/art/ask.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-07/q3.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "够",
+      "promptText": "点够",
+      "answer": "enough",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "enough",
+          "label": "够",
+          "visual": "/art/enough.svg"
+        },
+        {
+          "id": "no",
+          "label": "不够",
+          "visual": "/art/no.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-07/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：够",
+      "promptSpeak": "够",
+      "speakText": "够",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-07/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "还剩2元",
+      "promptText": "有 5 元，买 3 元的面包，还剩几元？",
+      "answer": "2",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "3",
+          "label": "3元",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "5",
+          "label": "5元",
+          "visual": "/art/num-5.svg"
+        },
+        {
+          "id": "2",
+          "label": "2元",
+          "visual": "/art/num-2.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-07/q-c.mp3"
+    }
+  ]
+}

@@ -43,7 +43,12 @@
           "visual": "/art/eyes-closed.svg"
         }
       ],
-      "answer": "stop"
+      "answer": "stop",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -68,7 +73,12 @@
           "visual": "/art/candy.svg"
         }
       ],
-      "answer": "no"
+      "answer": "no",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -93,7 +103,36 @@
           "visual": "/art/stand.svg"
         }
       ],
-      "answer": "hand"
+      "answer": "hand",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：红灯",
+      "promptSpeak": "红灯",
+      "speakText": "红灯",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-05/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：我来认陌生人",
+      "promptSpeak": "我来认陌生人",
+      "speakText": "我来认陌生人",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-05/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -104,5 +143,8 @@
   "nextLevelId": "life-starter-06",
   "knowledgePointIds": [
     "HL03-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：红灯",
+  "cDiff": "5–6 岁多做：跟读：我来认陌生人",
+  "rewardSticker": "/art/sticker-life-starter-05.svg"
 }

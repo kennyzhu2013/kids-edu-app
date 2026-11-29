@@ -42,6 +42,11 @@
       "promptAudio": "/audio/math-starter-08/q1.mp3",
       "knowledgePointIds": [
         "MA05-001"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -74,7 +79,150 @@
       "promptAudio": "/audio/math-starter-08/q2.mp3",
       "knowledgePointIds": [
         "MA05-002"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "红色",
+      "promptText": "红、黄、红、黄，下一个是？",
+      "answer": "red",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "yellow",
+          "label": "黄色",
+          "visual": "/art/swatch-yellow.svg"
+        },
+        {
+          "id": "blue",
+          "label": "蓝色",
+          "visual": "/art/swatch-blue.svg"
+        },
+        {
+          "id": "red",
+          "label": "红色",
+          "visual": "/art/swatch-red.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA05-001"
+      ],
+      "promptAudio": "/audio/math-starter-08/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "圆形",
+      "promptText": "圆、方、圆、方，下一个是？",
+      "answer": "circle",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "square",
+          "label": "方形",
+          "visual": "/art/shape-square.svg"
+        },
+        {
+          "id": "triangle",
+          "label": "三角",
+          "visual": "/art/shape-triangle.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆形",
+          "visual": "/art/shape-circle.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA05-002"
+      ],
+      "promptAudio": "/audio/math-starter-08/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "红色",
+      "promptText": "点红色",
+      "answer": "red",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "red",
+          "label": "红色",
+          "visual": "/art/swatch-red.svg"
+        },
+        {
+          "id": "yellow",
+          "label": "黄色",
+          "visual": "/art/swatch-yellow.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA05-001"
+      ],
+      "promptAudio": "/audio/math-starter-08/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：下一个",
+      "promptSpeak": "下一个",
+      "speakText": "下一个",
+      "answer": "spoken",
+      "knowledgePointIds": [
+        "MA05-001"
+      ],
+      "promptAudio": "/audio/math-starter-08/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "圆形",
+      "promptText": "方、圆、方、圆，再下一个是？",
+      "answer": "circle",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "square",
+          "label": "方形",
+          "visual": "/art/shape-square.svg"
+        },
+        {
+          "id": "triangle",
+          "label": "三角",
+          "visual": "/art/shape-triangle.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆形",
+          "visual": "/art/shape-circle.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA05-002"
+      ],
+      "promptAudio": "/audio/math-starter-08/q-c.mp3"
     }
   ],
   "rewardCopy": "规律找到啦！",
@@ -82,5 +230,10 @@
   "knowledgePointIds": [
     "MA05-001",
     "MA05-002"
-  ]
+  ],
+  "aDiff": "3 岁：红黄红黄，下一个是？",
+  "bDiff": "4 岁多做：跟读：下一个",
+  "cDiff": "5–6 岁多做：方、圆、方、圆，再下一个是？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-math-starter-08.svg"
 }

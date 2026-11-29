@@ -43,7 +43,12 @@
           "visual": "/art/less.svg"
         }
       ],
-      "answer": "same"
+      "answer": "same",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -68,7 +73,12 @@
           "visual": "/art/num-6.svg"
         }
       ],
-      "answer": "three"
+      "answer": "three",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -97,6 +107,18 @@
       "ages": [
         "C"
       ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：一样多",
+      "promptSpeak": "一样多",
+      "speakText": "一样多",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-01/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -107,5 +129,8 @@
   "aDiff": "一样多和均分",
   "knowledgePointIds": [
     "MA09-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：一样多",
+  "cDiff": "5–6 岁多做：7 个苹果能平均分给 2 个人吗？",
+  "rewardSticker": "/art/sticker-math-life-01.svg"
 }

@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "rewardStars": 3,
+  "packId": "math-life",
+  "listenVisual": "/art/cover-math-life-10.svg",
+  "audioIntro": "/audio/math-life-10/intro.mp3",
+  "rewardSticker": "/art/sticker-math-life-10.svg",
+  "assetsNote": "插画是原创矢量图，钟面和数量都能看出来。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "id": "math-life-10",
+  "title": "生活复习",
+  "order": 10,
+  "vocab": [
+    "一样多",
+    "够",
+    "第1"
+  ],
+  "introScript": "复习分一分、够不够、第几和整理。",
+  "introScriptZh": "复习分一分、够不够、第几和整理。",
+  "listenTitle": "生活复习",
+  "rewardCopy": "生活数学复习完成！",
+  "rewardCopyZh": "生活数学复习完成！",
+  "aDiff": "3 岁再认一样多、够和第 1",
+  "bDiff": "4 岁跟读「一样多」，再把大小分开放",
+  "cDiff": "5–6 岁判断小的该放小盒，并复习够不够",
+  "knowledgePointIds": [
+    "MA09-001",
+    "MA09-002",
+    "MA09-003",
+    "MA09-004"
+  ],
+  "steps": [
+    {
+      "id": "q1",
+      "type": "tap",
+      "promptSpeak": "一样多",
+      "promptText": "哪一盘是一样多？",
+      "answer": "same",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "different",
+          "label": "不一样",
+          "visual": "/art/different.svg"
+        },
+        {
+          "id": "same",
+          "label": "一样多",
+          "visual": "/art/same.svg"
+        },
+        {
+          "id": "less",
+          "label": "更少",
+          "visual": "/art/less.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA09-001"
+      ],
+      "promptAudio": "/audio/math-life-10/q1.mp3"
+    },
+    {
+      "id": "q2",
+      "type": "tap",
+      "promptSpeak": "够",
+      "promptText": "2 元的球，你有 3 元，够不够？",
+      "answer": "enough",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "no",
+          "label": "不够",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "ask",
+          "label": "再看看",
+          "visual": "/art/ask.svg"
+        },
+        {
+          "id": "enough",
+          "label": "够",
+          "visual": "/art/enough.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA09-002"
+      ],
+      "promptAudio": "/audio/math-life-10/q2.mp3"
+    },
+    {
+      "id": "q3",
+      "type": "tap",
+      "promptSpeak": "第1",
+      "promptText": "最前面是第几？",
+      "answer": "1",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "2",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA09-003"
+      ],
+      "promptAudio": "/audio/math-life-10/q3.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "第1",
+      "promptText": "点第 1",
+      "answer": "1",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-10/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：一样多",
+      "promptSpeak": "一样多",
+      "speakText": "一样多",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-10/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "小盒子",
+      "promptText": "小的积木放哪里？",
+      "answer": "small",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "big",
+          "label": "大盒",
+          "visual": "/art/big.svg"
+        },
+        {
+          "id": "small",
+          "label": "小盒",
+          "visual": "/art/small.svg"
+        },
+        {
+          "id": "circle",
+          "label": "圆盒",
+          "visual": "/art/shape-circle.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA09-004"
+      ],
+      "promptAudio": "/audio/math-life-10/q-c.mp3"
+    }
+  ]
+}

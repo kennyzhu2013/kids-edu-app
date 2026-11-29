@@ -105,6 +105,7 @@ export function MineScreen() {
           </button>
         </div>
         <div className="mt-4 grid gap-3">
+          <Row href="/stickers" title="我的贴纸" hint="过关收集" />
           <Row href="/report" title="学习报告" />
           <Row href="/membership" title="会员与内购" hint={phone ? `已登录 ${phone}` : "未绑定手机"} />
           <Row href="/lock?next=/parent" title="家长中心" hint="需要家长密码" />

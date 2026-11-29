@@ -45,7 +45,12 @@
         }
       ],
       "answer": "water",
-      "promptAudio": "/audio/lang-starter-09/q1.mp3"
+      "promptAudio": "/audio/lang-starter-09/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -79,12 +84,145 @@
         }
       ],
       "answer": "placed",
-      "promptAudio": "/audio/lang-starter-09/q2.mp3"
+      "promptAudio": "/audio/lang-starter-09/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "山",
+      "promptText": "听「山」，点山",
+      "answer": "mountain",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "water",
+          "label": "水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "mountain",
+          "label": "山",
+          "visual": "/art/mountain.svg"
+        },
+        {
+          "id": "fire",
+          "label": "火",
+          "visual": "/art/fire.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-09/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "火",
+      "promptText": "会跳的火苗，点火",
+      "answer": "fire",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "mountain",
+          "label": "山",
+          "visual": "/art/mountain.svg"
+        },
+        {
+          "id": "water",
+          "label": "水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "fire",
+          "label": "火",
+          "visual": "/art/fire.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-09/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "水",
+      "promptText": "点水",
+      "answer": "water",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "water",
+          "label": "水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "fire",
+          "label": "火",
+          "visual": "/art/fire.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-09/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：山",
+      "promptSpeak": "山",
+      "speakText": "山",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-09/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "火",
+      "promptText": "会烫手的是哪一个？",
+      "answer": "fire",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "water",
+          "label": "水",
+          "visual": "/art/water.svg"
+        },
+        {
+          "id": "mountain",
+          "label": "山",
+          "visual": "/art/mountain.svg"
+        },
+        {
+          "id": "fire",
+          "label": "火",
+          "visual": "/art/fire.svg"
+        }
+      ],
+      "promptAudio": "/audio/lang-starter-09/q-c.mp3"
     }
   ],
   "rewardCopy": "象形字又认识啦！",
   "rewardCopyZh": "象形字又认识啦！",
   "knowledgePointIds": [
     "ZH03-001"
-  ]
+  ],
+  "aDiff": "3 岁：听「水」，点水",
+  "bDiff": "4 岁多做：跟读：山",
+  "cDiff": "5–6 岁多做：会烫手的是哪一个？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-lang-starter-09.svg"
 }

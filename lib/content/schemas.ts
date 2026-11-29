@@ -57,6 +57,7 @@ export const levelDocumentSchema = z.object({
   rewardStars: z.number().int().min(1).max(3),
   rewardCopy: z.string(),
   rewardCopyZh: z.string(),
+  rewardSticker: z.string().optional(),
   knowledgePointIds: z.array(z.string()).optional().default([]),
   aDiff: z.string().optional(),
   bDiff: z.string().optional(),

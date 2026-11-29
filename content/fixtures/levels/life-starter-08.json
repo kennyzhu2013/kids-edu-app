@@ -39,7 +39,12 @@
         }
       ],
       "answer": "please",
-      "promptAudio": "/audio/life-starter-08/q1.mp3"
+      "promptAudio": "/audio/life-starter-08/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -83,12 +88,145 @@
         }
       ],
       "answer": "thanks",
-      "promptAudio": "/audio/life-starter-08/q4.mp3"
+      "promptAudio": "/audio/life-starter-08/q4.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "请",
+      "promptText": "想要饼干，该说？",
+      "answer": "please",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "please",
+          "label": "请",
+          "visual": "/art/ask.svg"
+        },
+        {
+          "id": "no",
+          "label": "不要",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-08/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "谢谢",
+      "promptText": "得到了，该说？",
+      "answer": "thanks",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "no",
+          "label": "不要",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "thanks",
+          "label": "谢谢",
+          "visual": "/art/yes.svg"
+        },
+        {
+          "id": "angry",
+          "label": "生气",
+          "visual": "/art/angry.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-08/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "请",
+      "promptText": "点「请」",
+      "answer": "please",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "please",
+          "label": "请",
+          "visual": "/art/ask.svg"
+        },
+        {
+          "id": "no",
+          "label": "不要",
+          "visual": "/art/no.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-08/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：请",
+      "promptSpeak": "请",
+      "speakText": "请",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-08/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "谢谢",
+      "promptText": "别人递给你苹果，说什么？",
+      "answer": "thanks",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "please",
+          "label": "请",
+          "visual": "/art/ask.svg"
+        },
+        {
+          "id": "no",
+          "label": "不要",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "thanks",
+          "label": "谢谢",
+          "visual": "/art/yes.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-08/q-c.mp3"
     }
   ],
   "rewardCopy": "有礼貌！",
   "rewardCopyZh": "有礼貌！",
   "knowledgePointIds": [
     "SE02-001"
-  ]
+  ],
+  "aDiff": "3 岁：想要苹果，先说什么？",
+  "bDiff": "4 岁多做：跟读：谢谢；跟读：请",
+  "cDiff": "5–6 岁多做：跟读：请给我苹果；别人递给你苹果，说什么？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-life-starter-08.svg"
 }

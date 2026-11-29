@@ -45,7 +45,12 @@
           "visual": "/art/mountain.svg"
         }
       ],
-      "answer": "sun"
+      "answer": "sun",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -70,7 +75,12 @@
           "visual": "/art/fire.svg"
         }
       ],
-      "answer": "moon"
+      "answer": "moon",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -95,7 +105,12 @@
           "visual": "/art/water.svg"
         }
       ],
-      "answer": "mountain"
+      "answer": "mountain",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q-drag",
@@ -129,7 +144,36 @@
         }
       ],
       "answer": "placed",
-      "promptAudio": "/audio/lang-starter-05/q-drag.mp3"
+      "promptAudio": "/audio/lang-starter-05/q-drag.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：日",
+      "promptSpeak": "日",
+      "speakText": "日",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-05/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：火",
+      "promptSpeak": "火",
+      "speakText": "火",
+      "answer": "spoken",
+      "promptAudio": "/audio/lang-starter-05/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -140,5 +184,8 @@
   "nextLevelId": "lang-starter-06",
   "knowledgePointIds": [
     "ZH03-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：日",
+  "cDiff": "5–6 岁多做：跟读：火",
+  "rewardSticker": "/art/sticker-lang-starter-05.svg"
 }

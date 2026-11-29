@@ -44,7 +44,12 @@
           "visual": "/art/angry.svg"
         }
       ],
-      "answer": "happy"
+      "answer": "happy",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,12 @@
           "visual": "/art/sad.svg"
         }
       ],
-      "answer": "sad"
+      "answer": "sad",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -99,6 +109,18 @@
         "B",
         "C"
       ]
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：害怕",
+      "promptSpeak": "害怕",
+      "speakText": "害怕",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-04/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -109,5 +131,8 @@
   "aDiff": "识别心情",
   "knowledgePointIds": [
     "SE01-001"
-  ]
+  ],
+  "bDiff": "4 岁在认一认之外跟读一个词",
+  "cDiff": "5–6 岁多做：跟读：害怕",
+  "rewardSticker": "/art/sticker-life-starter-04.svg"
 }

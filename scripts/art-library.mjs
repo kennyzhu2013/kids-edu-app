@@ -362,7 +362,14 @@ export function eyes() {
 }
 
 export function nose() {
-  return `<path d="M2 -22c10 10 12 18 6 28-10 4-18 0-20-6 6-10 8-16 14-22z" fill="#ffd0b8" stroke="#e07a62" stroke-width="2.5" stroke-linejoin="round"/>`;
+  return `<g>
+<path d="M0 -20c12 2 18 14 14 26-6 10-22 10-28 0C-18 -6-12-22 0-20z" fill="#ffd0b8" stroke="#e07a62" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M-10 -8c3-8 7-12 10-12s7 4 10 12" stroke="#f0b8a4" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<ellipse cx="-6" cy="8" rx="3.4" ry="5" fill="#e07a62"/>
+<ellipse cx="6" cy="8" rx="3.4" ry="5" fill="#e07a62"/>
+<ellipse cx="-5.2" cy="6.4" rx="1.1" ry="1.6" fill="#ffd0d0"/>
+<ellipse cx="6.8" cy="6.4" rx="1.1" ry="1.6" fill="#ffd0d0"/>
+</g>`;
 }
 
 export function mouth() {
@@ -418,8 +425,14 @@ export function bike() {
 
 export function plane() {
   return `<g>
-<path d="M-28 4h22l8-16 6 16h22l-10 8H8l-8 12-4-12h-16z" fill="#7ec8ff" ${ink()}/>
-<circle cx="8" cy="2" r="2" fill="#fff"/>
+<path d="M-4 -2l30-20 6 10-26 12z" fill="#4aa3ff" ${ink()}/>
+<path d="M-2 4l28 16 4-8-24-10z" fill="#7ec8ff" ${ink()}/>
+<rect x="-28" y="-9" width="50" height="18" rx="9" fill="#fff" ${ink()}/>
+<path d="M20 -9c10 2 14 6 14 9s-4 7-14 9" fill="#ff6b4a" ${ink()}/>
+<path d="M-28 -8l-12-16 10 5 8 11z" fill="#ffc44d" ${ink()}/>
+<circle cx="-10" cy="0" r="2.1" fill="#4aa3ff"/>
+<circle cx="0" cy="0" r="2.1" fill="#4aa3ff"/>
+<circle cx="10" cy="0" r="2.1" fill="#4aa3ff"/>
 </g>`;
 }
 
@@ -438,13 +451,31 @@ export function coat() {
 </g>`;
 }
 
-export function clock() {
+export function clockFace(hour) {
+  const h = ((hour % 12) + 12) % 12;
+  const angle = (h / 12) * Math.PI * 2 - Math.PI / 2;
+  const hx = Math.cos(angle) * 12;
+  const hy = Math.sin(angle) * 12;
+  const ticks = [0, 3, 6, 9]
+    .map((mark) => {
+      const tick = (mark / 12) * Math.PI * 2 - Math.PI / 2;
+      const x = Math.cos(tick) * 19;
+      const y = 2 + Math.sin(tick) * 19;
+      const label = mark === 0 ? "12" : String(mark);
+      return `<text x="${x.toFixed(1)}" y="${(y + 2.4).toFixed(1)}" text-anchor="middle" font-family="Verdana, Trebuchet MS, sans-serif" font-size="7" font-weight="700" fill="${INK}">${label}</text>`;
+    })
+    .join("");
   return `<g>
 <circle cy="2" r="26" fill="#fff" stroke="#ff6b4a" stroke-width="4"/>
-<circle cy="2" r="3" fill="${INK}"/>
-<path d="M0 2V-12" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
-<path d="M0 2l12 8" stroke="#ff6b4a" stroke-width="3" stroke-linecap="round"/>
+${ticks}
+<circle cy="2" r="2.6" fill="${INK}"/>
+<path d="M0 2L${hx.toFixed(1)} ${(2 + hy).toFixed(1)}" stroke="${INK}" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M0 2V-15" stroke="#ff6b4a" stroke-width="2.3" stroke-linecap="round"/>
 </g>`;
+}
+
+export function clock() {
+  return clockFace(3);
 }
 
 export function toybox() {
@@ -527,8 +558,10 @@ export function wet() {
 
 export function dry() {
   return `<g>
-<rect x="-20" y="-24" width="40" height="46" rx="8" fill="#fff" stroke="#f0c27a" stroke-width="3"/>
-<path d="M-12 -8h24M-12 2h24M-12 12h24" stroke="#ffd0b8" stroke-width="4" stroke-linecap="round"/>
+<path d="M-26 -2h52v18c0 10-10 16-26 16s-26-6-26-16z" fill="#fff" ${ink()}/>
+<path d="M-26 -2c6 7 12 7 18 0s12-7 18 0 10 7 16 0" stroke="#7ec8ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g transform="translate(0 10) scale(0.42)">${hand()}</g>
+<path d="M20 -24l2.2 6.2 6.2 2.2-6.2 2.2-2.2 6.2-2.2-6.2-6.2-2.2 6.2-2.2z" fill="#ffc44d" ${ink(1.6)}/>
 </g>`;
 }
 
@@ -542,10 +575,10 @@ export function rinse() {
 
 export function stop() {
   return `<g>
-<rect x="-6" y="-28" width="12" height="56" rx="4" fill="#5c4036"/>
-<circle cy="-16" r="7" fill="#ff5a5a"/>
-<circle cy="0" r="7" fill="#ffc44d"/>
-<circle cy="16" r="7" fill="#3dcb7a"/>
+<rect x="-3" y="6" width="6" height="24" rx="2" fill="${INK}"/>
+<path d="M0 -30 12 -25 20 -14 22 0 20 14 12 25 0 30 -12 25 -20 14 -22 0 -20 -14 -12 -25z" fill="#ff5a5a" ${ink()}/>
+<path d="M-7 -6c0-6 3-9 7-9s7 3 7 9c0 4-2 7-7 12-5-5-7-8-7-12z" fill="#fff"/>
+<path d="M-9 8h18" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
 </g>`;
 }
 
@@ -582,20 +615,27 @@ export function candy() {
 </g>`;
 }
 
-export function numeral(n, dots) {
+export function numeral(n, dots = false) {
   const label = String(n);
-  const size = label.length > 1 ? 18 : 26;
+  const size = label.length > 1 ? (dots ? 16 : 18) : dots ? 22 : 26;
   let dotSvg = "";
-  if (dots) {
-    const count = Math.min(n, 5);
-    for (let i = 0; i < count; i += 1) {
-      const x = (i - (count - 1) / 2) * 10;
-      dotSvg += `<circle cx="${x}" cy="32" r="3.3" fill="#ff6b4a"/>`;
+  if (dots && n > 0) {
+    const perRow = n > 6 ? Math.ceil(n / 2) : n;
+    const gap = n > 6 ? 6.2 : 7.4;
+    for (let i = 0; i < n; i += 1) {
+      const row = Math.floor(i / perRow);
+      const col = i % perRow;
+      const inRow = Math.min(perRow, n - row * perRow);
+      const x = (col - (inRow - 1) / 2) * gap;
+      const y = 16 + row * 7;
+      dotSvg += `<circle cx="${x.toFixed(1)}" cy="${y}" r="2.15" fill="#ff6b4a"/>`;
     }
   }
+  const circleY = dots ? -8 : 0;
+  const textY = (size > 20 ? 7 : 6) + circleY;
   return `<g>
-<circle r="22" fill="#fff" stroke="#ff6b4a" stroke-width="3.5"/>
-<text x="0" y="${size > 20 ? 8 : 7}" text-anchor="middle" font-family="Verdana, Trebuchet MS, sans-serif" font-size="${size}" font-weight="700" fill="#ff6b4a">${label}</text>
+<circle cy="${circleY}" r="${dots ? 16 : 22}" fill="#fff" stroke="#ff6b4a" stroke-width="3.5"/>
+<text x="0" y="${textY}" text-anchor="middle" font-family="Verdana, Trebuchet MS, sans-serif" font-size="${size}" font-weight="700" fill="#ff6b4a">${label}</text>
 ${dotSvg}
 </g>`;
 }

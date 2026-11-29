@@ -45,7 +45,12 @@
         }
       ],
       "answer": "apple",
-      "promptAudio": "/audio/eng-starter-07/q1.mp3"
+      "promptAudio": "/audio/eng-starter-07/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -70,7 +75,12 @@
         }
       ],
       "answer": "milk",
-      "promptAudio": "/audio/eng-starter-07/q2.mp3"
+      "promptAudio": "/audio/eng-starter-07/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -83,11 +93,139 @@
       "speakText": "apple",
       "answer": "spoken",
       "promptAudio": "/audio/eng-starter-07/q3.mp3"
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "bread",
+      "promptText": "听 bread，点面包",
+      "answer": "bread",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "milk",
+          "label": "牛奶",
+          "visual": "/art/milk.svg"
+        },
+        {
+          "id": "bread",
+          "label": "面包",
+          "visual": "/art/bread.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-07/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "milk",
+      "promptText": "喝的是哪一个？",
+      "answer": "milk",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "bread",
+          "label": "面包",
+          "visual": "/art/bread.svg"
+        },
+        {
+          "id": "hat",
+          "label": "帽子",
+          "visual": "/art/hat.svg"
+        },
+        {
+          "id": "milk",
+          "label": "牛奶",
+          "visual": "/art/milk.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-07/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "apple",
+      "promptText": "点苹果",
+      "answer": "apple",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "bread",
+          "label": "面包",
+          "visual": "/art/bread.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-07/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：bread",
+      "promptSpeak": "bread",
+      "speakText": "bread",
+      "answer": "spoken",
+      "promptAudio": "/audio/eng-starter-07/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "I like milk",
+      "promptText": "听句子，点牛奶",
+      "answer": "milk",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "milk",
+          "label": "牛奶",
+          "visual": "/art/milk.svg"
+        },
+        {
+          "id": "bread",
+          "label": "面包",
+          "visual": "/art/bread.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-07/q-c.mp3"
     }
   ],
   "rewardCopy": "Yummy!",
   "rewardCopyZh": "好吃！",
   "knowledgePointIds": [
     "EN03-007"
-  ]
+  ],
+  "aDiff": "3 岁：听「apple」，点苹果",
+  "bDiff": "4 岁多做：跟读：apple；跟读：bread",
+  "cDiff": "5–6 岁多做：听句子，点牛奶",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-eng-starter-07.svg"
 }

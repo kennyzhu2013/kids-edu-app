@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { GameChrome, GameDone, GameReady, useRoundTimer } from "@/components/games/chrome";
 import { gameResult, type GameResult } from "@/components/games/plugin";
 import { HearButton, speakLine } from "@/components/games/voice";
@@ -10,6 +10,8 @@ import type { GameDocument } from "@/lib/content/schemas";
 import { cn } from "@/lib/utils";
 
 type ColorGame = Extract<GameDocument, { kind: "color-match" }>;
+
+const DROP_MS = 2800;
 
 export function ColorMatch({
   game,
@@ -30,10 +32,13 @@ export function ColorMatch({
   const [won, setWon] = useState(false);
   const [shake, setShake] = useState(false);
   const [note, setNote] = useState("");
+  const [fall, setFall] = useState(0);
   const ended = useRef(false);
   const startedAt = useRef(0);
+  const fallRef = useRef(0);
+  const scoreRef = useRef(0);
   const color = game.colors[colorIndex % game.colors.length];
-  const left = useRoundTimer(phase === "play", game.durationSec, () => end(false, score));
+  const left = useRoundTimer(phase === "play", game.durationSec, () => end(false, scoreRef.current));
 
   function begin() {
     startedAt.current = Date.now();
@@ -48,11 +53,32 @@ export function ColorMatch({
     setPhase("done");
     onEnd(
       gameResult(success, {
-        score: scoreOverride ?? score,
+        score: scoreOverride ?? scoreRef.current,
         durationMs: startedAt.current > 0 ? Math.max(0, Date.now() - startedAt.current) : 0,
       }),
     );
   }
+
+  useEffect(() => {
+    if (phase !== "play") return;
+    fallRef.current = 0;
+    let frame = 0;
+    let last = performance.now();
+    const tick = (now: number) => {
+      const delta = now - last;
+      last = now;
+      fallRef.current = Math.min(1, fallRef.current + delta / DROP_MS);
+      if (fallRef.current >= 1) {
+        fallRef.current = 0;
+        setNote("没接住");
+        playCue("again");
+      }
+      setFall(fallRef.current);
+      frame = window.requestAnimationFrame(tick);
+    };
+    frame = window.requestAnimationFrame(tick);
+    return () => window.cancelAnimationFrame(frame);
+  }, [phase, colorIndex]);
 
   function pick(id: string) {
     if (phase !== "play" || !color) return;
@@ -63,10 +89,13 @@ export function ColorMatch({
       window.setTimeout(() => setShake(false), 350);
       return;
     }
-    const nextScore = score + 1;
+    const nextScore = scoreRef.current + 1;
+    scoreRef.current = nextScore;
     playCue("ok");
     setScore(nextScore);
-    setNote("真棒");
+    setNote("接住啦");
+    fallRef.current = 0;
+    setFall(0);
     if (nextScore >= game.winTarget) {
       end(true, nextScore);
       return;
@@ -96,13 +125,25 @@ export function ColorMatch({
       ) : null}
       {phase === "play" && color ? (
         <div className={cn("flex flex-1 flex-col", shake && "shake")}>
-          <div className="mx-auto mt-8 grid size-40 place-items-center overflow-hidden rounded-[36px] bg-white shadow-md">
-            <Image src={`/art/ball-${color.id}.svg`} alt={`${color.label} ${color.labelEn}`} width={112} height={112} unoptimized className="size-28 object-contain" />
+          <div className="relative mt-4 h-64 overflow-hidden rounded-[28px] bg-white/80">
+            <div
+              className="absolute left-1/2 -translate-x-1/2"
+              style={{ top: `${8 + fall * 68}%` }}
+            >
+              <Image
+                src={`/art/ball-${color.id}.svg`}
+                alt={`${color.label} ${color.labelEn}`}
+                width={88}
+                height={88}
+                unoptimized
+                className="size-20 object-contain drop-shadow-md"
+              />
+            </div>
           </div>
-          <div className="mt-4 flex justify-center">
+          <div className="mt-3 flex justify-center">
             <HearButton audio={color.audio} speak={color.speak ?? color.label} label="再听一次" />
           </div>
-          <p className="mt-4 h-7 text-center text-lg font-black text-primary" role="status">
+          <p className="mt-2 h-7 text-center text-lg font-black text-primary" role="status">
             {note}
           </p>
           <div className="mt-auto grid grid-cols-4 gap-2">
@@ -110,11 +151,13 @@ export function ColorMatch({
               <button
                 key={item.id}
                 type="button"
-                aria-label={item.label}
+                aria-label={`${item.label}篮子`}
                 onClick={() => pick(item.id)}
-                className="grid h-20 place-items-center rounded-[22px] border-4 border-white bg-white shadow-sm"
+                className="flex h-24 flex-col items-center justify-end rounded-t-[18px] border-x-4 border-t-4 border-b-[10px] bg-white pb-1 shadow-sm"
+                style={{ borderColor: item.hex }}
               >
-                <Image src={`/art/ball-${item.id}.svg`} alt="" width={48} height={48} unoptimized className="size-12 object-contain" />
+                <span className="mb-1 h-8 w-12 rounded-b-xl" style={{ background: item.hex }} />
+                <span className="text-xs font-black text-[#5c4036]">{item.label}</span>
               </button>
             ))}
           </div>

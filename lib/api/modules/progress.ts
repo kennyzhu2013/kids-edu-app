@@ -4,7 +4,9 @@ import { requireUser } from "@/lib/api/modules/auth";
 import { recordServerMathEvents } from "@/lib/api/modules/events";
 import { settleLevelReview } from "@/lib/api/modules/learning-state";
 import { persistProgress, persistTodayPlan } from "@/lib/api/persist";
+import { loadPlayableLevels } from "@/lib/content/load";
 import { scoreMathStarter, stepAttemptListSchema } from "@/lib/content/score-math";
+import { stickerBook } from "@/lib/content/stickers";
 import type { AgeBand } from "@/lib/age";
 import { isProduction } from "@/lib/api/secrets";
 import { sameDayKey, shiftUtcDay, utcDayKey } from "@/lib/learning/dates";
@@ -207,10 +209,16 @@ export function progressSummary(request: Request, url: URL, now = new Date()) {
   const child = currentChild(state, url.searchParams.get("childId"));
   if (!child) throw new HttpError(403, "FORBIDDEN", "还没有孩子档案");
   const report = buildProgressReport(state, child.id, now);
+  const earned = new Set(
+    state.progress
+      .filter((item) => item.childId === child.id && item.status === "completed")
+      .map((item) => item.levelId),
+  );
   return jsonOk({
     childId: child.id,
     nickname: child.nickname,
     ...report,
+    stickers: stickerBook(loadPlayableLevels(), earned),
   });
 }
 

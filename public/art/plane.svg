@@ -3,7 +3,13 @@
 <rect width="88" height="88" rx="13" fill="#fff3da"/>
 <ellipse cx="44" cy="77" rx="21" ry="5" fill="#f0dcc4"/>
 <g transform="translate(44 45) scale(0.82)"><g>
-<path d="M-28 4h22l8-16 6 16h22l-10 8H8l-8 12-4-12h-16z" fill="#7ec8ff" stroke="#5c4036" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="8" cy="2" r="2" fill="#fff"/>
+<path d="M-4 -2l30-20 6 10-26 12z" fill="#4aa3ff" stroke="#5c4036" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-2 4l28 16 4-8-24-10z" fill="#7ec8ff" stroke="#5c4036" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-28" y="-9" width="50" height="18" rx="9" fill="#fff" stroke="#5c4036" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 -9c10 2 14 6 14 9s-4 7-14 9" fill="#ff6b4a" stroke="#5c4036" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-28 -8l-12-16 10 5 8 11z" fill="#ffc44d" stroke="#5c4036" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-10" cy="0" r="2.1" fill="#4aa3ff"/>
+<circle cx="0" cy="0" r="2.1" fill="#4aa3ff"/>
+<circle cx="10" cy="0" r="2.1" fill="#4aa3ff"/>
 </g></g>
 </svg>

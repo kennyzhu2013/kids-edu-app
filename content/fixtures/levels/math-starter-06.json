@@ -50,6 +50,11 @@
       "promptAudio": "/audio/math-starter-06/q1.mp3",
       "knowledgePointIds": [
         "MA01-002"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -78,6 +83,11 @@
       "promptAudio": "/audio/math-starter-06/q2.mp3",
       "knowledgePointIds": [
         "MA01-002"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -94,11 +104,170 @@
       "knowledgePointIds": [
         "MA01-002"
       ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "六",
+      "promptText": "听「六」，点 6",
+      "answer": "6",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "8",
+          "label": "8",
+          "visual": "/art/num-8.svg"
+        },
+        {
+          "id": "6",
+          "label": "6",
+          "visual": "/art/num-6.svg"
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "visual": "/art/num-9.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-002"
+      ],
+      "promptAudio": "/audio/math-starter-06/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "九",
+      "promptText": "听「九」，点 9",
+      "answer": "9",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "7",
+          "label": "7",
+          "visual": "/art/num-7.svg"
+        },
+        {
+          "id": "10",
+          "label": "10",
+          "visual": "/art/num-10.svg"
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "visual": "/art/num-9.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-002"
+      ],
+      "promptAudio": "/audio/math-starter-06/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "六",
+      "promptText": "点 6",
+      "answer": "6",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "6",
+          "label": "6",
+          "visual": "/art/num-6.svg"
+        },
+        {
+          "id": "10",
+          "label": "10",
+          "visual": "/art/num-10.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-002"
+      ],
+      "promptAudio": "/audio/math-starter-06/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "tap",
+      "promptSpeak": "七",
+      "promptText": "听「七」，点 7",
+      "answer": "7",
+      "ages": [
+        "B"
+      ],
+      "choices": [
+        {
+          "id": "6",
+          "label": "6",
+          "visual": "/art/num-6.svg"
+        },
+        {
+          "id": "7",
+          "label": "7",
+          "visual": "/art/num-7.svg"
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "visual": "/art/num-9.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-002"
+      ],
+      "promptAudio": "/audio/math-starter-06/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "七",
+      "promptText": "六的后面是几？",
+      "answer": "7",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "6",
+          "label": "6",
+          "visual": "/art/num-6.svg"
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "visual": "/art/num-9.svg"
+        },
+        {
+          "id": "7",
+          "label": "7",
+          "visual": "/art/num-7.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-002"
+      ],
+      "promptAudio": "/audio/math-starter-06/q-c.mp3"
     }
   ],
   "rewardCopy": "能数到十啦！",
   "rewardCopyZh": "能数到十啦！",
   "knowledgePointIds": [
     "MA01-002"
-  ]
+  ],
+  "aDiff": "3 岁：听「八」，点 8",
+  "bDiff": "4 岁多做：跟读：十；听「七」，点 7",
+  "cDiff": "5–6 岁多做：六的后面是几？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-math-starter-06.svg"
 }

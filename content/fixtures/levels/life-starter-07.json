@@ -53,7 +53,12 @@
         }
       ],
       "answer": "placed",
-      "promptAudio": "/audio/life-starter-07/q1.mp3"
+      "promptAudio": "/audio/life-starter-07/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -85,12 +90,145 @@
         }
       ],
       "answer": "box",
-      "promptAudio": "/audio/life-starter-07/q3.mp3"
+      "promptAudio": "/audio/life-starter-07/q3.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "盒子",
+      "promptText": "玩完的玩具放进哪里？",
+      "answer": "box",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "box",
+          "label": "玩具盒",
+          "visual": "/art/toybox.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        },
+        {
+          "id": "phone",
+          "label": "电话",
+          "visual": "/art/phone.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-07/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "积木",
+      "promptText": "该回家的积木，点积木",
+      "answer": "blocks",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "blocks",
+          "label": "积木",
+          "visual": "/art/blocks.svg"
+        },
+        {
+          "id": "apple",
+          "label": "苹果",
+          "visual": "/art/apple-red.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-07/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "盒子",
+      "promptText": "点玩具盒",
+      "answer": "box",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "box",
+          "label": "玩具盒",
+          "visual": "/art/toybox.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-07/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：放好",
+      "promptSpeak": "放好",
+      "speakText": "放好",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-07/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "盒子",
+      "promptText": "积木玩完了，放进哪里？",
+      "answer": "box",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "phone",
+          "label": "电话",
+          "visual": "/art/phone.svg"
+        },
+        {
+          "id": "box",
+          "label": "玩具盒",
+          "visual": "/art/toybox.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-07/q-c.mp3"
     }
   ],
   "rewardCopy": "房间整齐啦！",
   "rewardCopyZh": "房间整齐啦！",
   "knowledgePointIds": [
     "HL05-001"
-  ]
+  ],
+  "aDiff": "3 岁：玩具放进盒子，苹果留在桌上",
+  "bDiff": "4 岁多做：跟读：收玩具；跟读：放好",
+  "cDiff": "5–6 岁多做：积木玩完了，放进哪里？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-life-starter-07.svg"
 }

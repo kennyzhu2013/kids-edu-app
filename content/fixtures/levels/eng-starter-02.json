@@ -45,7 +45,12 @@
           "visual": "/art/ball-blue.svg"
         }
       ],
-      "answer": "red"
+      "answer": "red",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -70,7 +75,12 @@
           "visual": "/art/ball-yellow.svg"
         }
       ],
-      "answer": "yellow"
+      "answer": "yellow",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -95,7 +105,12 @@
           "visual": "/art/ball-blue.svg"
         }
       ],
-      "answer": "green"
+      "answer": "green",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q4",
@@ -124,6 +139,18 @@
         }
       ],
       "answer": "apple-red"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：red",
+      "promptSpeak": "red",
+      "speakText": "red",
+      "answer": "spoken",
+      "promptAudio": "/audio/eng-starter-02/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -135,5 +162,6 @@
   "assetsNote": "彩球和苹果是矢量插画。单词旁白是站内英文音频，缺文件时才用系统朗读。",
   "knowledgePointIds": [
     "EN03-003"
-  ]
+  ],
+  "rewardSticker": "/art/sticker-eng-starter-02.svg"
 }

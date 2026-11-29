@@ -46,8 +46,8 @@
       "id": "math-life",
       "subjectId": "math",
       "title": "Math Life · 生活应用",
-      "summary": "分水果、买东西、排队、整点和整理玩具。",
-      "levelCount": 5,
+      "summary": "分水果、买东西、排队、整点、整理，还有午饭、玩具、滑梯和书包。",
+      "levelCount": 10,
       "ageRange": "3–6岁",
       "access": "trial",
       "accent": "#7c6cf0"
@@ -87,8 +87,8 @@
       ],
       "rewardCopy": "Great job!",
       "types": [
-        "listen",
-        "tap"
+        "tap",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -107,8 +107,8 @@
       ],
       "rewardCopy": "Great job! You know your colors!",
       "types": [
-        "listen",
-        "tap"
+        "tap",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -127,7 +127,6 @@
       ],
       "rewardCopy": "Amazing! Animal friend!",
       "types": [
-        "listen",
         "tap",
         "speak"
       ],
@@ -149,9 +148,9 @@
       ],
       "rewardCopy": "Super! You can count!",
       "types": [
-        "listen",
+        "count-tap",
         "tap",
-        "count-tap"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -170,7 +169,6 @@
       ],
       "rewardCopy": "Wonderful! Body star!",
       "types": [
-        "listen",
         "tap",
         "speak"
       ],
@@ -287,10 +285,9 @@
       ],
       "rewardCopy": "真棒！数数小达人！",
       "types": [
-        "listen",
         "tap",
         "drag",
-        "count-tap"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -308,9 +305,8 @@
       ],
       "rewardCopy": "厉害！你会比较啦！",
       "types": [
-        "listen",
         "tap",
-        "scenario-choice"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -328,8 +324,8 @@
       ],
       "rewardCopy": "形状小专家！",
       "types": [
-        "listen",
-        "tap"
+        "tap",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -349,8 +345,8 @@
       "rewardCopy": "了不起！大小长短都懂啦！",
       "types": [
         "tap",
-        "drag",
-        "sort"
+        "sort",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -368,9 +364,9 @@
       ],
       "rewardCopy": "分类小能手！",
       "types": [
+        "tap",
         "drag",
-        "sort",
-        "tap"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -410,7 +406,8 @@
       "rewardCopy": "第几都知道！",
       "types": [
         "tap",
-        "sort"
+        "sort",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -428,7 +425,8 @@
       "rewardCopy": "规律找到啦！",
       "types": [
         "tap",
-        "sort"
+        "sort",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -466,7 +464,8 @@
       "rewardCopy": "数学复习完成！",
       "types": [
         "tap",
-        "drag"
+        "drag",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -485,8 +484,7 @@
       "rewardCopy": "分得公平！均分小达人！",
       "types": [
         "tap",
-        "scenario-choice",
-        "count-tap"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -505,7 +503,7 @@
       "rewardCopy": "会买东西啦！小管家！",
       "types": [
         "tap",
-        "scenario-choice"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -523,7 +521,8 @@
       ],
       "rewardCopy": "排队小能手！",
       "types": [
-        "tap"
+        "tap",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -542,7 +541,7 @@
       "rewardCopy": "时间小达人！几点都知道！",
       "types": [
         "tap",
-        "listen"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -560,11 +559,108 @@
       ],
       "rewardCopy": "整理小能手！房间好整齐！",
       "types": [
+        "tap",
         "drag",
-        "sort",
-        "tap"
+        "speak"
       ],
       "minutes": 2,
+      "playable": true
+    },
+    {
+      "id": "math-life-06",
+      "packId": "math-life",
+      "order": 6,
+      "title": "午饭分一分",
+      "goal": "午饭也要分得一样多。你一碗，我一碗。",
+      "vocab": [
+        "一样多",
+        "每人",
+        "分"
+      ],
+      "rewardCopy": "分得一样多！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "math-life-07",
+      "packId": "math-life",
+      "order": 7,
+      "title": "买玩具",
+      "goal": "玩具也有价钱。钱够，才能买走。",
+      "vocab": [
+        "够",
+        "元",
+        "剩下"
+      ],
+      "rewardCopy": "会看价钱啦！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "math-life-08",
+      "packId": "math-life",
+      "order": 8,
+      "title": "滑梯排队",
+      "goal": "滑梯要排队。最前面是第 1。",
+      "vocab": [
+        "第1",
+        "第2",
+        "第3"
+      ],
+      "rewardCopy": "排队真整齐！",
+      "types": [
+        "tap",
+        "sort",
+        "speak"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "math-life-09",
+      "packId": "math-life",
+      "order": 9,
+      "title": "书包整理",
+      "goal": "书包里，大的小的要分开放。",
+      "vocab": [
+        "大",
+        "小",
+        "分开放"
+      ],
+      "rewardCopy": "书包整理好啦！",
+      "types": [
+        "tap",
+        "drag",
+        "speak"
+      ],
+      "minutes": 3,
+      "playable": true
+    },
+    {
+      "id": "math-life-10",
+      "packId": "math-life",
+      "order": 10,
+      "title": "生活复习",
+      "goal": "复习分一分、够不够、第几和整理。",
+      "vocab": [
+        "一样多",
+        "够",
+        "第1"
+      ],
+      "rewardCopy": "生活数学复习完成！",
+      "types": [
+        "tap",
+        "speak"
+      ],
+      "minutes": 3,
       "playable": true
     },
     {
@@ -583,8 +679,8 @@
       ],
       "rewardCopy": "说得好！认字小芽芽！",
       "types": [
-        "listen",
-        "tap"
+        "tap",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -603,7 +699,6 @@
       ],
       "rewardCopy": "动物王国通关！",
       "types": [
-        "listen",
         "tap",
         "speak"
       ],
@@ -624,8 +719,8 @@
       ],
       "rewardCopy": "颜色都认识啦！",
       "types": [
-        "listen",
-        "tap"
+        "tap",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -644,7 +739,6 @@
       ],
       "rewardCopy": "真香！美食家！",
       "types": [
-        "listen",
         "tap",
         "speak"
       ],
@@ -666,9 +760,9 @@
       ],
       "rewardCopy": "汉字小考古家！",
       "types": [
-        "listen",
         "tap",
-        "drag"
+        "drag",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -744,7 +838,8 @@
       "rewardCopy": "象形字又认识啦！",
       "types": [
         "tap",
-        "drag"
+        "drag",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -763,7 +858,8 @@
       "rewardCopy": "语文复习完成！",
       "types": [
         "tap",
-        "sort"
+        "sort",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -783,7 +879,7 @@
       "rewardCopy": "穿对啦！天气小精灵！",
       "types": [
         "tap",
-        "scenario-choice"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -804,7 +900,7 @@
       "types": [
         "tap",
         "sort",
-        "scenario-choice"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -823,10 +919,9 @@
       ],
       "rewardCopy": "出发咯！交通小达人！",
       "types": [
-        "listen",
         "tap",
         "drag",
-        "scenario-choice"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -846,8 +941,7 @@
       "rewardCopy": "情绪小专家！心暖暖！",
       "types": [
         "tap",
-        "listen",
-        "scenario-choice"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -866,7 +960,7 @@
       "rewardCopy": "安全小卫士贴纸！你真棒！",
       "types": [
         "tap",
-        "scenario-choice"
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -884,7 +978,8 @@
       "rewardCopy": "牙齿亮晶晶！",
       "types": [
         "tap",
-        "sort"
+        "sort",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -902,7 +997,8 @@
       "rewardCopy": "房间整齐啦！",
       "types": [
         "drag",
-        "speak"
+        "speak",
+        "tap"
       ],
       "minutes": 2,
       "playable": true
@@ -937,7 +1033,8 @@
       ],
       "rewardCopy": "会求助，真勇敢！",
       "types": [
-        "tap"
+        "tap",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -955,7 +1052,8 @@
       "rewardCopy": "出门也安全！",
       "types": [
         "tap",
-        "sort"
+        "sort",
+        "speak"
       ],
       "minutes": 2,
       "playable": true
@@ -988,7 +1086,7 @@
       "durationSec": 60,
       "rounds": "3轮递增",
       "winCondition": "找对异类",
-      "howTo": "3x3宫格8同1异点出不同",
+      "howTo": "九宫格里八只一样，点出那只不一样的",
       "guide": "广告+1或会员无限",
       "playable": true
     },
@@ -1003,7 +1101,7 @@
       "durationSec": 60,
       "rounds": "B/C加干扰物",
       "winCondition": "点够即过",
-      "howTo": "听或看数字，点够数量",
+      "howTo": "听数字，再看数字，点够那么多个苹果",
       "guide": "广告+1或会员无限",
       "playable": true
     },
@@ -1018,7 +1116,7 @@
       "durationSec": 90,
       "rounds": "3-5题",
       "winCondition": "全部放对",
-      "howTo": "拖圆方三角进凹槽",
+      "howTo": "把圆形、方形或三角放进凹槽",
       "guide": "广告+1或会员无限",
       "playable": true
     },
@@ -1033,7 +1131,7 @@
       "durationSec": 90,
       "rounds": "1关",
       "winCondition": "顺序正确",
-      "howTo": "4步乱序卡拖成正确顺序",
+      "howTo": "把四张洗手卡片排成正确顺序",
       "guide": "广告+1或会员无限",
       "playable": true
     }

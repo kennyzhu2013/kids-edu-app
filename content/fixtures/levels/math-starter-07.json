@@ -48,6 +48,11 @@
       "promptAudio": "/audio/math-starter-07/q1.mp3",
       "knowledgePointIds": [
         "MA01-003"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -80,12 +85,160 @@
       "promptAudio": "/audio/math-starter-07/q2.mp3",
       "knowledgePointIds": [
         "MA01-003"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "第3",
+      "promptText": "排在最后面的是第几？",
+      "answer": "3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "2",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-003"
+      ],
+      "promptAudio": "/audio/math-starter-07/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "第2",
+      "promptText": "第 1 和第 3 中间是？",
+      "answer": "2",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "2",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-003"
+      ],
+      "promptAudio": "/audio/math-starter-07/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "第1",
+      "promptText": "点第 1",
+      "answer": "1",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-003"
+      ],
+      "promptAudio": "/audio/math-starter-07/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：第1",
+      "promptSpeak": "第1",
+      "speakText": "第1",
+      "answer": "spoken",
+      "knowledgePointIds": [
+        "MA01-003"
+      ],
+      "promptAudio": "/audio/math-starter-07/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "第2",
+      "promptText": "前面有 1 个人，自己是第几？",
+      "answer": "2",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "2",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA01-003"
+      ],
+      "promptAudio": "/audio/math-starter-07/q-c.mp3"
     }
   ],
   "rewardCopy": "第几都知道！",
   "rewardCopyZh": "第几都知道！",
   "knowledgePointIds": [
     "MA01-003"
-  ]
+  ],
+  "aDiff": "3 岁：最前面是第几？",
+  "bDiff": "4 岁多做：跟读：第1",
+  "cDiff": "5–6 岁多做：前面有 1 个人，自己是第几？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-math-starter-07.svg"
 }

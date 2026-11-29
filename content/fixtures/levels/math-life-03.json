@@ -43,7 +43,12 @@
           "visual": "/art/num-3.svg"
         }
       ],
-      "answer": "p1"
+      "answer": "p1",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -68,7 +73,12 @@
           "visual": "/art/num-2.svg"
         }
       ],
-      "answer": "p3"
+      "answer": "p3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -97,6 +107,18 @@
       "ages": [
         "C"
       ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：第1",
+      "promptSpeak": "第1",
+      "speakText": "第1",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-03/q-b.mp3"
     }
   ],
   "rewardStars": 3,
@@ -107,5 +129,8 @@
   "aDiff": "认识第几",
   "knowledgePointIds": [
     "MA09-003"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：第1",
+  "cDiff": "5–6 岁多做：从后面数第 2 个是谁？",
+  "rewardSticker": "/art/sticker-math-life-03.svg"
 }

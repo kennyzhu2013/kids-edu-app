@@ -45,7 +45,12 @@
         }
       ],
       "answer": "run",
-      "promptAudio": "/audio/eng-starter-08/q1.mp3"
+      "promptAudio": "/audio/eng-starter-08/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -70,7 +75,12 @@
         }
       ],
       "answer": "jump",
-      "promptAudio": "/audio/eng-starter-08/q2.mp3"
+      "promptAudio": "/audio/eng-starter-08/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -83,11 +93,139 @@
       "speakText": "I can jump",
       "answer": "spoken",
       "promptAudio": "/audio/eng-starter-08/q3.mp3"
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "stand",
+      "promptText": "听 stand，点站好",
+      "answer": "stand",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "run",
+          "label": "跑",
+          "visual": "/art/run.svg"
+        },
+        {
+          "id": "jump",
+          "label": "跳",
+          "visual": "/art/jump.svg"
+        },
+        {
+          "id": "stand",
+          "label": "站",
+          "visual": "/art/stand.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-08/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "run",
+      "promptText": "要往前，听 run",
+      "answer": "run",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "stand",
+          "label": "站",
+          "visual": "/art/stand.svg"
+        },
+        {
+          "id": "run",
+          "label": "跑",
+          "visual": "/art/run.svg"
+        },
+        {
+          "id": "jump",
+          "label": "跳",
+          "visual": "/art/jump.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-08/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "jump",
+      "promptText": "点跳",
+      "answer": "jump",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "jump",
+          "label": "跳",
+          "visual": "/art/jump.svg"
+        },
+        {
+          "id": "stand",
+          "label": "站",
+          "visual": "/art/stand.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-08/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：jump",
+      "promptSpeak": "jump",
+      "speakText": "jump",
+      "answer": "spoken",
+      "promptAudio": "/audio/eng-starter-08/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "I can run",
+      "promptText": "听句子，点跑",
+      "answer": "run",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "jump",
+          "label": "跳",
+          "visual": "/art/jump.svg"
+        },
+        {
+          "id": "stand",
+          "label": "站",
+          "visual": "/art/stand.svg"
+        },
+        {
+          "id": "run",
+          "label": "跑",
+          "visual": "/art/run.svg"
+        }
+      ],
+      "promptAudio": "/audio/eng-starter-08/q-c.mp3"
     }
   ],
   "rewardCopy": "You can move!",
   "rewardCopyZh": "动得真好！",
   "knowledgePointIds": [
     "EN06-001"
-  ]
+  ],
+  "aDiff": "3 岁：听「run」，点跑步",
+  "bDiff": "4 岁多做：跟读：jump",
+  "cDiff": "5–6 岁多做：跟读：I can jump；听句子，点跑",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-eng-starter-08.svg"
 }

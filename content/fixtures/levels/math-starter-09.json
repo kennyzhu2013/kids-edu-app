@@ -48,6 +48,11 @@
       "promptAudio": "/audio/math-starter-09/q1.mp3",
       "knowledgePointIds": [
         "MA02-005"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -71,6 +76,11 @@
       "promptAudio": "/audio/math-starter-09/q2.mp3",
       "knowledgePointIds": [
         "MA02-002"
+      ],
+      "ages": [
+        "A",
+        "B",
+        "C"
       ]
     },
     {
@@ -87,6 +97,144 @@
       "knowledgePointIds": [
         "MA02-005"
       ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "三个",
+      "promptText": "两个再加一个，是几个？",
+      "answer": "3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "2",
+          "label": "两个",
+          "visual": "/art/apples-2.svg"
+        },
+        {
+          "id": "5",
+          "label": "五个",
+          "visual": "/art/apples-5.svg"
+        },
+        {
+          "id": "3",
+          "label": "三个",
+          "visual": "/art/apples-3.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA02-005"
+      ],
+      "promptAudio": "/audio/math-starter-09/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "更多",
+      "promptText": "哪一边更多？",
+      "answer": "more",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "less",
+          "label": "更少",
+          "visual": "/art/less.svg"
+        },
+        {
+          "id": "same",
+          "label": "一样多",
+          "visual": "/art/same.svg"
+        },
+        {
+          "id": "more",
+          "label": "更多",
+          "visual": "/art/more.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA02-002"
+      ],
+      "promptAudio": "/audio/math-starter-09/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "多",
+      "promptText": "点更多的",
+      "answer": "more",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "more",
+          "label": "更多",
+          "visual": "/art/more.svg"
+        },
+        {
+          "id": "less",
+          "label": "更少",
+          "visual": "/art/less.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA02-002"
+      ],
+      "promptAudio": "/audio/math-starter-09/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：三个",
+      "promptSpeak": "三个",
+      "speakText": "三个",
+      "answer": "spoken",
+      "knowledgePointIds": [
+        "MA02-005"
+      ],
+      "promptAudio": "/audio/math-starter-09/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "变成三个",
+      "promptText": "两个苹果添上一个，点变多的那盘",
+      "answer": "3",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "2",
+          "label": "还是两个",
+          "visual": "/art/apples-2.svg"
+        },
+        {
+          "id": "3",
+          "label": "变成三个",
+          "visual": "/art/apples-3.svg"
+        },
+        {
+          "id": "5",
+          "label": "五个",
+          "visual": "/art/apples-5.svg"
+        }
+      ],
+      "knowledgePointIds": [
+        "MA02-005"
+      ],
+      "promptAudio": "/audio/math-starter-09/q-c.mp3"
     }
   ],
   "rewardCopy": "会比较也会加一点！",
@@ -94,5 +242,10 @@
   "knowledgePointIds": [
     "MA02-002",
     "MA02-005"
-  ]
+  ],
+  "aDiff": "3 岁：2 个再加 1 个，是几个？",
+  "bDiff": "4 岁多做：跟读：三个",
+  "cDiff": "5–6 岁多做：跟读：两个加一个；两个苹果添上一个，点变多的那盘",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-math-starter-09.svg"
 }

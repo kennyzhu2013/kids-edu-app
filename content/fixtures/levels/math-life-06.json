@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "rewardStars": 3,
+  "packId": "math-life",
+  "listenVisual": "/art/cover-math-life-06.svg",
+  "audioIntro": "/audio/math-life-06/intro.mp3",
+  "rewardSticker": "/art/sticker-math-life-06.svg",
+  "assetsNote": "插画是原创矢量图，钟面和数量都能看出来。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "id": "math-life-06",
+  "title": "午饭分一分",
+  "order": 6,
+  "vocab": [
+    "一样多",
+    "每人",
+    "分"
+  ],
+  "introScript": "午饭也要分得一样多。你一碗，我一碗。",
+  "introScriptZh": "午饭也要分得一样多。你一碗，我一碗。",
+  "listenTitle": "午饭分一分",
+  "nextLevelId": "math-life-07",
+  "rewardCopy": "分得一样多！",
+  "rewardCopyZh": "分得一样多！",
+  "aDiff": "3 岁点出一样多",
+  "bDiff": "4 岁跟读「分一分」，再把两盘配成一样多",
+  "cDiff": "5–6 岁算三个人分 6 个，每人几个",
+  "knowledgePointIds": [
+    "MA09-001"
+  ],
+  "steps": [
+    {
+      "id": "q1",
+      "type": "tap",
+      "promptSpeak": "一样多",
+      "promptText": "哪两盘是一样多？",
+      "answer": "same",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "different",
+          "label": "不一样",
+          "visual": "/art/different.svg"
+        },
+        {
+          "id": "same",
+          "label": "一样多",
+          "visual": "/art/same.svg"
+        },
+        {
+          "id": "less",
+          "label": "更少",
+          "visual": "/art/less.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-06/q1.mp3"
+    },
+    {
+      "id": "q2",
+      "type": "tap",
+      "promptSpeak": "每人两个",
+      "promptText": "4 个苹果分给 2 个人，每人几个？",
+      "answer": "2",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "1个",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "4",
+          "label": "4个",
+          "visual": "/art/num-4.svg"
+        },
+        {
+          "id": "2",
+          "label": "2个",
+          "visual": "/art/num-2.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-06/q2.mp3"
+    },
+    {
+      "id": "q3",
+      "type": "tap",
+      "promptSpeak": "你一碗",
+      "promptText": "你一碗，我一碗，该点哪一个？",
+      "answer": "same",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "less",
+          "label": "我多你少",
+          "visual": "/art/less.svg"
+        },
+        {
+          "id": "different",
+          "label": "不一样",
+          "visual": "/art/different.svg"
+        },
+        {
+          "id": "same",
+          "label": "一样多",
+          "visual": "/art/same.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-06/q3.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "一样多",
+      "promptText": "点一样多",
+      "answer": "same",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "same",
+          "label": "一样多",
+          "visual": "/art/same.svg"
+        },
+        {
+          "id": "different",
+          "label": "不一样",
+          "visual": "/art/different.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-06/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：分一分",
+      "promptSpeak": "分一分",
+      "speakText": "分一分",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-06/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "每人两个",
+      "promptText": "3 个人分 6 个苹果，每人几个？",
+      "answer": "2",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "3",
+          "label": "3个",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "6",
+          "label": "6个",
+          "visual": "/art/num-6.svg"
+        },
+        {
+          "id": "2",
+          "label": "2个",
+          "visual": "/art/num-2.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-06/q-c.mp3"
+    }
+  ]
+}

@@ -28,7 +28,7 @@ export function assertSprint1Content() {
     throw new Error("规划学科不能和产品学科共用 id");
   }
   const pointIds = new Set(curriculum.points.map((item) => item.code));
-  if (levels.length !== 45) throw new Error("现有可玩关卡应仍是 45 关");
+  if (levels.length !== 50) throw new Error("可玩关卡应是 50 关");
   for (const level of levels) {
     if (level.knowledgePointIds.length === 0) throw new Error(`${level.id} 缺少知识点`);
     for (const pointId of level.knowledgePointIds) {

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "ageBand": [
+    "A",
+    "B",
+    "C"
+  ],
+  "rewardStars": 3,
+  "packId": "math-life",
+  "listenVisual": "/art/cover-math-life-08.svg",
+  "audioIntro": "/audio/math-life-08/intro.mp3",
+  "rewardSticker": "/art/sticker-math-life-08.svg",
+  "assetsNote": "插画是原创矢量图，钟面和数量都能看出来。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "id": "math-life-08",
+  "title": "滑梯排队",
+  "order": 8,
+  "vocab": [
+    "第1",
+    "第2",
+    "第3"
+  ],
+  "introScript": "滑梯要排队。最前面是第 1。",
+  "introScriptZh": "滑梯要排队。最前面是第 1。",
+  "listenTitle": "滑梯排队",
+  "nextLevelId": "math-life-09",
+  "rewardCopy": "排队真整齐！",
+  "rewardCopyZh": "排队真整齐！",
+  "aDiff": "3 岁点出最前面是第 1",
+  "bDiff": "4 岁跟读「第1」",
+  "cDiff": "5–6 岁看前面有 2 个人，自己是第 3",
+  "knowledgePointIds": [
+    "MA09-003"
+  ],
+  "steps": [
+    {
+      "id": "q1",
+      "type": "tap",
+      "promptSpeak": "第1",
+      "promptText": "滑梯最前面是第几？",
+      "answer": "1",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "2",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-08/q1.mp3"
+    },
+    {
+      "id": "q3",
+      "type": "tap",
+      "promptSpeak": "第2",
+      "promptText": "排在第 1 后面的是？",
+      "answer": "2",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        },
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "2",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-08/q3.mp3"
+    },
+    {
+      "id": "q2",
+      "type": "sort",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "promptText": "按第 1、第 2、第 3 排好",
+      "promptSpeak": "排好队",
+      "choices": [
+        {
+          "id": "first",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "second",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "third",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "answer": [
+        "first",
+        "second",
+        "third"
+      ],
+      "promptAudio": "/audio/math-life-08/q2.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "第1",
+      "promptText": "点第 1",
+      "answer": "1",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-08/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：第1",
+      "promptSpeak": "第1",
+      "speakText": "第1",
+      "answer": "spoken",
+      "promptAudio": "/audio/math-life-08/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "第3",
+      "promptText": "前面有 2 个人，自己是第几？",
+      "answer": "3",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "1",
+          "label": "第1",
+          "visual": "/art/num-1.svg"
+        },
+        {
+          "id": "2",
+          "label": "第2",
+          "visual": "/art/num-2.svg"
+        },
+        {
+          "id": "3",
+          "label": "第3",
+          "visual": "/art/num-3.svg"
+        }
+      ],
+      "promptAudio": "/audio/math-life-08/q-c.mp3"
+    }
+  ]
+}

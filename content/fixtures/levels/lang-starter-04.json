@@ -44,7 +44,12 @@
           "visual": "/art/milk.svg"
         }
       ],
-      "answer": "rice"
+      "answer": "rice",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,12 @@
           "visual": "/art/apple-red.svg"
         }
       ],
-      "answer": "apple"
+      "answer": "apple",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -94,19 +104,24 @@
           "visual": "/art/bread.svg"
         }
       ],
-      "answer": "milk"
+      "answer": "milk",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q4",
       "type": "tap",
       "promptAudio": "/audio/lang-starter-04/q4.mp3",
-      "promptText": "跟读还没接。先点「我要吃苹果」",
+      "promptText": "点「我要吃苹果」",
       "promptSpeak": "我要吃苹果",
       "choices": [
         {
           "id": "rice",
           "label": "我要吃饭",
-          "visual": "/art/listen-meal.svg"
+          "visual": "/art/meal.svg"
         },
         {
           "id": "apple",
@@ -157,5 +172,8 @@
   "aDiff": "听食物名称",
   "knowledgePointIds": [
     "ZH04-003"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：苹果",
+  "cDiff": "5–6 岁多做：点「我要吃苹果」；跟读：我要吃苹果",
+  "rewardSticker": "/art/sticker-lang-starter-04.svg"
 }

@@ -4,8 +4,9 @@
 <ellipse cx="44" cy="77" rx="21" ry="5" fill="#f0dcc4"/>
 <g transform="translate(44 45) scale(0.82)"><g>
 <circle cy="2" r="26" fill="#fff" stroke="#ff6b4a" stroke-width="4"/>
-<circle cy="2" r="3" fill="#5c4036"/>
-<path d="M0 2V-12" stroke="#5c4036" stroke-width="3" stroke-linecap="round"/>
-<path d="M0 2l12 8" stroke="#ff6b4a" stroke-width="3" stroke-linecap="round"/>
+<text x="0.0" y="-14.6" text-anchor="middle" font-family="Verdana, Trebuchet MS, sans-serif" font-size="7" font-weight="700" fill="#5c4036">12</text><text x="19.0" y="4.4" text-anchor="middle" font-family="Verdana, Trebuchet MS, sans-serif" font-size="7" font-weight="700" fill="#5c4036">3</text><text x="0.0" y="23.4" text-anchor="middle" font-family="Verdana, Trebuchet MS, sans-serif" font-size="7" font-weight="700" fill="#5c4036">6</text><text x="-19.0" y="4.4" text-anchor="middle" font-family="Verdana, Trebuchet MS, sans-serif" font-size="7" font-weight="700" fill="#5c4036">9</text>
+<circle cy="2" r="2.6" fill="#5c4036"/>
+<path d="M0 2L12.0 2.0" stroke="#5c4036" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M0 2V-15" stroke="#ff6b4a" stroke-width="2.3" stroke-linecap="round"/>
 </g></g>
 </svg>

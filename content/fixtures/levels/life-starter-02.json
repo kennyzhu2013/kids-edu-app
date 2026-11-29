@@ -44,7 +44,12 @@
           "visual": "/art/dry.svg"
         }
       ],
-      "answer": "wet"
+      "answer": "wet",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -69,7 +74,12 @@
           "visual": "/art/rinse.svg"
         }
       ],
-      "answer": "soap"
+      "answer": "soap",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q3",
@@ -94,7 +104,12 @@
           "visual": "/art/dry.svg"
         }
       ],
-      "answer": "dry"
+      "answer": "dry",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q-sort",
@@ -129,7 +144,36 @@
         "rinse",
         "dry"
       ],
-      "promptAudio": "/audio/life-starter-02/q-sort.mp3"
+      "promptAudio": "/audio/life-starter-02/q-sort.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：湿手",
+      "promptSpeak": "湿手",
+      "speakText": "湿手",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-02/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "speak",
+      "ages": [
+        "C"
+      ],
+      "promptText": "跟读：擦干",
+      "promptSpeak": "擦干",
+      "speakText": "擦干",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-02/q-c.mp3"
     }
   ],
   "rewardStars": 3,
@@ -140,5 +184,8 @@
   "aDiff": "洗手顺序",
   "knowledgePointIds": [
     "HL01-001"
-  ]
+  ],
+  "bDiff": "4 岁多做：跟读：湿手",
+  "cDiff": "5–6 岁多做：跟读：擦干",
+  "rewardSticker": "/art/sticker-life-starter-02.svg"
 }

@@ -39,7 +39,12 @@
         }
       ],
       "answer": "brush",
-      "promptAudio": "/audio/life-starter-06/q1.mp3"
+      "promptAudio": "/audio/life-starter-06/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -68,12 +73,145 @@
         "brush",
         "rinse"
       ],
-      "promptAudio": "/audio/life-starter-06/q2.mp3"
+      "promptAudio": "/audio/life-starter-06/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "牙膏",
+      "promptText": "牙刷上挤什么？",
+      "answer": "paste",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "brush",
+          "label": "牙刷",
+          "visual": "/art/brush.svg"
+        },
+        {
+          "id": "soap",
+          "label": "肥皂",
+          "visual": "/art/soap.svg"
+        },
+        {
+          "id": "paste",
+          "label": "牙膏",
+          "visual": "/art/tooth.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-06/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "漱口",
+      "promptText": "刷完牙要？",
+      "answer": "rinse",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        },
+        {
+          "id": "rinse",
+          "label": "漱口",
+          "visual": "/art/rinse.svg"
+        },
+        {
+          "id": "soap",
+          "label": "肥皂",
+          "visual": "/art/soap.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-06/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "牙刷",
+      "promptText": "点牙刷",
+      "answer": "brush",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "brush",
+          "label": "牙刷",
+          "visual": "/art/brush.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-06/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：牙膏",
+      "promptSpeak": "牙膏",
+      "speakText": "牙膏",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-06/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "牙刷",
+      "promptText": "睡前要刷牙，点牙刷",
+      "answer": "brush",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        },
+        {
+          "id": "phone",
+          "label": "电话",
+          "visual": "/art/phone.svg"
+        },
+        {
+          "id": "brush",
+          "label": "牙刷",
+          "visual": "/art/brush.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-06/q-c.mp3"
     }
   ],
   "rewardCopy": "牙齿亮晶晶！",
   "rewardCopyZh": "牙齿亮晶晶！",
   "knowledgePointIds": [
     "HL01-002"
-  ]
+  ],
+  "aDiff": "3 岁：刷牙用什么？",
+  "bDiff": "4 岁多做：跟读：牙膏",
+  "cDiff": "5–6 岁多做：睡前要刷牙，点牙刷",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-life-starter-06.svg"
 }

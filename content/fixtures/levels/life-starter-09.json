@@ -39,7 +39,12 @@
         }
       ],
       "answer": "tell",
-      "promptAudio": "/audio/life-starter-09/q1.mp3"
+      "promptAudio": "/audio/life-starter-09/q1.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     {
       "id": "q2",
@@ -59,12 +64,145 @@
         }
       ],
       "answer": "phone",
-      "promptAudio": "/audio/life-starter-09/q2.mp3"
+      "promptAudio": "/audio/life-starter-09/q2.mp3",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "tap",
+      "promptSpeak": "妈妈",
+      "promptText": "需要帮助，找谁？",
+      "answer": "mom",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "no",
+          "label": "陌生人",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-09/q5.mp3"
+    },
+    {
+      "id": "q6",
+      "type": "tap",
+      "promptSpeak": "电话",
+      "promptText": "要紧的事，用什么告诉大人？",
+      "answer": "phone",
+      "ages": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        },
+        {
+          "id": "phone",
+          "label": "电话",
+          "visual": "/art/phone.svg"
+        },
+        {
+          "id": "ball",
+          "label": "皮球",
+          "visual": "/art/ball-red.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-09/q6.mp3"
+    },
+    {
+      "id": "q-a",
+      "type": "tap",
+      "promptSpeak": "妈妈",
+      "promptText": "点妈妈",
+      "answer": "mom",
+      "ages": [
+        "A"
+      ],
+      "choices": [
+        {
+          "id": "mom",
+          "label": "妈妈",
+          "visual": "/art/mom.svg"
+        },
+        {
+          "id": "no",
+          "label": "不可以",
+          "visual": "/art/no.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-09/q-a.mp3"
+    },
+    {
+      "id": "q-b",
+      "type": "speak",
+      "ages": [
+        "B"
+      ],
+      "promptText": "跟读：帮忙",
+      "promptSpeak": "帮忙",
+      "speakText": "帮忙",
+      "answer": "spoken",
+      "promptAudio": "/audio/life-starter-09/q-b.mp3"
+    },
+    {
+      "id": "q-c",
+      "type": "tap",
+      "promptSpeak": "不可以",
+      "promptText": "陌生人叫你走，该点哪一个？",
+      "answer": "no",
+      "ages": [
+        "C"
+      ],
+      "choices": [
+        {
+          "id": "follow",
+          "label": "跟着走",
+          "visual": "/art/follow.svg"
+        },
+        {
+          "id": "no",
+          "label": "不可以",
+          "visual": "/art/no.svg"
+        },
+        {
+          "id": "candy",
+          "label": "糖果",
+          "visual": "/art/candy.svg"
+        }
+      ],
+      "promptAudio": "/audio/life-starter-09/q-c.mp3"
     }
   ],
   "rewardCopy": "会求助，真勇敢！",
   "rewardCopyZh": "会求助，真勇敢！",
   "knowledgePointIds": [
     "HL06-001"
-  ]
+  ],
+  "aDiff": "3 岁：找不到妈妈，可以？",
+  "bDiff": "4 岁多做：跟读：帮忙",
+  "cDiff": "5–6 岁多做：陌生人叫你走，该点哪一个？",
+  "assetsNote": "插画是原创矢量图。旁白是站内音频。3–4 岁认一认，5–6 岁多一道要想一想的题。",
+  "rewardSticker": "/art/sticker-life-starter-09.svg"
 }
